@@ -1,0 +1,104 @@
+{
+  "paper_id": "CtrlTeleport04",
+  "source_sha256": "0505e7adb060d95b00acc2ff6a6061eea30ab8044a968e8a48ff4f1618c66ea9",
+  "library_commit": "b472f7e8ece89ce02805a1369ca42cae6da045ac",
+  "dimensions": {
+    "math": {
+      "target": "Cooperative recovery, decoding, control and secrecy for the shared three-qubit state.",
+      "boundary": "Exact branch algebra proves cooperative recovery and decoding. The control claim has a counterexample for the specified alphabet. No general secrecy proof is asserted.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.cooperative_recovery": {
+              "coverage": "full",
+              "note": "Eqs. (1)–(7). Every corrected branch agrees in homogeneous coordinates for arbitrary complex amplitudes, including both codewords."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.cooperative_recovery": {
+              "coverage": "full",
+              "note": "Eqs. (1)–(7). Every corrected branch agrees in homogeneous coordinates for arbitrary complex amplitudes, including both codewords."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "The eight Pauli recovery branches in Eqs. (6)–(7).",
+      "boundary": "All eight Pauli choices restore the original amplitudes with the common normalization factor removed. The ideal channel is fixed.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.cooperative_recovery": {
+              "coverage": "full",
+              "note": "Eqs. (1)–(7). Every corrected branch agrees in homogeneous coordinates for arbitrary complex amplitudes, including both codewords."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The source gives a fixed-size teleportation protocol and no asymptotic algorithmic rate.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The three-particle resource specifies the input. There is no independent resource bound or optimization theorem.",
+      "claims": {}
+    }
+  },
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "PDF p. 2, §2, Eqs. (1)–(7) and correction table": [
+        "c001"
+      ],
+      "PDF p. 3, §3, Eqs. (8)–(10) and decoding paragraph": [
+        "c002"
+      ],
+      "PDF pp. 3–4, §3 opening and §4 final sentence": [
+        "c003"
+      ],
+      "PDF p. 3, §3 final two paragraphs": [
+        "c004"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "The eight products of parity, phase and control bits all undo the shift and sign. Neither input amplitude needs to be nonzero individually.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Both sign codewords are recovered by the general correction table. Their wrong-basis amplitudes vanish.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Factoring the unmeasured supervisor coordinate shows that both signs can be read with Alice’s label alone.",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c004": {
+        "test": "The eight-branch calculation covers a fixed perfect resource. It does not quantify over external side information or channel tests.",
+        "errata": []
+      }
+    }
+  }
+}

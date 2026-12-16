@@ -1,0 +1,21 @@
+{
+  "CtrlTeleport04": {
+    "arxiv_id": "quant-ph/0403155",
+    "authors": [
+      "T. Gao",
+      "F. L. Yan",
+      "Z. X. Wang"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.1088/1009-1963/14/5/006",
+    "file": "metadata/papers/CtrlTeleport04.json",
+    "modules": [
+      "QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.BranchDecoding"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Controlled quantum teleportation and secure direct communication",
+    "year": "2004"
+  }
+}

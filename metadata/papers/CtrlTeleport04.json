@@ -1,0 +1,146 @@
+{
+  "id": "CtrlTeleport04",
+  "cite_key": "CtrlTeleport04",
+  "title": "Controlled quantum teleportation and secure direct communication",
+  "authors": [
+    "T. Gao",
+    "F. L. Yan",
+    "Z. X. Wang"
+  ],
+  "year": "2004",
+  "arxiv_id": "quant-ph/0403155",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/quant-ph/0403155v1",
+    "version": "v1",
+    "sha256": "0505e7adb060d95b00acc2ff6a6061eea30ab8044a968e8a48ff4f1618c66ea9"
+  },
+  "relations": [],
+  "supplemental_results": [],
+  "doi": "10.1088/1009-1963/14/5/006",
+  "summary": "The four supported channel triples and the two Bell-label bits give eight recovery branches. Bob can also read the two X-basis codewords with Alice’s Bell outcome alone. Thus cooperative recovery and the claim of necessary supervision have different answers.",
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "PDF p. 2, §2, Eqs. (1)–(7) and correction table",
+      "statement": "For any qubit, the parity and sign of the Bell outcome and the supervisor bit specify an I, X, Z or ZX correction restoring the input on each branch of the perfect resource.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "PDF p. 3, §3, Eqs. (8)–(10) and decoding paragraph",
+      "statement": "For the two X-basis messages, cooperative teleportation permits Bob to decode the intended bit.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "PDF pp. 3–4, §3 opening and §4 final sentence",
+      "statement": "The supervisor must consent for the two users to communicate using the stated perfect resource and X-basis encoding.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "PDF p. 3, §3 final two paragraphs",
+      "statement": "The specified direct communication procedure gives complete secrecy against an eavesdropper when the channel is perfect.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.cooperative_recovery",
+      "claims": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.message_factorization",
+      "claims": [
+        "c003"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.direct_readout",
+      "claims": [
+        "c003"
+      ]
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c003"
+      ],
+      "classification": "counterexample",
+      "summary": "The two prescribed messages can be read without the supervisor’s bit.",
+      "source": {
+        "locator": "PDF p. 3, §3, Eqs. (8)–(10) and the claimed necessity of permission",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/quant-ph/0403155v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Use the four equal nonzero channel coefficients in Eq. (2). After Alice announces parity and sign, Bob applies the correction for supervisor bit zero. At each remaining supervisor coordinate the corrected amplitude is the encoded X eigenvector times a sign. Its opposite X component vanishes and its matching component is nonzero. The common nonzero normalization factor cancels. This refutes the necessity assertion for this alphabet; arbitrary qubit recovery and secrecy are distinct questions."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.message_factorization",
+          "file": "QatlibQuantumCommunication/Papers/CtrlTeleport04/MainResults/BranchDecoding.lean"
+        },
+        {
+          "fqn": "QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.direct_readout",
+          "file": "QatlibQuantumCommunication/Papers/CtrlTeleport04/MainResults/BranchDecoding.lean"
+        }
+      ]
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Cooperative recovery, decoding, control and secrecy for the shared three-qubit state.",
+      "boundary": "Exact branch algebra proves cooperative recovery and decoding. The control claim has a counterexample for the specified alphabet. No general secrecy proof is asserted.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.cooperative_recovery",
+          "coverage": "full",
+          "note": "Eqs. (1)–(7). Every corrected branch agrees in homogeneous coordinates for arbitrary complex amplitudes, including both codewords."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The source gives a fixed-size teleportation protocol and no asymptotic algorithmic rate."
+    },
+    "circuit": {
+      "rank": "A",
+      "target": "The eight Pauli recovery branches in Eqs. (6)–(7).",
+      "boundary": "All eight Pauli choices restore the original amplitudes with the common normalization factor removed. The ideal channel is fixed.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.cooperative_recovery",
+          "coverage": "full",
+          "note": "Eqs. (1)–(7). Every corrected branch agrees in homogeneous coordinates for arbitrary complex amplitudes, including both codewords."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The three-particle resource specifies the input. There is no independent resource bound or optimization theorem."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b472f7e8ece89ce02805a1369ca42cae6da045ac"
+  }
+}

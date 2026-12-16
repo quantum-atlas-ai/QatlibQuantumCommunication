@@ -4,7 +4,7 @@
     {
       "repository": "quantum-atlas-ai/QatlibQuantumCommunication",
       "namespace": "QatlibQuantumCommunication",
-      "commit": "7426786c12d5d87e53ffb796f416fe2c42412a9e",
+      "commit": "b472f7e8ece89ce02805a1369ca42cae6da045ac",
       "lean_toolchain": "leanprover/lean4:v4.35.0"
     },
     {

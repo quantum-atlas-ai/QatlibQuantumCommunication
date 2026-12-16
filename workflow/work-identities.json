@@ -1,3 +1,20 @@
 {
-  "works": []
+  "works": [
+    {
+      "id": "arxiv:quant-ph/0403155",
+      "aliases": [
+        "doi:10.1088/1009-1963/14/5/006"
+      ],
+      "source_version": "quant-ph/0403155v1",
+      "source_sha256": "0505e7adb060d95b00acc2ff6a6061eea30ab8044a968e8a48ff4f1618c66ea9",
+      "implementations": [
+        {
+          "library": "QatlibQuantumCommunication",
+          "paper_path": "metadata/papers/CtrlTeleport04.json",
+          "lean_commit": "b472f7e8ece89ce02805a1369ca42cae6da045ac",
+          "rating_source": "paper_record"
+        }
+      ]
+    }
+  ]
 }

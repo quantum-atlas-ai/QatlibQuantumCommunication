@@ -1,0 +1,51 @@
+{
+  "paper_id": "CtrlTeleport04",
+  "library_commit": "b472f7e8ece89ce02805a1369ca42cae6da045ac",
+  "source_sha256": "0505e7adb060d95b00acc2ff6a6061eea30ab8044a968e8a48ff4f1618c66ea9",
+  "delivery": "individual results and findings",
+  "accepted_claim_scopes": [
+    "c001",
+    "c002"
+  ],
+  "findings": [
+    "e001"
+  ],
+  "open_claims": [
+    "c003",
+    "c004"
+  ],
+  "claims": {
+    "c001": {
+      "rank": "A",
+      "aspects": {
+        "math": "A",
+        "circuit": "A"
+      },
+      "errata": []
+    },
+    "c002": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": []
+    },
+    "c003": {
+      "rank": "D",
+      "aspects": {
+        "math": "D"
+      },
+      "errata": [
+        "e001"
+      ]
+    },
+    "c004": {
+      "rank": "D",
+      "aspects": {
+        "math": "D"
+      },
+      "errata": []
+    }
+  },
+  "full_paper_coverage": false
+}

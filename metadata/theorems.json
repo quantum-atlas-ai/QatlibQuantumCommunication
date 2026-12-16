@@ -1,0 +1,51 @@
+{
+  "QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.cooperative_recovery": {
+    "file": "QatlibQuantumCommunication/Papers/CtrlTeleport04/MainResults/BranchDecoding.lean",
+    "module": "QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.BranchDecoding",
+    "note": "All eight outcomes restore the original two amplitudes when Charlie cooperates.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c002"
+        ],
+        "paper_id": "CtrlTeleport04"
+      }
+    ],
+    "statement": "theorem cooperative_recovery : ∀ (ψ : Bool → ℂ) (parity minus c : Bool),\n  (QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.correct (parity ^^ c) minus fun b =>\n      QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.branch ψ parity minus b c) =\n    ψ",
+    "statement_sha256": "488934e72947723f459176101fbd3e5ba26de94b3529cf58bd592bb8841abcff"
+  },
+  "QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.direct_readout": {
+    "file": "QatlibQuantumCommunication/Papers/CtrlTeleport04/MainResults/BranchDecoding.lean",
+    "module": "QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.BranchDecoding",
+    "note": "The wrong X-basis amplitude is identically zero before Charlie's register\nis measured. The right amplitude is nonzero on each Charlie coordinate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "CtrlTeleport04"
+      }
+    ],
+    "statement": "theorem direct_readout : ∀ (negative parity minus c : Bool),\n  have v :=\n    QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.correct parity minus fun j =>\n      QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.branch\n        (QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.message negative) parity minus j c;\n  v false + (QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.sign !negative) * v true = 0 ∧\n    v false + QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.sign negative * v true =\n        2 * QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.message (negative ^^ minus) c ∧\n      2 * QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.message (negative ^^ minus) c ≠ 0",
+    "statement_sha256": "38406624082fa11f4efb6c61381114f9c75adb7e9cfe6220b1a93188d6a5c684"
+  },
+  "QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.message_factorization": {
+    "file": "QatlibQuantumCommunication/Papers/CtrlTeleport04/MainResults/BranchDecoding.lean",
+    "module": "QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.BranchDecoding",
+    "note": "Without conditioning on Charlie, the corrected joint state factors into\nthe message on Bob and a sign vector on Charlie, up to an overall sign.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "CtrlTeleport04"
+      }
+    ],
+    "statement": "theorem message_factorization : ∀ (negative parity minus b c : Bool),\n  QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.correct parity minus\n      (fun j =>\n        QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.branch\n          (QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.message negative) parity minus j c)\n      b =\n    QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.message negative b *\n      QatlibQuantumCommunication.Papers.CtrlTeleport04.MainResults.message (negative ^^ minus) c",
+    "statement_sha256": "533414f7f03b1d4cdd992c92ff18e6b94e34d2dab7be15c05a25409c2e6699f8"
+  }
+}

@@ -1,3 +1,18 @@
 {
-  "papers": []
+  "papers": [
+    {
+      "paper_id": "CtrlTeleport04",
+      "arxiv_id": "quant-ph/0403155",
+      "source_version": "quant-ph/0403155v1",
+      "source_url": "https://arxiv.org/pdf/quant-ph/0403155v1",
+      "source_pdf_sha256": "0505e7adb060d95b00acc2ff6a6061eea30ab8044a968e8a48ff4f1618c66ea9",
+      "title": "Controlled quantum teleportation and secure direct communication",
+      "batch": 7,
+      "field": "B11",
+      "field_ordinal": 50,
+      "qatlas_id": "qa_01m0qtw463ahqjpe6fdaypbmtc",
+      "locator": "PDF p. 2, §2, Eqs. (1)–(7) and correction table / PDF p. 3, §3, Eqs. (8)–(10) and decoding paragraph",
+      "target": "Exact branch algebra proves cooperative recovery and decoding. The control claim has a counterexample for the specified alphabet. No general secrecy proof is asserted."
+    }
+  ]
 }
