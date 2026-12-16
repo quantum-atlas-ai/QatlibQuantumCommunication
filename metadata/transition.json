@@ -1,0 +1,8 @@
+{
+  "base_metadata_commit": "1af96bded6b11a0952bc17ac6c83ade1a3ea1327",
+  "candidate_library_commit": "6ba3fab7063b68b5b50d50dda6ab4aaddd1ea626",
+  "retained_papers": {
+    "CtrlTeleport04": "a7cd9aa2787b10c36d64446d4ac5af3b4fae446f87d0fcb02cf55578c163e260"
+  },
+  "transfer_sha256": "da2e027f180df9dde3f0ee0134be890dd4a0e6cc574ff3fac01bfb9f24e126c8"
+}

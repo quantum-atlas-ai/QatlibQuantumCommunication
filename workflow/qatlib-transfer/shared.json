@@ -1,0 +1,362 @@
+{
+  "Qatlib.Concepts.ProbabilityCore.Concentration.ProbabilityInterfaces.independent_weighted_hoeffding": {
+    "module": "Qatlib.Concepts.Probability.Distributions.ProbabilityCore.Concentration.ProbabilityInterfaces",
+    "file": "Qatlib/Concepts/Probability/Distributions/ProbabilityCore/Concentration/ProbabilityInterfaces.lean",
+    "statement": "theorem independent_weighted_hoeffding : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] {X : I → Type u_2} [inst_2 : (i : I) → Fintype (X i)]\n  [(i : I) → DecidableEq (X i)] (p : (i : I) → Qatlib.Concepts.MonteCarloMean.FinDistBounds.FinDist (X i)) (w : I → ℝ)\n  (f : (i : I) → X i → ℝ) (a b : I → ℝ) (u : ℝ),\n  (∀ (i : I), a i ≤ b i) →\n    (∀ (i : I) (x : X i), f i x ∈ Set.Icc (a i) (b i)) →\n      0 < u →\n        0 < ∑ i, w i ^ 2 * (b i - a i) ^ 2 →\n          (Qatlib.Concepts.ProbabilityCore.Concentration.eventMass\n              (Qatlib.Concepts.ProbabilityCore.Concentration.independent p) fun ω =>\n              u ≤\n                |Qatlib.Concepts.ProbabilityCore.Concentration.weightedSum w f ω -\n                    (Qatlib.Concepts.ProbabilityCore.Concentration.independent p).expect\n                      (Qatlib.Concepts.ProbabilityCore.Concentration.weightedSum w f)|) ≤\n            2 * Real.exp (-2 * u ^ 2 / ∑ i, w i ^ 2 * (b i - a i) ^ 2)",
+    "statement_sha256": "eef9c2b063856c0152db1b24fdb8503c96a74b56e9c077fe6733966a5db3f8d1",
+    "note": "An independent bounded weighted sum has absolute centered tail at most `2 * exp (-2 * u² / ∑\ni, w i² * (b i - a i)²)` for positive `u` and denominator.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ProbabilityCore.Concentration.ProbabilityInterfaces.independent_weighted_hoeffding_signed": {
+    "module": "Qatlib.Concepts.Probability.Distributions.ProbabilityCore.Concentration.ProbabilityInterfaces",
+    "file": "Qatlib/Concepts/Probability/Distributions/ProbabilityCore/Concentration/ProbabilityInterfaces.lean",
+    "statement": "theorem independent_weighted_hoeffding_signed : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] {X : I → Type u_2} [inst_2 : (i : I) → Fintype (X i)]\n  [(i : I) → DecidableEq (X i)] (p : (i : I) → Qatlib.Concepts.MonteCarloMean.FinDistBounds.FinDist (X i)) (w : I → ℝ)\n  (f : (i : I) → X i → ℝ) (a b : I → ℝ) (u σ : ℝ),\n  (∀ (i : I), a i ≤ b i) →\n    (∀ (i : I) (x : X i), f i x ∈ Set.Icc (a i) (b i)) →\n      0 < u →\n        σ ^ 2 = 1 →\n          0 < ∑ i, w i ^ 2 * (b i - a i) ^ 2 →\n            (Qatlib.Concepts.ProbabilityCore.Concentration.eventMass\n                (Qatlib.Concepts.ProbabilityCore.Concentration.independent p) fun ω =>\n                u ≤\n                  σ *\n                    (Qatlib.Concepts.ProbabilityCore.Concentration.weightedSum w f ω -\n                      (Qatlib.Concepts.ProbabilityCore.Concentration.independent p).expect\n                        (Qatlib.Concepts.ProbabilityCore.Concentration.weightedSum w f))) ≤\n              Real.exp (-2 * u ^ 2 / ∑ i, w i ^ 2 * (b i - a i) ^ 2)",
+    "statement_sha256": "b5da2365ca9c01ea93911b85a16424a4914bb474c33e8eff47466da56743c434",
+    "note": "For either sign `σ` with `σ² = 1`, an independent bounded weighted sum has centered tail at\nmost `exp (-2 * u² / ∑ i, w i² * (b i - a i)²)` when the denominator and `u` are positive.\nSee [Bravyi et al., Lemma 8][BravyiHarrowHassidim2011] for the Bernoulli specialization.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.CommLowerBound.commBoundRestricted": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.CommLowerBound.CommBoundRestrictedTele",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/CommLowerBound/CommBoundRestrictedTele.lean",
+    "statement": "theorem commBoundRestricted : Qatlib.Concepts.QuditTeleport.CommLowerBound.CommBoundRestricted",
+    "statement_sha256": "7657506e6566c7583225cf930ee55eb7b874bd6c6f63a288dc9a0289d33d083c",
+    "note": "The qudit and Bell merged-branch impossibility and unitary message-injectivity contracts\nhold. These formalize restricted communication bounds for teleportation\n[BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.DepolarizingLaw.singletConventionBridge": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.DepolarizingLaw.SingletConventionBridgeTele",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/DepolarizingLaw/SingletConventionBridgeTele.lean",
+    "statement": "theorem singletConventionBridge : Qatlib.Concepts.QuditTeleport.DepolarizingLaw.SingletConventionBridge",
+    "statement_sha256": "df92ba6c96c5fd249572b93ea8f9df7364bd4f61372312982e3a157fa5c179ad",
+    "note": "Singlet preparation satisfies the signed outcome bridge and each corrected branch recovers\none quarter of the input. See [Bennett et al., 1993, Eqs.\n(1)–(6)][BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.DepolarizingLaw.teleportGuessingDepolarizing": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.DepolarizingLaw.TeleportGuessingDepolarizingTele",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/DepolarizingLaw/TeleportGuessingDepolarizingTele.lean",
+    "statement": "theorem teleportGuessingDepolarizing : Qatlib.Concepts.QuditTeleport.DepolarizingLaw.TeleportGuessingDepolarizing",
+    "statement_sha256": "6347fe8b40dc1fb3612a4229b95a99f27f3f50a747dab636d5d429be67d53486",
+    "note": "The uncorrected qubit and qudit teleportation branches sum to the completely depolarizing\nmap. This expresses loss of the input without the classical outcome\n[BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.MessagingBounds.prearrivalMessageGuessing": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.MessagingBounds.PrearrivalMessageGuessingTele",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/MessagingBounds/PrearrivalMessageGuessingTele.lean",
+    "statement": "theorem prearrivalMessageGuessing : Qatlib.Concepts.QuditTeleport.MessagingBounds.PrearrivalMessageGuessing",
+    "statement_sha256": "d701a0476aa5b07a5a15d7a13b6a1e7911fdd86bf0d4fd680be726863b77fa83",
+    "note": "A noninjective Bell-outcome encoding has a message value of probability at least `1 / 2`,\nstrictly exceeding `1 / 4`. See the communication argument in\n[BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.MessagingBounds.redundantCodingReliability": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.MessagingBounds.RedundantCodingReliability",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/MessagingBounds/RedundantCodingReliability.lean",
+    "statement": "theorem redundantCodingReliability : Qatlib.Concepts.QuditTeleport.QdLoccModel.RedundantCodingReliability",
+    "statement_sha256": "b7a74dbe3f65c6065025ba69cbd31e8923d2f84ecfb3e4fe9d75befd78496dd6",
+    "note": "If a binary statistic has larger expectation under `qr` than under `qs`, a positive sample\nsize makes both midpoint-threshold error probabilities at most any prescribed positive `ε`.\nThis supports the repeated-coding argument in [BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.NoSignalCode.quantum_assemblage_message_count": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.NoSignalCode.QuantumMessageCount",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/NoSignalCode/QuantumMessageCount.lean",
+    "statement": "theorem quantum_assemblage_message_count : ∀ {X M : Type} [inst : Fintype X] [DecidableEq X] [inst_2 : Fintype M] {d : ℕ} (x₀ : X)\n  (τ : X → M → Qatlib.Foundations.PureStateMath.Operator d) (σ : Qatlib.Foundations.PureStateMath.Operator d)\n  (E : M → Qatlib.Concepts.MbqcFlow.FlowDecision.MeasurementStatisticsExt.FinitePOVM X d),\n  (∀ (x : X) (m : M), Matrix.PosSemidef (τ x m)) →\n    (∀ (x : X), ∑ m, τ x m = σ) →\n      Matrix.trace σ = 1 → (∀ (x : X), ∑ m, ((E m).effect x * τ x m).trace.re = 1) → Fintype.card X ≤ Fintype.card M",
+    "statement_sha256": "9512100149a7067cd81447758ac01f135602bfcabdf627840b1ae1ccedfb0355",
+    "note": "If positive assemblages share a trace-one sum and message-dependent POVMs decode each input\nwith total weight one, then the input alphabet has at most as many elements as the message\nalphabet [BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.ResourceIff.eq9MaxEntCharacterization": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.ResourceIff.Eq9MaxEntCharacterizationTele",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/ResourceIff/Eq9MaxEntCharacterizationTele.lean",
+    "statement": "theorem eq9MaxEntCharacterization : Qatlib.Concepts.QuditTeleport.ResourceIff.Eq9MaxEntCharacterization",
+    "statement_sha256": "e3be253fee64f5fff4c684c6b17ef9d781fcf64fc3a169c4e547414ed67927f0",
+    "note": "Every normalized pure two-qubit state with first marginal `(1 / 2) • 1` has a\ntwo-orthonormal-pair resource representation. See [Bennett et al., 1993, Eq.\n(9)][BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.ResourceIff.eq9MaxEntMarginals": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.ResourceIff.Eq9MaxEntMarginals",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/ResourceIff/Eq9MaxEntMarginals.lean",
+    "statement": "theorem eq9MaxEntMarginals : Qatlib.Concepts.QuditTeleport.QdLoccModel.Eq9MaxEntMarginals",
+    "statement_sha256": "e5675f4cd7c94b802b592c6b1daa5c007373995fef83e52734e08e6fb6b95912",
+    "note": "Both marginals of a two-pair resource built from orthonormal qubit pairs equal `(1 / 2) •\n1`. See [Bennett et al., 1993, Eq. (9)][BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.ResourceIff.eq9ResourceTeleportation": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.ResourceIff.Eq9ResourceTeleportationTele",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/ResourceIff/Eq9ResourceTeleportationTele.lean",
+    "statement": "theorem eq9ResourceTeleportation : Qatlib.Concepts.QuditTeleport.ResourceIff.Eq9ResourceTeleportation",
+    "statement_sha256": "cf7bd21fda9dfc9dae86f5157f0e04e1fe111749b7e7ab320a2ba43c982f6ca6",
+    "note": "An orthonormal two-pair resource has unitary corrections given by twice the adjoint branch\nKraus operators, recovering one quarter of every input per branch. See [Bennett et al.,\n1993, Eq. (9)][BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.ResourceIff.fourFixedCorrectionsMaxEntConverse": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.ResourceIff.FourFixedCorrectionsMaxEntConverseTele",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/ResourceIff/FourFixedCorrectionsMaxEntConverseTele.lean",
+    "statement": "theorem fourFixedCorrectionsMaxEntConverse : Qatlib.Concepts.QuditTeleport.ResourceIff.FourFixedCorrectionsMaxEntConverse",
+    "statement_sha256": "5b5b864bb34705cddd9bf948416b5d56df3633853124fcfcf9592d2f9c42a9ca",
+    "note": "Every positive semidefinite resource enabling four fixed unitary corrections has receiver\nmarginal `(1 / 2) • 1`. See [Bennett et al., 1993, Eq. (9)][BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.ResourceIff.pure_resource_teleportation_eq9": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.ResourceIff.PureResourceConverseConsumer",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/ResourceIff/PureResourceConverseConsumer.lean",
+    "statement": "theorem pure_resource_teleportation_eq9 : ∀ (K : Fin 4 → Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ) (U : Fin 4 → Qatlib.Foundations.PureStateMath.Operator 2)\n  (Ψ : Qatlib.Foundations.PureStateMath.QState (Fin 2 × Fin 2)),\n  Qatlib.Foundations.PureStateMath.Normalized Ψ →\n    Qatlib.Concepts.QuditTeleport.ResourceIff.FourFixedCorrectionsTeleport K U\n        (Qatlib.Foundations.PureStateMath.Reflection.outerProduct Ψ) →\n      ∃ u v p q,\n        Qatlib.Concepts.QuditTeleport.ResourceIff.eq9OrthoPairs u v p q ∧\n          Qatlib.Concepts.QuditTeleport.ResourceIff.eq9Resource u v p q = Ψ",
+    "statement_sha256": "a97edfa5fa2b59c3a3d902434cd68700c4d21883723bb8fbe4353e1b85743931",
+    "note": "A normalized pure two qubit resource supporting teleportation with four fixed unitary\ncorrections has the maximally entangled orthonormal pair form of [Bennett et al., Eq.\n(9)][BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.ResourceIff.quditMaxEntCharacterization": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.ResourceIff.QuditMaxEntCharacterization",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/ResourceIff/QuditMaxEntCharacterization.lean",
+    "statement": "theorem quditMaxEntCharacterization : Qatlib.Concepts.QuditTeleport.QdLoccModel.QuditMaxEntCharacterization",
+    "statement_sha256": "c893921d905a166afd37e7c2bbfadd260065a5be90b78f1d6e09d9ece53b7c85",
+    "note": "Maximally entangled vectors formed from orthonormal families have maximally mixed marginals,\nand a normalized pure vector with maximally mixed first marginal has this form. This is the\nqudit version of the resource form in [Bennett et al., Eq.\n(9)][BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.ResourceIff.quditMaxEntResourceTeleportation": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.ResourceIff.QuditMaxEntResourceTeleportation",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/ResourceIff/QuditMaxEntResourceTeleportation.lean",
+    "statement": "theorem quditMaxEntResourceTeleportation : Qatlib.Concepts.QuditTeleport.QdLoccModel.QuditMaxEntResourceTeleportation",
+    "statement_sha256": "cafbceeee657adce152cd0a761530fe65a794603621a0099b606f2cbe679a12e",
+    "note": "For a maximally entangled resource in orthonormal family form, each decoded branch Kraus\noperator `K` has unitary correction `n • Kᴴ`, and the corrected branch sends every operator\nto `1 / n²` times itself [BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.ResourceIff.quditPureResourceMaxEntForm": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.ResourceIff.QuditPureResourceMaxEntForm",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/ResourceIff/QuditPureResourceMaxEntForm.lean",
+    "statement": "theorem quditPureResourceMaxEntForm : Qatlib.Concepts.QuditTeleport.QdLoccModel.QuditPureResourceMaxEntForm",
+    "statement_sha256": "3190dd80fdbde27a35a0c3741694907287f54d4ae2c6fef739aa81d35565647f",
+    "note": "A normalized pure qudit resource supporting fixed unitary correction teleportation can be\nwritten as a maximally entangled vector built from two orthonormal families\n[BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.ResourceIff.quditResourceMarginalConverse": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.ResourceIff.QuditResourceMarginalConverse",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/ResourceIff/QuditResourceMarginalConverse.lean",
+    "statement": "theorem quditResourceMarginalConverse : Qatlib.Concepts.QuditTeleport.QdLoccModel.QuditResourceMarginalConverse",
+    "statement_sha256": "870def4c040775e5e0ec2b19a108ae34433e3a9381824e8cdd1faf85c6230da5",
+    "note": "A positive semidefinite resource supporting qudit teleportation with fixed unitary\ncorrections has Bob marginal equal to `1 / n` times the identity\n[BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.TeleportCore.bell_actual_program_branch_bridge": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.TeleportCore.CountedBellTeleportation",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/TeleportCore/CountedBellTeleportation.lean",
+    "statement": "theorem bell_actual_program_branch_bridge : ∀ (o : Bool × Bool),\n  Qatlib.Concepts.QuditTeleport.TeleportCore.teleportActualBranchMap o =\n    Qatlib.Concepts.QuditTeleport.TeleportCore.teleportCorrectedInstrument.branch o",
+    "statement_sha256": "594013d2960d0f8fe7e790b97a9536e80b2e2608332dff7629e0c1b4ba7da388",
+    "note": "Each actual Bell circuit branch map equals the corresponding corrected instrument branch\n[BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.TeleportCore.bell_actual_program_reference_recovery": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.TeleportCore.CountedBellTeleportation",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/TeleportCore/CountedBellTeleportation.lean",
+    "statement": "theorem bell_actual_program_reference_recovery : ∀ (R : ℕ) (ρ : Matrix (Fin 2 × Fin R) (Fin 2 × Fin R) ℂ) (o : Bool × Bool),\n  Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n        (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportActualBranchMap o) ρ =\n      (1 / 4) • ρ ∧\n    ∑ o,\n        Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n          (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportActualBranchMap o) ρ =\n      ρ",
+    "statement_sha256": "2b6ad8d29080e9d67bc5d4f1365419ee7a74bbbec710c6f22d051f016fa7c5b1",
+    "note": "With any finite reference register, each actual Bell circuit branch gives one quarter of the\njoint operator and summing all branches recovers it [BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.TeleportCore.bell_classical_message_cost": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.TeleportCore.CountedBellTeleportation",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/TeleportCore/CountedBellTeleportation.lean",
+    "statement": "theorem bell_classical_message_cost : (∀ (o : Bool × Bool), (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportMessage o).length = 2) ∧\n  Function.Injective Qatlib.Concepts.QuditTeleport.TeleportCore.teleportMessage ∧ Fintype.card (Bool × Bool) = 4",
+    "statement_sha256": "fa329879610ebc62ac5ad8ce58d1cc5bbbef67a22e6607258be20b1914f9319d",
+    "note": "Alice's outcome message has exactly two bits, distinguishes all outcomes, and has a four\nelement outcome domain [BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.TeleportCore.bell_conditional_recovery": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.TeleportCore.BellTeleportationInstrument",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/TeleportCore/BellTeleportationInstrument.lean",
+    "statement": "theorem bell_conditional_recovery : ∀ (ρ : Qatlib.Foundations.PureStateMath.Operator 2),\n  Qatlib.Foundations.PureStateMath.IsDensityOperator ρ →\n    ∀ (o : Bool × Bool),\n      Qatlib.Concepts.AdaptiveCP.BranchTrace.instrumentProb\n            Qatlib.Concepts.QuditTeleport.TeleportCore.teleportCorrectedInstrument ρ o =\n          1 / 4 ∧\n        ∀\n          (h :\n            0 <\n              Qatlib.Concepts.AdaptiveCP.BranchTrace.instrumentProb\n                Qatlib.Concepts.QuditTeleport.TeleportCore.teleportCorrectedInstrument ρ o),\n          Qatlib.Concepts.QuditTeleport.TeleportCore.teleportCorrectedInstrument.conditionalState ρ o h = ρ",
+    "statement_sha256": "c998965768313274908892bd3a846a67dac23f36c6cb5f0df4689d46617e8c7b",
+    "note": "For every density operator, each Bell outcome has probability one quarter and its\nconditional corrected state equals the input [BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.TeleportCore.bell_corrected_channel_and_mass": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.TeleportCore.BellTeleportationInstrument",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/TeleportCore/BellTeleportationInstrument.lean",
+    "statement": "theorem bell_corrected_channel_and_mass : ∀ (ρ : Qatlib.Foundations.PureStateMath.Operator 2),\n  (∀ (o : Bool × Bool),\n      (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportCorrectedInstrument.branch o) ρ = (1 / 4) • ρ ∧\n        Qatlib.Concepts.AdaptiveCP.BranchTrace.instrumentProb\n            Qatlib.Concepts.QuditTeleport.TeleportCore.teleportCorrectedInstrument ρ o =\n          (Matrix.trace ρ).re / 4) ∧\n    Qatlib.Concepts.QuditTeleport.TeleportCore.teleportCorrectedInstrument.forget.map ρ = ρ",
+    "statement_sha256": "039bfdab4e304569e868da92dafbb45ae1d7c5815cb954fda4997729517fb54c",
+    "note": "Every corrected Bell branch is one quarter of the input, its probability is one quarter of\nthe real input trace, and forgetting the outcome gives the identity channel\n[BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.TeleportCore.bell_decoded_branch_operators": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.TeleportCore.BellReferenceProtocol",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/TeleportCore/BellReferenceProtocol.lean",
+    "statement": "theorem bell_decoded_branch_operators : Qatlib.Concepts.QuditTeleport.TeleportCore.teleportDecodeGate ∈ 𝐔[Fin 8] ∧\n  ∀ (o : Bool × Bool),\n    Qatlib.Concepts.QuditTeleport.TeleportCore.teleportBranchKraus o =\n      (1 / 2) •\n        Qatlib.Foundations.PureStateMath.BornBridge.relabelGate Qatlib.Foundations.PureStateMath.boolEquivFin2\n          ((if o.2 = true then Qatlib.Foundations.PureStateMath.PauliX else 1) *\n            if o.1 = true then Qatlib.Foundations.PureStateMath.PauliZ else 1)",
+    "statement_sha256": "f7d36ef80f563602631e33132cf4b1cccc253adca4f3a273b37a68f6520fd77b",
+    "note": "Bell decoding is unitary, and each decoded branch operator is one half of the relabeled\nPauli product `X^β Z^α` [BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.TeleportCore.bell_pauli_corrections": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.TeleportCore.BellReferenceProtocol",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/TeleportCore/BellReferenceProtocol.lean",
+    "statement": "theorem bell_pauli_corrections : ∀ (o : Bool × Bool),\n  Qatlib.Concepts.QuditTeleport.TeleportCore.teleportCorrection o ∈ 𝐔[Fin 2] ∧\n    Qatlib.Concepts.QuditTeleport.TeleportCore.teleportCorrection o *\n        Qatlib.Concepts.QuditTeleport.TeleportCore.teleportBranchKraus o =\n      (1 / 2) • 1",
+    "statement_sha256": "9831d2c29564c1d68c74f73ccdf4ba1c007ff7546391b4dbef9269eb46657124",
+    "note": "Each Pauli correction is unitary and cancels its decoded branch operator to one half of the\nidentity [BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.TeleportCore.bell_resource_preparation_laws": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.TeleportCore.BellReferenceProtocol",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/TeleportCore/BellReferenceProtocol.lean",
+    "statement": "theorem bell_resource_preparation_laws : Qatlib.Foundations.PureStateMath.Normalized Qatlib.Concepts.QuditTeleport.TeleportCore.teleportBellResource ∧\n  (∀ (b c : Bool),\n      Qatlib.Concepts.QuditTeleport.TeleportCore.teleportBellResource (b, c) = ↑(if b = c then (√2)⁻¹ else 0)) ∧\n    Qatlib.Concepts.QuditTeleport.TeleportCore.teleportPreparationGate ∈ 𝐔[Fin 8] ∧\n      Qatlib.Concepts.Execution.WorkspaceCP.IsIsometry Qatlib.Concepts.QuditTeleport.TeleportCore.teleportInitialFrame ∧\n        Qatlib.Concepts.Execution.WorkspaceCP.IsIsometry\n            Qatlib.Concepts.QuditTeleport.TeleportCore.teleportPreparedFrame ∧\n          Qatlib.Concepts.QuditTeleport.TeleportCore.teleportPreparedFrame =\n            Qatlib.Concepts.QuditTeleport.TeleportCore.teleportPreparationGate *\n              Qatlib.Concepts.QuditTeleport.TeleportCore.teleportInitialFrame",
+    "statement_sha256": "298f949592ed0100345a4f2a0d005db68754dbd15bff0d2919b6db108c295011",
+    "note": "Collects normalization and amplitude formulas for the Bell resource, unitarity of\npreparation, and the isometry and factorization properties of the embedding frames\n[BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.TeleportCore.qudit_actual_entangled_reference_recovery": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.TeleportCore.CountedQuditTeleportation",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/TeleportCore/CountedQuditTeleportation.lean",
+    "statement": "theorem qudit_actual_entangled_reference_recovery : ∀ (n R : ℕ) [inst : NeZero n] (X : Matrix (Fin n × Fin R) (Fin n × Fin R) ℂ),\n  (∀ (o : Fin n × Fin n),\n      Qatlib.Concepts.QuditTeleport.TeleportCore.quditActualReferenceCore n R o X = (1 / ↑n ^ 2) • X) ∧\n    ∑ o, Qatlib.Concepts.QuditTeleport.TeleportCore.quditActualReferenceCore n R o X = X",
+    "statement_sha256": "8f120eb2b6dc7dfdbed410dfeef78e04384f95f2a55a5662c5ace0a93f5622d3",
+    "note": "Each actual qudit branch acts as `1 / n²` times the identity on any input and finite\nreference operator, and summing the branches recovers that operator\n[BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.TeleportCore.qudit_actual_fixed_width_message": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.TeleportCore.CountedQuditTeleportation",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/TeleportCore/CountedQuditTeleportation.lean",
+    "statement": "theorem qudit_actual_fixed_width_message : ∀ (n k : ℕ),\n  n ≤ 2 ^ k →\n    (∀ (o : Fin n × Fin n),\n        (Qatlib.Concepts.QuditTeleport.TeleportCore.quditMessage n k o).length = 2 * k ∧\n          Qatlib.Concepts.QuditTeleport.TeleportCore.quditDecodeMessage n k\n              (Qatlib.Concepts.QuditTeleport.TeleportCore.quditMessage n k o) =\n            some o) ∧\n      Function.Injective (Qatlib.Concepts.QuditTeleport.TeleportCore.quditMessage n k) ∧\n        Fintype.card (Fin n × Fin n) = n * n ∧ n ≤ 2 ^ Nat.clog 2 n",
+    "statement_sha256": "77d2e32662e08ae168ff0156b7663ba7cef74398942001a14cc86056c6262620",
+    "note": "When `n ≤ 2^k`, qudit outcome messages have length `2 * k`, decode correctly, and\ndistinguish all `n²` outcomes. Also records the bound `n ≤ 2 ^ Nat.clog 2 n` for choosing a\nwidth [BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.TeleportCore.qudit_actual_instrument_and_conditional_recovery": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.TeleportCore.QuditTeleportationInstrument",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/TeleportCore/QuditTeleportationInstrument.lean",
+    "statement": "theorem qudit_actual_instrument_and_conditional_recovery : ∀ (n : ℕ) [inst : NeZero n],\n  ∃ I,\n    (∀ (rho : Qatlib.Foundations.PureStateMath.Operator n) (o : Fin n × Fin n),\n        (I.branch o) rho = Qatlib.Concepts.QuditTeleport.TeleportCore.quditActualBranchCore n o rho) ∧\n      (∀ (rho : Qatlib.Foundations.PureStateMath.Operator n), I.forget.map rho = rho) ∧\n        ∀ (rho : Qatlib.Foundations.PureStateMath.Operator n),\n          Qatlib.Foundations.PureStateMath.IsDensityOperator rho →\n            ∀ (o : Fin n × Fin n),\n              Qatlib.Concepts.AdaptiveCP.BranchTrace.instrumentProb I rho o = 1 / ↑n ^ 2 ∧\n                ∀ (hp : 0 < Qatlib.Concepts.AdaptiveCP.BranchTrace.instrumentProb I rho o),\n                  I.conditionalState rho o hp = rho",
+    "statement_sha256": "5a9e347f9ebe4b7a28f6487a3214deb84baabcdd28db31d8b303b342d049e6a7",
+    "note": "In every positive dimension the actual qudit branches form an instrument whose forgotten\nchannel is the identity. For density inputs every outcome has probability `1 / n²` and its\nconditional corrected state is the input [BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.TeleportCore.qudit_actual_kraus_complete_and_branch_bridge": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.TeleportCore.QuditTeleportationInstrument",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/TeleportCore/QuditTeleportationInstrument.lean",
+    "statement": "theorem qudit_actual_kraus_complete_and_branch_bridge : ∀ (n : ℕ) [inst : NeZero n],\n  ∑ o,\n        Matrix.conjTranspose (Qatlib.Concepts.QuditTeleport.TeleportCore.quditBranchKraus n o) *\n          Qatlib.Concepts.QuditTeleport.TeleportCore.quditBranchKraus n o =\n      1 ∧\n    ∑ o,\n          (Qatlib.Concepts.QuditTeleport.TeleportCore.quditCorrection n o *\n                Qatlib.Concepts.QuditTeleport.TeleportCore.quditBranchKraus n o).conjTranspose *\n            (Qatlib.Concepts.QuditTeleport.TeleportCore.quditCorrection n o *\n              Qatlib.Concepts.QuditTeleport.TeleportCore.quditBranchKraus n o) =\n        1 ∧\n      ∀ (rho : Qatlib.Foundations.PureStateMath.Operator n) (o : Fin n × Fin n),\n        Qatlib.Concepts.QuditTeleport.TeleportCore.quditActualBranchCore n o rho =\n            (Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch\n                (Qatlib.Concepts.QuditTeleport.TeleportCore.quditCorrection n o *\n                  Qatlib.Concepts.QuditTeleport.TeleportCore.quditBranchKraus n o))\n              rho ∧\n          Qatlib.Concepts.QuditTeleport.TeleportCore.quditActualBranchCore n o rho = (1 / ↑n ^ 2) • rho",
+    "statement_sha256": "ef1ef1fa81257c005ab4b46d08f0148e434ba8f9aabdd3238295369aec92c5ea",
+    "note": "Raw and corrected qudit Kraus families are complete, and every actual circuit branch equals\nconjugation by its corrected Kraus operator. Each branch sends the input to `1 / n²` times\nitself [BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.TeleportCore.qudit_actual_program_legality_and_counts": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.TeleportCore.CountedQuditTeleportation",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/TeleportCore/CountedQuditTeleportation.lean",
+    "statement": "theorem qudit_actual_program_legality_and_counts : ∀ (n : ℕ) [inst : NeZero n],\n  Qatlib.Concepts.AdversaryBounds.AdvDuality.observedWellFormed\n      (Qatlib.Concepts.QuditTeleport.TeleportCore.quditProgram n) ∧\n    Qatlib.Concepts.ShadowModels.ShadowChannel.observedLeafCount\n          (Qatlib.Concepts.QuditTeleport.TeleportCore.quditProgram n) =\n        n * n ∧\n      (Qatlib.Concepts.ShadowModels.ShadowChannel.observedKrausLeaves 1\n            (Qatlib.Concepts.QuditTeleport.TeleportCore.quditProgram n) =\n          List.ofFn fun k =>\n            Qatlib.Concepts.QuditTeleport.TeleportCore.quditProgramLeaf n\n              ((Qatlib.Concepts.QuditTeleport.TeleportCore.quditOutcomeEquiv n).symm k)) ∧\n        ∀ (o : Fin n × Fin n),\n          (Qatlib.Concepts.QuditTeleport.TeleportCore.quditProgramLeaf n o).accepted = true ∧\n            (Qatlib.Concepts.QuditTeleport.TeleportCore.quditProgramLeaf n o).queries = 0 ∧\n              (Qatlib.Concepts.QuditTeleport.TeleportCore.quditProgramLeaf n o).gates = 6 ∧\n                (Qatlib.Concepts.QuditTeleport.TeleportCore.quditProgramLeaf n o).measurements = 1 ∧\n                  (Qatlib.Concepts.QuditTeleport.TeleportCore.quditProgramLeaf n o).outcomes =\n                    [(n * n, ↑((Qatlib.Concepts.QuditTeleport.TeleportCore.quditOutcomeEquiv n) o))]",
+    "statement_sha256": "ba28b713911add99d0b4cfc0ceb0be80db2b33f2737349c97facd417b84ce6ff",
+    "note": "In every positive dimension the qudit program is well formed, has `n²` leaves, and\nenumerates them by the outcome encoding. Each leaf is accepted with zero queries, six gates,\none measurement, and its encoded outcome record [BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.TeleportCore.qudit_actual_resource_decoding_and_correction": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.TeleportCore.QuditTeleportationProtocol",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/TeleportCore/QuditTeleportationProtocol.lean",
+    "statement": "theorem qudit_actual_resource_decoding_and_correction : ∀ (n : ℕ) [inst : NeZero n] (r : Qatlib.Concepts.QuditTeleport.TeleportCore.QuditTriple n) (j : Fin n),\n  (Qatlib.Concepts.QuditTeleport.TeleportCore.quditPreparedFrame n\n        ((Qatlib.Concepts.QuditTeleport.TeleportCore.quditRegisterEquiv n) r) j =\n      if r.1.1 = j then Qatlib.Concepts.QuditTeleport.TeleportCore.quditResource n (r.1.2, r.2) else 0) ∧\n    ∀ (o : Fin n × Fin n),\n      Qatlib.Concepts.QuditTeleport.TeleportCore.quditBranchKraus n o =\n          (1 / ↑n) •\n            (Qatlib.Concepts.QuditTeleport.TeleportCore.quditX n ((ZMod.finEquiv n) o.2) *\n              Qatlib.Concepts.QuditTeleport.TeleportCore.quditZ n (-(ZMod.finEquiv n) o.1)) ∧\n        Qatlib.Concepts.QuditTeleport.TeleportCore.quditCorrection n o *\n            Qatlib.Concepts.QuditTeleport.TeleportCore.quditBranchKraus n o =\n          (1 / ↑n) • 1",
+    "statement_sha256": "2e5f7d66b7a63897f935535e7d00f3cb5a94f1a1261248a236d2eecfdb37d0c2",
+    "note": "Collects the prepared resource frame identity, the decoded Weyl branch formula, and\ncancellation of each branch by Bob's correction to `1 / n` times the identity\n[BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.TeleportCore.qudit_compact_message_decode": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.TeleportCore.CompactMessage",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/TeleportCore/CompactMessage.lean",
+    "statement": "theorem qudit_compact_message_decode : ∀ (n : ℕ) (o : Fin n × Fin n),\n  (Qatlib.Concepts.QuditTeleport.TeleportCore.quditCompactMessage n o).length = Nat.clog 2 (n * n) ∧\n    Qatlib.Concepts.QuditTeleport.TeleportCore.quditCompactDecode n\n        (Qatlib.Concepts.QuditTeleport.TeleportCore.quditCompactMessage n o) =\n      some o",
+    "statement_sha256": "721d672a455045abaac81474b898364468655da4a2db2ce5c6f869c16a9a9828",
+    "note": "The joint packet has the prescribed width and decodes to the exact\nmeasurement outcome.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.TeleportCore.qudit_qutrit_entangled_and_trivial_consumers": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.TeleportCore.CountedQuditTeleportation",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/TeleportCore/CountedQuditTeleportation.lean",
+    "statement": "theorem qudit_qutrit_entangled_and_trivial_consumers : Qatlib.Foundations.PureStateMath.IsDensityOperator\n    (Qatlib.Foundations.PureStateMath.BornBridge.relabelGate\n      (Qatlib.Concepts.QuditTeleport.TeleportCore.quditOutcomeEquiv 3)\n      (Qatlib.Concepts.QuditTeleport.TeleportCore.quditEntangledDensity 3)) ∧\n  (Qatlib.Concepts.QuditTeleport.TeleportCore.quditEntangledDensity 3).traceLeft = (1 / 3) • 1 ∧\n    (Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch\n            (Qatlib.Concepts.QuditTeleport.TeleportCore.quditBranchKraus 3 (0, 1)))\n          (Qatlib.Foundations.PureStateMath.Reflection.outerProduct (Qatlib.Foundations.PureStateMath.Ket 0)) ≠\n        (1 / 9) • Qatlib.Foundations.PureStateMath.Reflection.outerProduct (Qatlib.Foundations.PureStateMath.Ket 0) ∧\n      ∑ o,\n            Qatlib.Concepts.QuditTeleport.TeleportCore.quditActualReferenceCore 3 3 o\n              (Qatlib.Concepts.QuditTeleport.TeleportCore.quditEntangledDensity 3) =\n          Qatlib.Concepts.QuditTeleport.TeleportCore.quditEntangledDensity 3 ∧\n        (∀ (o : Fin 3 × Fin 3),\n            Qatlib.Concepts.QuditTeleport.TeleportCore.quditDecodeMessage 3 2\n                (Qatlib.Concepts.QuditTeleport.TeleportCore.quditMessage 3 2 o) =\n              some o) ∧\n          ∀ (rho : Qatlib.Foundations.PureStateMath.Operator 1),\n            Qatlib.Concepts.QuditTeleport.TeleportCore.quditActualBranchCore 1 (0, 0) rho = rho",
+    "statement_sha256": "aeb9231a295be7d33b6ba8df3bdc1da1b7c869db2632dd525746aa23392dd27e",
+    "note": "Collects qutrit density, marginal, uncorrected branch, reference recovery, and message\ndecoding examples. It also states that the unique branch in dimension one is the identity\n[BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QuditTeleport.TeleportCore.qudit_resource_and_weyl_access_laws": {
+    "module": "Qatlib.Concepts.Information.Communication.QuditTeleport.TeleportCore.QuditTeleportationProtocol",
+    "file": "Qatlib/Concepts/Information/Communication/QuditTeleport/TeleportCore/QuditTeleportationProtocol.lean",
+    "statement": "theorem qudit_resource_and_weyl_access_laws : ∀ (n : ℕ) [inst : NeZero n],\n  Qatlib.Foundations.PureStateMath.Normalized (Qatlib.Concepts.QuditTeleport.TeleportCore.quditResource n) ∧\n    Qatlib.Concepts.Execution.WorkspaceCP.IsIsometry (Qatlib.Concepts.QuditTeleport.TeleportCore.quditInitialFrame n) ∧\n      (∀ (b : ZMod n), Qatlib.Concepts.QuditTeleport.TeleportCore.quditX n b ∈ 𝐔[Fin n]) ∧\n        (∀ (a : ZMod n), Qatlib.Concepts.QuditTeleport.TeleportCore.quditZ n a ∈ 𝐔[Fin n]) ∧\n          Qatlib.Concepts.QuditTeleport.TeleportCore.quditSUM n ∈ 𝐔[Fin n × Fin n]",
+    "statement_sha256": "73f4cd86cc4d7baa907a08b096f0186979dbce949c672822bbd18051e19f88ae",
+    "note": "In every positive dimension, the qudit resource is normalized, the initial frame is an\nisometry, and the Weyl shift, phase, and SUM gates are unitary\n[BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport.bell_corrected_branch_mass_and_identity_channel": {
+    "module": "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport",
+    "file": "Qatlib/Papers/QTeleport93/MainResults/SpinHalfTeleport.lean",
+    "statement": "theorem bell_corrected_branch_mass_and_identity_channel : ∀ (ρ : Qatlib.Foundations.PureStateMath.Operator 2),\n  (∀ (o : Bool × Bool),\n      (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportCorrectedInstrument.branch o) ρ = (1 / 4) • ρ ∧\n        Qatlib.Concepts.AdaptiveCP.BranchTrace.instrumentProb\n            Qatlib.Concepts.QuditTeleport.TeleportCore.teleportCorrectedInstrument ρ o =\n          (Matrix.trace ρ).re / 4) ∧\n    Qatlib.Concepts.QuditTeleport.TeleportCore.teleportCorrectedInstrument.forget.map ρ = ρ",
+    "statement_sha256": "01f5c2d1b9392cbf3d4acbf0a06e633e6f6b9ae86014091431bc170f9b931511",
+    "note": "Every corrected branch is `ρ / 4`, and their sum is `ρ`, realizing the\nteleportation protocol of [Bennett et al.][BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport.bell_decode_unitary_and_branch_operators": {
+    "module": "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport",
+    "file": "Qatlib/Papers/QTeleport93/MainResults/SpinHalfTeleport.lean",
+    "statement": "theorem bell_decode_unitary_and_branch_operators : Qatlib.Concepts.QuditTeleport.TeleportCore.teleportDecodeGate ∈ 𝐔[Fin 8] ∧\n  ∀ (o : Bool × Bool),\n    Qatlib.Concepts.QuditTeleport.TeleportCore.teleportBranchKraus o =\n      (1 / 2) •\n        Qatlib.Foundations.PureStateMath.BornBridge.relabelGate Qatlib.Foundations.PureStateMath.boolEquivFin2\n          ((if o.2 = true then Qatlib.Foundations.PureStateMath.PauliX else 1) *\n            if o.1 = true then Qatlib.Foundations.PureStateMath.PauliZ else 1)",
+    "statement_sha256": "9aff904ed27c7994c0d6f663b54b451cf508d9fb2669183c11f3fb4c8e70562d",
+    "note": "The Bell decoding gate is unitary, and each branch Kraus operator is one half of the\nrelabeled Pauli product selected by the outcome bits.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport.bell_density_operator_conditional_recovery": {
+    "module": "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport",
+    "file": "Qatlib/Papers/QTeleport93/MainResults/SpinHalfTeleport.lean",
+    "statement": "theorem bell_density_operator_conditional_recovery : ∀ (ρ : Qatlib.Foundations.PureStateMath.Operator 2),\n  Qatlib.Foundations.PureStateMath.IsDensityOperator ρ →\n    ∀ (o : Bool × Bool),\n      Qatlib.Concepts.AdaptiveCP.BranchTrace.instrumentProb\n            Qatlib.Concepts.QuditTeleport.TeleportCore.teleportCorrectedInstrument ρ o =\n          1 / 4 ∧\n        ∀\n          (h :\n            0 <\n              Qatlib.Concepts.AdaptiveCP.BranchTrace.instrumentProb\n                Qatlib.Concepts.QuditTeleport.TeleportCore.teleportCorrectedInstrument ρ o),\n          Qatlib.Concepts.QuditTeleport.TeleportCore.teleportCorrectedInstrument.conditionalState ρ o h = ρ",
+    "statement_sha256": "6f1e87f4f687faaf88cd88a8eec0b8c059560d4043b6abe51e6e5da85e65e38e",
+    "note": "For every qubit density operator, each corrected Bell outcome has probability one quarter\nand its conditional state equals the input [BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport.bell_outcome_two_bit_message_encoding": {
+    "module": "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport",
+    "file": "Qatlib/Papers/QTeleport93/MainResults/SpinHalfTeleport.lean",
+    "statement": "theorem bell_outcome_two_bit_message_encoding : (∀ (o : Bool × Bool), (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportMessage o).length = 2) ∧\n  Function.Injective Qatlib.Concepts.QuditTeleport.TeleportCore.teleportMessage ∧ Fintype.card (Bool × Bool) = 4",
+    "statement_sha256": "dc47eb4d56d4c2a602eef0cb68721bd29b95b0a69c4b4f83edd2c5355f3045ef",
+    "note": "Each of the four Bell outcomes has an injective classical encoding of length two bits.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport.bell_pauli_correction_mul_kraus_eq_half_identity": {
+    "module": "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport",
+    "file": "Qatlib/Papers/QTeleport93/MainResults/SpinHalfTeleport.lean",
+    "statement": "theorem bell_pauli_correction_mul_kraus_eq_half_identity : ∀ (o : Bool × Bool),\n  Qatlib.Concepts.QuditTeleport.TeleportCore.teleportCorrection o ∈ 𝐔[Fin 2] ∧\n    Qatlib.Concepts.QuditTeleport.TeleportCore.teleportCorrection o *\n        Qatlib.Concepts.QuditTeleport.TeleportCore.teleportBranchKraus o =\n      (1 / 2) • 1",
+    "statement_sha256": "8a4b5d07afe679a7f1cd9a7191e88d60600191cf5b7d46a7c3a47c0bd5c36597",
+    "note": "Every prescribed Pauli correction is unitary and turns its Bell branch Kraus operator into\none half of the identity.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport.bell_program_branch_eq_corrected_instrument_branch": {
+    "module": "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport",
+    "file": "Qatlib/Papers/QTeleport93/MainResults/SpinHalfTeleport.lean",
+    "statement": "theorem bell_program_branch_eq_corrected_instrument_branch : ∀ (o : Bool × Bool),\n  Qatlib.Concepts.QuditTeleport.TeleportCore.teleportActualBranchMap o =\n    Qatlib.Concepts.QuditTeleport.TeleportCore.teleportCorrectedInstrument.branch o",
+    "statement_sha256": "837986dc0b025de4a1a88208050b6a58a520b2bf5598e94b51fb9d42598eba75",
+    "note": "Each branch map of the actual qubit teleportation program equals the corresponding branch of\nthe corrected instrument.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport.bell_reference_branch_scaling_and_recovery": {
+    "module": "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport",
+    "file": "Qatlib/Papers/QTeleport93/MainResults/SpinHalfTeleport.lean",
+    "statement": "theorem bell_reference_branch_scaling_and_recovery : ∀ (R : ℕ) (ρ : Matrix (Fin 2 × Fin R) (Fin 2 × Fin R) ℂ) (o : Bool × Bool),\n  Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n        (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportActualBranchMap o) ρ =\n      (1 / 4) • ρ ∧\n    ∑ o,\n        Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n          (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportActualBranchMap o) ρ =\n      ρ",
+    "statement_sha256": "468b73310dde1dcf0efed7f0c13945b07af0758db00f371869100377bdb8e241",
+    "note": "Teleportation recovers the input even with an untouched finite reference;\neach classical outcome contributes one quarter of the joint operator\n[BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport.bell_resource_and_preparation_frame": {
+    "module": "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport",
+    "file": "Qatlib/Papers/QTeleport93/MainResults/SpinHalfTeleport.lean",
+    "statement": "theorem bell_resource_and_preparation_frame : Qatlib.Foundations.PureStateMath.Normalized Qatlib.Concepts.QuditTeleport.TeleportCore.teleportBellResource ∧\n  (∀ (b c : Bool),\n      Qatlib.Concepts.QuditTeleport.TeleportCore.teleportBellResource (b, c) = ↑(if b = c then (√2)⁻¹ else 0)) ∧\n    Qatlib.Concepts.QuditTeleport.TeleportCore.teleportPreparationGate ∈ 𝐔[Fin 8] ∧\n      Qatlib.Concepts.Execution.WorkspaceCP.IsIsometry Qatlib.Concepts.QuditTeleport.TeleportCore.teleportInitialFrame ∧\n        Qatlib.Concepts.Execution.WorkspaceCP.IsIsometry\n            Qatlib.Concepts.QuditTeleport.TeleportCore.teleportPreparedFrame ∧\n          Qatlib.Concepts.QuditTeleport.TeleportCore.teleportPreparedFrame =\n            Qatlib.Concepts.QuditTeleport.TeleportCore.teleportPreparationGate *\n              Qatlib.Concepts.QuditTeleport.TeleportCore.teleportInitialFrame",
+    "statement_sha256": "a7b11da9e571af20d0d6081523f597ac522348363f3fdde1c519fcf2191230a0",
+    "note": "The Bell resource is normalized with matching index amplitudes `1 / sqrt 2`, and the unitary\npreparation gate carries the initial isometric frame to the prepared frame.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport.singlet_to_bell_convention_branch_bridge": {
+    "module": "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport",
+    "file": "Qatlib/Papers/QTeleport93/MainResults/SpinHalfTeleport.lean",
+    "statement": "theorem singlet_to_bell_convention_branch_bridge : Qatlib.Concepts.QuditTeleport.DepolarizingLaw.SingletConventionBridge",
+    "statement_sha256": "2a89294dea066813cac25b5643224abd846e814d5316719fec3c2f7287fa5301",
+    "note": "Relates singlet convention branches to signed, relabeled Bell branches and shows that each\ncorrected singlet branch gives one quarter of the input [BennettEtAl1993Teleportation].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport.uncorrected_bell_density_operator_maximally_mixed": {
+    "module": "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport",
+    "file": "Qatlib/Papers/QTeleport93/MainResults/SpinHalfTeleport.lean",
+    "statement": "theorem uncorrected_bell_density_operator_maximally_mixed : ∀ (ρ : Qatlib.Foundations.PureStateMath.Operator 2),\n  Qatlib.Foundations.PureStateMath.IsDensityOperator ρ →\n    ∑ o,\n        (Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch\n            (Qatlib.Concepts.QuditTeleport.TeleportCore.teleportBranchKraus o))\n          ρ =\n      (1 / 2) • 1",
+    "statement_sha256": "323ee2088a57279ff89409acf90fa54901abba9453db10eff2b13f67cfad961a",
+    "note": "For every qubit density operator, summing the uncorrected Bell branches gives the maximally\nmixed state `1 / 2` times the identity.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport.uncorrected_teleportation_depolarizing": {
+    "module": "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport",
+    "file": "Qatlib/Papers/QTeleport93/MainResults/SpinHalfTeleport.lean",
+    "statement": "theorem uncorrected_teleportation_depolarizing : Qatlib.Concepts.QuditTeleport.DepolarizingLaw.TeleportGuessingDepolarizing",
+    "statement_sha256": "4745cc434a5c8a1411e3e1d26e4f0e49773810233e2dbf097d053f5ceb9a0d9b",
+    "note": "Summing uncorrected teleportation branches gives the input trace times the maximally mixed\noperator for both qubits and positive dimensional qudits.",
+    "note_source": "docstring"
+  }
+}

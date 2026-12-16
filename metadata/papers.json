@@ -17,5 +17,143 @@
     "theorems": 3,
     "title": "Controlled quantum teleportation and secure direct communication",
     "year": "2004"
+  },
+  "LiftingWu25": {
+    "arxiv_id": "2511.17227",
+    "authors": [
+      "Xudong Wu",
+      "Guangxu Yang",
+      "Penghui Yao"
+    ],
+    "cited_by": [],
+    "claims": 17,
+    "file": "metadata/papers/LiftingWu25.json",
+    "modules": [
+      "QatlibQuantumCommunication.Papers.LiftingWu25.DenseLift.GadgetTrace",
+      "QatlibQuantumCommunication.Papers.LiftingWu25.DenseLift.WalshBias",
+      "QatlibQuantumCommunication.Papers.LiftingWu25.DenseLift.WitnessBounds",
+      "QatlibQuantumCommunication.Papers.LiftingWu25.HybridTree.QueryBudget",
+      "QatlibQuantumCommunication.Papers.LiftingWu25.ProtocolSetup.HybridModel",
+      "QatlibQuantumCommunication.Papers.LiftingWu25.ProtocolSetup.SensitivityEntropic",
+      "QatlibQuantumCommunication.Papers.LiftingWu25.Tradeoff.DegreeTradeoff"
+    ],
+    "supplemental_results": 8,
+    "theorems": 29,
+    "title": "A Lifting Theorem for Hybrid Classical-Quantum Communication Complexity",
+    "year": "2025"
+  },
+  "PermInvariant25": {
+    "arxiv_id": "2508.09978",
+    "authors": [
+      "Sujeet Bhalerao",
+      "Felix Leditzky"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "file": "metadata/papers/PermInvariant25.json",
+    "modules": [
+      "QatlibQuantumCommunication.Papers.PermInvariant25.MainResults.Source.PaperModel"
+    ],
+    "supplemental_results": 16,
+    "theorems": 16,
+    "title": "Improving quantum communication rates with permutation-invariant codes",
+    "year": "2025"
+  },
+  "QTeleport93": {
+    "authors": [
+      "Charles H. Bennett",
+      "Gilles Brassard",
+      "Claude Crépeau",
+      "Richard Jozsa",
+      "Asher Peres",
+      "William K. Wootters"
+    ],
+    "cited_by": [],
+    "claims": 7,
+    "doi": "10.1103/PhysRevLett.70.1895",
+    "file": "metadata/papers/QTeleport93.json",
+    "modules": [
+      "Qatlib.Papers.QTeleport93.MainResults.SpinHalfTeleport",
+      "QatlibQuantumCommunication.Papers.QTeleport93.MainResults.ClassicalChannelBound.Basic",
+      "QatlibQuantumCommunication.Papers.QTeleport93.MainResults.ClassicalChannelBound.ChannelIdentity",
+      "QatlibQuantumCommunication.Papers.QTeleport93.MainResults.ClassicalChannelBound.ClassicalChannelCapacity",
+      "QatlibQuantumCommunication.Papers.QTeleport93.MainResults.ClassicalChannelBound.LocalInstrumentCode",
+      "QatlibQuantumCommunication.Papers.QTeleport93.MainResults.ClassicalChannelBound.PhysicalTeleporter",
+      "QatlibQuantumCommunication.Papers.QTeleport93.MainResults.ClassicalChannelBound.TeleporterMessageBound",
+      "QatlibQuantumCommunication.Papers.QTeleport93.MainResults.DenseCoding.Encoding",
+      "QatlibQuantumCommunication.Papers.QTeleport93.MainResults.DenseCoding.UnitaryBasisPOVM",
+      "QatlibQuantumCommunication.Papers.QTeleport93.MainResults.QuditGeneralization",
+      "QatlibQuantumCommunication.Papers.QTeleport93.MainResults.QuditResourceCommunication",
+      "QatlibQuantumCommunication.Papers.QTeleport93.MainResults.QuditResourceCommunicationDefs",
+      "QatlibQuantumCommunication.Papers.QTeleport93.MainResults.ResourceCharacterization"
+    ],
+    "supplemental_results": 4,
+    "theorems": 124,
+    "title": "Teleporting an Unknown Quantum State via Dual Classical and Einstein-Podolsky-Rosen Channels",
+    "year": "1993"
+  },
+  "RandCertLiu25": {
+    "arxiv_id": "2503.20498",
+    "authors": [
+      "Minzhao Liu",
+      "Ruslan Shaydulin",
+      "Pradeep Niroula",
+      "Matthew DeCross",
+      "Shih-Han Hung",
+      "Wen Yu Kon",
+      "Enrique Cervero-Martín",
+      "Kaushik Chakraborty",
+      "Omar Amer",
+      "Scott Aaronson",
+      "Atithi Acharya",
+      "Yuri Alexeev",
+      "K. Jordan Berg",
+      "Shouvanik Chakrabarti",
+      "Florian J. Curchod",
+      "Joan M. Dreiling",
+      "Neal Erickson",
+      "Cameron Foltz",
+      "Michael Foss-Feig",
+      "David Hayes",
+      "Travis S. Humble",
+      "Niraj Kumar",
+      "Jeffrey Larson",
+      "Danylo Lykov",
+      "Michael Mills",
+      "Steven A. Moses",
+      "Brian Neyenhuis",
+      "Shaltiel Eloul",
+      "Peter Siegfried",
+      "James Walker",
+      "Charles Lim",
+      "Marco Pistoia"
+    ],
+    "cited_by": [],
+    "claims": 15,
+    "file": "metadata/papers/RandCertLiu25.json",
+    "modules": [
+      "QatlibQuantumCommunication.Papers.RandCertLiu25.MainResults.AdversaryXebBound",
+      "QatlibQuantumCommunication.Papers.RandCertLiu25.MainResults.ArthurCounting",
+      "QatlibQuantumCommunication.Papers.RandCertLiu25.MainResults.CertifiedEntropyTheorem",
+      "QatlibQuantumCommunication.Papers.RandCertLiu25.MainResults.Collision",
+      "QatlibQuantumCommunication.Papers.RandCertLiu25.MainResults.EntropyReductionTheorems",
+      "QatlibQuantumCommunication.Papers.RandCertLiu25.MainResults.EventProbabilityTools",
+      "QatlibQuantumCommunication.Papers.RandCertLiu25.MainResults.ExtractorSoundness",
+      "QatlibQuantumCommunication.Papers.RandCertLiu25.MainResults.GapLemma",
+      "QatlibQuantumCommunication.Papers.RandCertLiu25.MainResults.HeavyHitterProbability",
+      "QatlibQuantumCommunication.Papers.RandCertLiu25.MainResults.HeavyHitterRatio",
+      "QatlibQuantumCommunication.Papers.RandCertLiu25.MainResults.HoeffdingApproximation",
+      "QatlibQuantumCommunication.Papers.RandCertLiu25.MainResults.PorterThomasMoments",
+      "QatlibQuantumCommunication.Papers.RandCertLiu25.MainResults.SamplingPromise",
+      "QatlibQuantumCommunication.Papers.RandCertLiu25.MainResults.SetGapLemma",
+      "QatlibQuantumCommunication.Papers.RandCertLiu25.MainResults.StatementBank",
+      "QatlibQuantumCommunication.Papers.RandCertLiu25.MainResults.ThresholdCorollary",
+      "QatlibQuantumCommunication.Papers.RandCertLiu25.MainResults.ThresholdGapExistence",
+      "QatlibQuantumCommunication.Papers.RandCertLiu25.MainResults.ThresholdMatching.MatchingProbability"
+    ],
+    "supplemental_results": 5,
+    "theorems": 61,
+    "title": "Certified randomness using a trapped-ion quantum processor",
+    "year": "2025"
   }
 }

@@ -1,0 +1,10 @@
+{
+  "Qatlib.Papers.QTeleport93.MainResults.ClassicalChannelBound.StochasticChannel.prob_nonneg": {
+    "note": "For every StochasticChannel and every input m and output y, the transition probability self.prob m y is nonnegative.",
+    "statement_sha256": "71c8d552d1646a3e3f9bef45fa373b93997ec4bd8bddeee1192e6d82a3017563"
+  },
+  "Qatlib.Papers.QTeleport93.MainResults.ClassicalChannelBound.StochasticChannel.sum_prob": {
+    "note": "For every StochasticChannel and every input m, the transition probabilities self.prob m y sum over all outputs y to 1.",
+    "statement_sha256": "dd8215c9fb1dd1cf6b834358b0e269230aa52c2165e29ff490a37d91a49986da"
+  }
+}
