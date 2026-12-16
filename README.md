@@ -1,38 +1,46 @@
-# Quantum communication and networks
+<div align="center">
 
-[简体中文](README.zh.md) · [Planning and receipts](https://github.com/quantum-atlas-ai/QatlibQuantumCommunication/issues) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
+# Qatlib · Quantum communication and networks
 
-Teleportation, coding, quantum networks, key distribution and secret sharing. The [scope](workflow/scope.json) assigns 818 [candidate papers](workflow/candidates.csv) to this repository. None have been admitted or registered. The Lean root has no domain declarations. Batch 104 is the final audit.
+[简体中文](README.zh.md) · [Papers](https://quantum-atlas-ai.github.io/qatlib/en/papers.html?repo=QatlibQuantumCommunication) · [Findings](https://quantum-atlas-ai.github.io/qatlib/en/papers.html?repo=QatlibQuantumCommunication&tab=errata) · [Dependencies & builds](https://quantum-atlas-ai.github.io/qatlib/en/papers.html?tab=build) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
 
-We formalize original research papers. Reviews, surveys, tutorials, lecture notes and textbooks help locate primary sources. They remain available for citation and do not count as new formalization targets.
+</div>
 
-| Group | Topic | Candidates | Batches |
-|---|---|---:|---:|
-| B11 | Teleportation and remote state preparation | 103 | 1–13 |
-| B16 | One-shot information and source coding | 94 | 14–25 |
-| B12 | Repeaters, entanglement swapping and routing | 103 | 26–38 |
-| B18 | Device-independent key distribution and certified randomness | 104 | 39–51 |
-| B14 | Unassisted channel coding | 103 | 52–64 |
-| B15 | Entanglement-assisted communication and dense coding | 104 | 65–77 |
-| B17 | Trusted-device and measurement-device-independent key distribution | 103 | 78–90 |
-| B20 | Secret sharing and access structures | 104 | 91–103 |
+The library focuses on how quantum states and classical messages travel through noisy channels and networks. Topics include teleportation, channel coding, quantum repeaters, key distribution and secret sharing.
 
-## Paper review
+The [reading list](workflow/candidates.csv) is available for review. This library has not yet published paper-specific Lean results. The [source register](workflow/admitted.json) is empty.
 
-From the repository root, use Python 3.11 or later. Batches preserve the source order within each group and contain at most eight works. Only pinned editions with verified digests can be downloaded. The [admission list](workflow/admitted.json) is empty, so the download command makes no requests and writes no files.
+## Using this library
 
-```sh
-python3 -B scripts/fetch_papers.py --check
-python3 -B scripts/fetch_papers.py --list --batch 1
-python3 -m venv .paper-tools
-. .paper-tools/bin/activate
-python -m pip install 'qatlas-cli==0.34.0'
-python -B scripts/fetch_papers.py --download .papers --batch 1
+Install [elan](https://github.com/leanprover/elan) and run the commands from the repository root. The [toolchain](lean-toolchain) selects Lean 4.35.0. [Qatlib v2026.12.10](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.10) is the only direct [Lake dependency](lakefile.toml). You can build this library without cloning other domain repositories.
+
+The [root module](QatlibQuantumCommunication.lean) currently imports no Qatlib modules. The [import example](verification/Import.lean) shows how to load the package.
+
+```lean
+import QatlibQuantumCommunication
 ```
 
-## Independent build
+## Papers and findings
 
-Use Lean 4.35.0. The only direct dependency is [Qatlib v2026.12.10](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.10). The [baseline](workflow/baseline.json) records Metadata v2026.12.10 and the template revision. Other domain repositories are not required.
+We formalize results from original research papers. Reviews, surveys, tutorials, lecture notes and textbooks serve as background and help locate primary sources.
+
+### Source editions
+
+Use Python 3.11 or later to inspect the reading list. Until an edition and its digest have been verified, the download command retrieves no files.
+
+```sh
+python3 -m venv ../QatlibQuantumCommunication-paper-tools
+. ../QatlibQuantumCommunication-paper-tools/bin/activate
+python -m pip install 'qatlas-cli==0.34.0'
+python -B scripts/fetch_papers.py --list
+python -B scripts/fetch_papers.py --download ../QatlibQuantumCommunication-papers
+```
+
+## Verification
+
+The [version record](workflow/baseline.json) pairs [Qatlib v2026.12.10](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.10) with [Metadata v2026.12.10](https://github.com/quantum-atlas-ai/qatlib-metadata/releases/tag/v2026.12.10). The [Lake manifest](lake-manifest.json) fixes transitive dependencies. The [verification workflow](.github/workflows/verify.yml) lists all checks.
+
+These checks validate the package and reference data. The optional Lean check in GitHub Actions verifies the root module and its import example.
 
 ```sh
 python3 -B scripts/check.py lint
@@ -40,4 +48,4 @@ python3 -B scripts/check_work_identities.py
 python3 -B scripts/export_metadata.py
 ```
 
-Automatic checks cover the roster, package lock and source binding. The empty root imports no Qatlib modules and needs no Qatlib artifacts. Run the optional Lean check in the [workflow](.github/workflows/verify.yml) to verify the root and its import. Before admitting papers, enable source retrieval for fixed editions, a full build, lint, consumer tests, axiom checks, compiled declaration export and paper review.
+[Qatlib](https://github.com/quantum-atlas-ai/qatlib) · [Metadata v4](metadata/manifest.json) · [Optional certificates](https://github.com/quantum-atlas-ai/qatlib-certificates)
