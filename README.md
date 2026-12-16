@@ -4,6 +4,8 @@
 
 Teleportation, coding, quantum networks, key distribution and secret sharing. The [scope](workflow/scope.json) assigns 818 [candidate papers](workflow/candidates.csv) to this repository. None have been admitted or registered. The Lean root has no domain declarations. Batch 104 is the final audit.
 
+We formalize original research papers. Reviews, surveys, tutorials, lecture notes and textbooks help locate primary sources. They remain available for citation and do not count as new formalization targets.
+
 | Group | Topic | Candidates | Batches |
 |---|---|---:|---:|
 | B11 | Teleportation and remote state preparation | 103 | 1–13 |
