@@ -1,0 +1,819 @@
+batch,field,ordinal,topic,arxiv,qatlas_id,doi,title,url,status
+1,B11,1,B11,2501.18020,qa_01m0qvhfyb92qjn2bxh8k0s393,,Generalization of Bidirectional Controlled Hybrid Protocol of Quantum Teleportation and Remote State Preparation,https://arxiv.org/abs/2501.18020,pending_review
+1,B11,2,B11,1309.2470,qa_01m0qv2t6gk2tjbar615t3c58c,10.1007/s00340-013-5635-7,Remote state preparation of a photonic quantum state via quantum teleportation,https://arxiv.org/abs/1309.2470,pending_review
+1,B11,3,B11,2406.02277,qa_01m0qvgdexz4mpg47qdpwc2wg3,,Environment-induced Transitions in Many-body Quantum Teleportation,https://arxiv.org/abs/2406.02277,pending_review
+1,B11,4,B11,1905.02934,qa_01m0qv82kbvzvkpgjx91nsb4q9,,Correlated coherence as resource of remote state preparation and quantum teleportation,https://arxiv.org/abs/1905.02934,pending_review
+1,B11,5,B11,2310.09851,qa_01m0qvf45k3ngb3jfjve5w5h4a,,Robust quantum teleportation via a non-Markovian channel,https://arxiv.org/abs/2310.09851,pending_review
+1,B11,6,B11,2409.05675,qa_01m0qvgx3df54e24gn5fzzkehc,,Quantum teleportation of a qutrit state via a hypergraph state in a noisy environment,https://arxiv.org/abs/2409.05675,pending_review
+1,B11,7,B11,1802.07795,qa_01m0qv6n9awyq3kb0x91n767hr,10.1109/tit.2018.2811509,Communication Complexity of One-Shot Remote State Preparation,https://arxiv.org/abs/1802.07795,pending_review
+1,B11,8,B11,2103.04155,qa_01m0qvasb48yxq2fzzec90k4mv,10.1126/sciadv.abk0891,Experimental quantum teleportation of propagating microwaves,https://arxiv.org/abs/2103.04155,pending_review
+2,B11,9,B11,quant-ph/0104081,qa_01m0qtt38kbbqn5p3qahyvh57g,,The hidden cost of quantum teleportation and remote state preparation,https://arxiv.org/abs/quant-ph/0104081,pending_review
+2,B11,10,B11,1707.00934,qa_01m0qv62n4jkzkkb0mjk1s7frt,10.1038/nature23675,Ground-to-satellite quantum teleportation,https://arxiv.org/abs/1707.00934,pending_review
+2,B11,11,B11,2007.15249,qa_01m0qv9rdtandegcn388fc7pt0,,Quantum Teleportation for Control of Dynamic Systems and Autonomy,https://arxiv.org/abs/2007.15249,pending_review
+2,B11,12,B11,2311.00105,qa_01m0qvf9xezqnx3agkr5w2e7ky,10.1103/physreva.109.012612,Detecting quantum critical points at finite temperature via quantum teleportation: further models,https://arxiv.org/abs/2311.00105,pending_review
+2,B11,13,B11,1907.00608,qa_01m0qv8931mqs2nwa05n4jm5hh,10.1103/physreva.100.052325,Tri-partite non-maximally entangled mixed states as a resource for optimum controlled quantum teleportation fidelity,https://arxiv.org/abs/1907.00608,pending_review
+2,B11,14,B11,2309.01733,qa_01m0qvez7vsw78n80xgcrd9d22,,The effect of noisy environment on Secure Quantum Teleportation of uni-modal Gaussian states,https://arxiv.org/abs/2309.01733,pending_review
+2,B11,15,B11,quant-ph/0212164,qa_01m0qtv6atv3yc90mtkx7rdhbf,,Remote state preparation and measurement of single photon,https://arxiv.org/abs/quant-ph/0212164,pending_review
+2,B11,16,B11,1601.03726,qa_01m0qv4nhjarvrkbtewrhercb6,10.1007/s10773-016-3208-3,Analysis of control power in controlled remote state preparation schemes,https://arxiv.org/abs/1601.03726,pending_review
+3,B11,17,B11,2505.11398,qa_01m0qvj6ks9g282b5wnjxxzczq,10.1103/h84v-n7xv,Path superposition activating perfect quantum teleportation ability for separable states,https://arxiv.org/abs/2505.11398,pending_review
+3,B11,18,B11,2509.00804,qa_01m0qvk2mzaqqqv93qeh7d96v7,,Would the fidelity of quantum teleportation be increased by a local filtering operation near a dilaton black hole under decoherence?,https://arxiv.org/abs/2509.00804,pending_review
+3,B11,19,B11,1809.10901,qa_01m0qv791cy9440a3sqn6tk208,10.3390/e21030325,Entanglement 25 years after Quantum Teleportation: testing joint measurements in quantum networks,https://arxiv.org/abs/1809.10901,pending_review
+3,B11,20,B11,2412.10750,qa_01m0qvhc0tcjnrp94h04c2cx5s,,Chip-to-chip photonic quantum teleportation over optical fibers of 12.3km,https://arxiv.org/abs/2412.10750,pending_review
+3,B11,21,B11,quant-ph/0404004,qa_01m0qtw5h6ds2d8a00gp08gtte,10.1103/physreva.70.062306,Resources required for exact remote state preparation,https://arxiv.org/abs/quant-ph/0404004,pending_review
+3,B11,22,B11,1510.00476,qa_01m0qv4fkgf4f1n16d6r25d5vd,10.1364/optica.2.000832,Quantum teleportation over 100 km of fiber using highly-efficient superconducting nanowire single photon detectors,https://arxiv.org/abs/1510.00476,pending_review
+3,B11,23,B11,2412.20762,qa_01m0qvhd9p4dmn6pztj0wpn4tb,,Enhancing Privacy in Federated Learning through Quantum Teleportation Integration,https://arxiv.org/abs/2412.20762,pending_review
+3,B11,24,B11,2603.06596,qa_01m0qvmc76g0y35939jvjetzag,,Quantum Walks Assisted Bidirectional Remote State Preparation,https://arxiv.org/abs/2603.06596,pending_review
+4,B11,25,B11,1409.0833,qa_01m0qv3jrq400mpm9vhkgjrw0e,10.1007/s11128-015-1038-5,Controlled bidirectional remote state preparation in noisy environment: A generalized view,https://arxiv.org/abs/1409.0833,pending_review
+4,B11,26,B11,2303.13866,qa_01m0qve34xxdftsr9g3e7xrg24,10.1038/s41377-023-01158-7,Hertz-rate metropolitan quantum teleportation,https://arxiv.org/abs/2303.13866,pending_review
+4,B11,27,B11,0710.0242,qa_01m0qtywvpv3hpancp6w4k7xsy,10.1103/physreva.77.022314,High-fidelity continuous-variable quantum teleportation toward multi-step quantum operations,https://arxiv.org/abs/0710.0242,pending_review
+4,B11,28,B11,1210.1282,qa_01m0qv21vd8r9nwtj6bgqfgccm,10.1364/oe.20.023126,Experimental quantum teleportation over a high-loss free-space channel,https://arxiv.org/abs/1210.1282,pending_review
+4,B11,29,B11,2505.05743,qa_01m0qvj82vjr3jqde7ccsk8ryw,10.1103/mfn6-bndl,Quantum Teleportation in Non-equilibrium Environments and Fixed-point Fidelity,https://arxiv.org/abs/2505.05743,pending_review
+4,B11,30,B11,2602.11218,qa_01m0qvm4br6sangex2b8gamx5h,,Notes on Bell states and quantum teleportation,https://arxiv.org/abs/2602.11218,pending_review
+4,B11,31,B11,1205.3909,qa_01m0qv1q42bpvwbm02kkt0r8xm,10.1038/nature11472,Quantum teleportation using active feed-forward between two Canary Islands,https://arxiv.org/abs/1205.3909,pending_review
+4,B11,32,B11,2602.08345,qa_01m0qvm3d2qv2hk6s36shg6cf2,,The simplified quantum circuits for implementing quantum teleportation,https://arxiv.org/abs/2602.08345,pending_review
+5,B11,33,B11,0710.3259,qa_01m0qtyx8mjrs5spww90j39535,10.1140/epjst/e2008-00715-x,Continuous variable quantum teleportation with sculptured and noisy non-Gaussian resources,https://arxiv.org/abs/0710.3259,pending_review
+5,B11,34,B11,1512.05052,qa_01m0qv4jrb0dn4x5za1wbb99mg,,Noise effects and perfect controlled remote state preparation,https://arxiv.org/abs/1512.05052,pending_review
+5,B11,35,B11,2402.02343,qa_01m0qvfqj6dar6xved3c377tyk,10.1103/physreva.110.012442,Noise mitigation in quantum teleportation,https://arxiv.org/abs/2402.02343,pending_review
+5,B11,36,B11,2512.23388,qa_01m0qvkrfx6y00t556qnccbk9p,,Practical quantum teleportation with finite-energy codebooks,https://arxiv.org/abs/2512.23388,pending_review
+5,B11,37,B11,1306.6873,qa_01m0qv2kh4mcr07rrzfzejat5z,10.1103/physreva.88.022315,Quantum discord and remote state preparation,https://arxiv.org/abs/1306.6873,pending_review
+5,B11,38,B11,2007.04658,qa_01m0qv9q04xajemharsf9y9aej,10.1103/physreva.104.052429,Identifying genuine quantum teleportation,https://arxiv.org/abs/2007.04658,pending_review
+5,B11,39,B11,quant-ph/0605171,qa_01m0qtxwmr8rrfd1bgppkrt1qx,10.1088/0256-307x/24/2/007,The classical capacity for continuous variable teleportation channel,https://arxiv.org/abs/quant-ph/0605171,pending_review
+5,B11,40,B11,1505.07831,qa_01m0qv456x6y9dtdctbv201hfj,10.1038/nphoton.2015.154,Advances in Quantum Teleportation,https://arxiv.org/abs/1505.07831,pending_review
+6,B11,41,B11,2102.00010,qa_01m0qvakpygj2vmka81qza7dd2,10.1103/physrevx.12.031013,Many-body quantum teleportation via operator spreading in the traversable wormhole protocol,https://arxiv.org/abs/2102.00010,pending_review
+6,B11,42,B11,2103.11536,qa_01m0qvarvyav299f4d5vrgxx15,10.1007/s11128-021-03155-4,General condition of quantum teleportation by one-dimensional quantum walks,https://arxiv.org/abs/2103.11536,pending_review
+6,B11,43,B11,1612.01136,qa_01m0qv5hsnpsjrfb1h0r2nxstg,,Nonlocality in Remote State Preparation vis-a-vis Teleportation,https://arxiv.org/abs/1612.01136,pending_review
+6,B11,44,B11,2504.07320,qa_01m0qvj32k5hy04hmdkytw5315,,Optimizing Multi-Hop Quantum Communication using Bidirectional Quantum Teleportation Protocol,https://arxiv.org/abs/2504.07320,pending_review
+6,B11,45,B11,quant-ph/0202172,qa_01m0qttjcbq5k42579ycw167j6,10.1088/0305-4470/35/28/102,Continuous variable teleportation as a generalized thermalizing quantum channel,https://arxiv.org/abs/quant-ph/0202172,pending_review
+6,B11,46,B11,1412.8649,qa_01m0qv3sw2933w615zf5ezg53x,,Controlled remote state preparation via partially entangled quantum channel,https://arxiv.org/abs/1412.8649,pending_review
+6,B11,47,B11,2506.06899,qa_01m0qvjf8thz21jzjrfrht1ssw,10.1103/qwm4-8vxd,Quantum transduction via generalized continuous-variable teleportation,https://arxiv.org/abs/2506.06899,pending_review
+6,B11,48,B11,1504.00215,qa_01m0qv43cxyv3m5vm9kxka0swp,,Controlled Remote State Preparation via General Pure Three-Qubit State,https://arxiv.org/abs/1504.00215,pending_review
+7,B11,49,B11,2104.02080,qa_01m0qvawd926ktrsmqp0vyjk6j,10.1038/s41566-021-00866-z,Optomechanical quantum teleportation,https://arxiv.org/abs/2104.02080,pending_review
+7,B11,50,B11,quant-ph/0403155,qa_01m0qtw463ahqjpe6fdaypbmtc,10.1088/1009-1963/14/5/006,Controlled quantum teleportation and secure direct communication,https://arxiv.org/abs/quant-ph/0403155,pending_review
+7,B11,51,B11,1607.01774,qa_01m0qv55rpbkvgs7b455g6e2pd,,Quantum teleportation and Birman-Murakami-Wenzl algebra,https://arxiv.org/abs/1607.01774,pending_review
+7,B11,52,B11,2505.05233,qa_01m0qvj6whayg48sxh1a5t7vs0,10.1103/3wh8-2gh1,Quantum Teleportation from Telecom Photons to Erbium-ion Ensembles,https://arxiv.org/abs/2505.05233,pending_review
+7,B11,53,B11,2502.05071,qa_01m0qvhp54tjh1ef6hc3821g20,,Deterministic quantum teleportation of a path-encoded state using entangled photons,https://arxiv.org/abs/2502.05071,pending_review
+7,B11,54,B11,1211.2892,qa_01m0qv24hska9x4mxy8q7x18n4,10.1073/pnas.1207329109,Quantum teleportation between remote atomic-ensemble quantum memories,https://arxiv.org/abs/1211.2892,pending_review
+7,B11,55,B11,2210.17097,qa_01m0qvdda1e8h11mbme3hk6saz,,Long Distance Entanglement and High-Dimensional Quantum Teleportation in The Fermi-Hubbard Model,https://arxiv.org/abs/2210.17097,pending_review
+7,B11,56,B11,quant-ph/0006044,qa_01m0qtsn63cn417shtc4at13tg,10.1103/physrevlett.87.077902,Remote State Preparation,https://arxiv.org/abs/quant-ph/0006044,pending_review
+8,B11,57,B11,1402.4235,qa_01m0qv35a0qrhwweg5xhejz3m3,10.1103/physreva.88.062338,Signifying quantum benchmarks for qubit teleportation and secure communication using Einstein-Podolsky-Rosen steering inequalities,https://arxiv.org/abs/1402.4235,pending_review
+8,B11,58,B11,2406.19023,qa_01m0qvgbcp4pxbt8hgpgw34pyj,,Quantum teleportation between a continuous-variable optical qumode and a discrete-variable solid-state qubit,https://arxiv.org/abs/2406.19023,pending_review
+8,B11,59,B11,2212.00545,qa_01m0qvdmfvrs1nbnnywwpqvgdc,,Experimental realization of a three-photon asymmetric maximally entangled state and its application to quantum teleportation,https://arxiv.org/abs/2212.00545,pending_review
+8,B11,60,B11,1606.08121,qa_01m0qv52r3app9xssmvt1p0v58,,Rank dependent bounds on mixedness and entanglement for quantum teleportation,https://arxiv.org/abs/1606.08121,pending_review
+8,B11,61,B11,2204.02722,qa_01m0qvcf31hf31bqjrqcddee6y,10.1007/s12043-023-02521-4,Symmetric Bidirectional Quantum Teleportation using a Six-Qubit Cluster State as a Quantum Channel,https://arxiv.org/abs/2204.02722,pending_review
+8,B11,62,B11,0903.5406,qa_01m0qtzpak7knac4zvag1gbytt,,Continuous variable teleportation with Non-Gaussian resources in the characteristic function representation,https://arxiv.org/abs/0903.5406,pending_review
+8,B11,63,B11,1501.01407,qa_01m0qv3w4eg4pqda3apr0ghcf2,10.1007/s10701-016-0001-3,Remote State Preparation for Quantum Fields,https://arxiv.org/abs/1501.01407,pending_review
+8,B11,64,B11,2411.12904,qa_01m0qvh6b16f2bf54bn95djhtz,,Quantum Teleportation with Telecom Photons from Remote Quantum Emitters,https://arxiv.org/abs/2411.12904,pending_review
+9,B11,65,B11,2303.17224,qa_01m0qve4h7zp5pgd6excxrjzew,10.1038/s42005-024-01612-x,Satellite-based entanglement distribution and quantum teleportation with continuous variables,https://arxiv.org/abs/2303.17224,pending_review
+9,B11,66,B11,1203.1629,qa_01m0qv1k7s34ts1vc45s99x8wq,10.1038/nphys2377,Quantum discord as resource for remote state preparation,https://arxiv.org/abs/1203.1629,pending_review
+9,B11,67,B11,2410.03709,qa_01m0qvh1x8djfkqv3ahd888dr4,,Symmetric-Cyclic Bidirectional Quantum Teleportation of Bell-like State via Entanglement-Swapping,https://arxiv.org/abs/2410.03709,pending_review
+9,B11,68,B11,quant-ph/9811020,qa_01m0qvn5rrdax7x88s45bcxh51,10.1038/23891,Complete quantum teleportation using nuclear magnetic resonance,https://arxiv.org/abs/quant-ph/9811020,pending_review
+9,B11,69,B11,1201.6624,qa_01m0qv1gp912x8ss6fmh3ms40c,,Remote State Preparation of Mental Information,https://arxiv.org/abs/1201.6624,pending_review
+9,B11,70,B11,2502.17182,qa_01m0qvhnam2hf0sjx00nrde7dd,,"Continuous variable quantum teleportation, $U(2)$ invariant squeezing and non-Gaussian resource states",https://arxiv.org/abs/2502.17182,pending_review
+9,B11,71,B11,2310.18213,qa_01m0qvf4n554kk430c4ygacvj3,10.1103/physreva.108.042428,Optimal quantum teleportation protocols for fixed average fidelity,https://arxiv.org/abs/2310.18213,pending_review
+9,B11,72,B11,1401.6958,qa_01m0qv32d0cfpgqm35rmzbs7s5,10.1038/nphoton.2014.215,Quantum teleportation from a telecom-wavelength photon to a solid-state quantum memory,https://arxiv.org/abs/1401.6958,pending_review
+10,B11,73,B11,2604.14959,qa_01m0qvmg3kpqg1hhd6zjdasrht,,Ultrafast all-optical quantum teleportation,https://arxiv.org/abs/2604.14959,pending_review
+10,B11,74,B11,0712.2288,qa_01m0qtyznngq2c1x0m2xtf9cc3,10.1140/epjc/s10052-008-0593-7,CP Measurement in Quantum Teleportation of Neutral Mesons,https://arxiv.org/abs/0712.2288,pending_review
+10,B11,75,B11,1705.10056,qa_01m0qv5ykkjxyc0fjfjvtrv3pj,10.1103/physreva.95.052343,Optimal continuous-variable teleportation under energy constraint,https://arxiv.org/abs/1705.10056,pending_review
+10,B11,76,B11,2302.08756,qa_01m0qvdxm15kwrjfhy90htdsx2,10.1016/j.scib.2024.11.047,Deterministic quantum teleportation between distant superconducting chips,https://arxiv.org/abs/2302.08756,pending_review
+10,B11,77,B11,2201.08234,qa_01m0qvc25safa53ny9vqr8xdjr,,Experimental realization of quantum teleportation of arbitrary single and two-qubit states via hypergraph states,https://arxiv.org/abs/2201.08234,pending_review
+10,B11,78,B11,1108.3594,qa_01m0qv150x5e0ng1cvhk3gqzvv,10.1103/physreva.84.012330,Remote state preparation of spatial qubits,https://arxiv.org/abs/1108.3594,pending_review
+10,B11,79,B11,2202.08591,qa_01m0qvc7bgkc0knm1snesa6s4t,,Improving the probabilistic quantum teleportation efficiency of arbitrary superposed coherent state using multipartite even and odd j-spin coherent states as resource,https://arxiv.org/abs/2202.08591,pending_review
+10,B11,80,B11,0708.0587,qa_01m0qtytbzm3acv67y7ar5kqv1,10.1103/physreva.76.052328,Long-distance entanglement and quantum teleportation in XX spin chains,https://arxiv.org/abs/0708.0587,pending_review
+11,B11,81,B11,1212.6746,qa_01m0qv26edgctbrcrh69ts3ptb,10.1038/nphys2631,Deterministic quantum teleportation between distant atomic objects,https://arxiv.org/abs/1212.6746,pending_review
+11,B11,82,B11,2211.00356,qa_01m0qvdfh4erehcjn1m377z130,10.1016/j.optcom.2023.129352,A secure deterministic remote state preparation via a seven-qubit entangled channel of an arbitrary two-qubit state under the impact of quantum noise,https://arxiv.org/abs/2211.00356,pending_review
+11,B11,83,B11,2402.02835,qa_01m0qvfq9h2vwewwa4w5v7fr3y,10.1103/physreva.110.012425,Performance optimization of continuous variable quantum teleportation with generalized photon-varying non-Gaussian operations,https://arxiv.org/abs/2402.02835,pending_review
+11,B11,84,B11,1902.00453,qa_01m0qv7pabh5x1dq1vnsqh5n6x,10.1038/s41467-019-10727-7,Secure quantum remote state preparation of squeezed microwave states,https://arxiv.org/abs/1902.00453,pending_review
+11,B11,85,B11,2309.02149,qa_01m0qvezmh862e2xzq8ys41kvg,,Quantum teleportation and dynamics of quantum coherence and metrological non-classical correlations for open two-qubit systems: A study of Markovian and non-Markovian regimes,https://arxiv.org/abs/2309.02149,pending_review
+11,B11,86,B11,quant-ph/0003053,qa_01m0qtshj1p4wmba8dkhkdbq4r,10.1103/physreva.62.062304,Fidelity and information in the quantum teleportation of continuous variables,https://arxiv.org/abs/quant-ph/0003053,pending_review
+11,B11,87,B11,1310.1784,qa_01m0qv2wktzddzhjs1jmtgh1qz,10.1016/j.aop.2015.02.026,Non-Markovian effect on remote state preparation,https://arxiv.org/abs/1310.1784,pending_review
+11,B11,88,B11,2503.15909,qa_01m0qvhxbrvcnk5bcfdamwctha,,Optimizing realistic continuous-variable quantum teleportation with non-Gaussian resources,https://arxiv.org/abs/2503.15909,pending_review
+12,B11,89,B11,2209.02460,qa_01m0qvd71g24bfdcbpfekkd37t,10.1088/1402-4896/acacd2,Controlled quantum teleportation between discrete and continuous physical systems,https://arxiv.org/abs/2209.02460,pending_review
+12,B11,90,B11,1708.08548,qa_01m0qv65m1wq6qsad83rmx3hs2,10.1117/12.2272993,Optimal secure quantum teleportation of coherent states of light,https://arxiv.org/abs/1708.08548,pending_review
+12,B11,91,B11,2301.11287,qa_01m0qvdtqjs63re3a5a49atg66,,Simultaneous Asymmetric Quantum Remote State Preparation Scheme in Noisy Environments,https://arxiv.org/abs/2301.11287,pending_review
+12,B11,92,B11,quant-ph/0304006,qa_01m0qtvcex6acj7995r7ncdxqz,,Exact remote state preparation for multiparties,https://arxiv.org/abs/quant-ph/0304006,pending_review
+12,B11,93,B11,1605.07399,qa_01m0qv4yvmyt73fk5z00t5k5t4,10.1007/s11128-017-1654-3,Hierarchical Joint Remote State Preparation in Noisy Environment,https://arxiv.org/abs/1605.07399,pending_review
+12,B11,94,B11,2406.05182,qa_01m0qvgbg5bavffa7vcn729z2h,10.1038/s41534-025-00992-4,Boosted quantum teleportation,https://arxiv.org/abs/2406.05182,pending_review
+12,B11,95,B11,2602.16613,qa_01m0qvm3bq0rzgg45p26yjdj7f,,Bichromatic Quantum Teleportation of Weak Coherent Polarization States on a Metropolitan Fiber,https://arxiv.org/abs/2602.16613,pending_review
+12,B11,96,B11,1910.00221,qa_01m0qv8mv7ynm8jzj2675hkp5b,10.1103/physreva.101.012304,Optimal two-qubit states for quantum teleportation vis-\`a-vis state properties,https://arxiv.org/abs/1910.00221,pending_review
+13,B11,97,B11,2403.02357,qa_01m0qvfvfehcfs9aw7d5ja349q,,Unidirectional Cyclic Quantum Teleportation of Arbitrary Schrodinger Cat Coherent-states via Bell Coherent-States,https://arxiv.org/abs/2403.02357,pending_review
+13,B11,98,B11,0905.2101,qa_01m0qtzrtg51v9ahs6w21esqyw,,Quantum Teleportation,https://arxiv.org/abs/0905.2101,pending_review
+13,B11,99,B11,1606.02484,qa_01m0qv524few2b4xtwjc5acdac,10.1007/s11128-016-1430-9,Effect of quantum noise on deterministic joint remote state preparation of a qubit state via a GHZ channel,https://arxiv.org/abs/1606.02484,pending_review
+13,B11,100,B11,2111.00672,qa_01m0qvbt83xfvcg5812qxh2yhs,10.1109/globecom46510.2021.9685767,Enhancing Continuous Variable Quantum Teleportation using Non-Gaussian Resources,https://arxiv.org/abs/2111.00672,pending_review
+13,B11,101,B11,2009.06923,qa_01m0qv9yth1dpzvfcvjwx9ev4e,10.1103/physreva.103.062417,Remote state preparation of two-component Bose-Einstein condensates,https://arxiv.org/abs/2009.06923,pending_review
+13,B11,102,B11,1402.4895,qa_01m0qv352md5f29wceekvqdaed,10.1038/nature12366,Deterministic quantum teleportation of photonic quantum bits by a hybrid technique,https://arxiv.org/abs/1402.4895,pending_review
+13,B11,103,B11,2210.14935,qa_01m0qvdcfxxtr78vyfrb4cj801,10.1126/sciadv.adj3435,Overcoming noise in quantum teleportation with multipartite hybrid entanglement,https://arxiv.org/abs/2210.14935,pending_review
+14,B16,1,B16,1803.03414,qa_01m0qv6pqawgrh1t1rf72asaf0,10.1109/tit.2020.3021289,Noisy quantum state redistribution with promise and the Alpha-bit,https://arxiv.org/abs/1803.03414,pending_review
+14,B16,2,B19,1012.2291,qa_01m0qv0pwxq8hmm1rvygxswxe8,,Bitwise Quantum Min-Entropy Sampling and New Lower Bounds for Random Access Codes,https://arxiv.org/abs/1012.2291,pending_review
+14,B16,3,B16,1806.07875,qa_01m0qv6yy5xfzq5g1v59z3zaqp,10.1109/tit.2018.2889829,Quantum State Merging for Arbitrarily Small-Dimensional Systems,https://arxiv.org/abs/1806.07875,pending_review
+14,B16,4,B19,2308.11736,qa_01m0qvevb23mze1agqskbjf1ft,,Smooth min-entropy lower bounds for approximation chains,https://arxiv.org/abs/2308.11736,pending_review
+14,B16,5,B16,1603.07508,qa_01m0qv4rtpadm32593xrwtewmm,10.1103/physrevlett.116.240405,Entanglement and coherence in quantum state merging,https://arxiv.org/abs/1603.07508,pending_review
+14,B16,6,B19,1809.07056,qa_01m0qv7991n680mb70qe2x42a1,10.1038/s41534-022-00608-1,Efficient methods for one-shot quantum communication,https://arxiv.org/abs/1809.07056,pending_review
+14,B16,7,B16,1409.4338,qa_01m0qv3ky083gfa8dh5hecxahf,10.1109/tit.2016.2516006,Smooth Entropy Bounds on One-Shot Quantum State Redistribution,https://arxiv.org/abs/1409.4338,pending_review
+14,B16,8,B19,1705.10595,qa_01m0qv5y2kr5h3yectm4j1kqs9,,(Quantum) Min-Entropy Resources,https://arxiv.org/abs/1705.10595,pending_review
+15,B16,9,B16,2106.13823,qa_01m0qvb59rmn366fmbd6492xv8,,Quantum Data Compression and Quantum Cross Entropy,https://arxiv.org/abs/2106.13823,pending_review
+15,B16,10,B19,2405.05912,qa_01m0qvg7f80pxq5nq0fdtbv15q,10.1103/pgrn-mz9j,Generalized R\'enyi entropy accumulation theorem and generalized quantum probability estimation,https://arxiv.org/abs/2405.05912,pending_review
+15,B16,11,B16,2302.00625,qa_01m0qvdxa99jx8jxgt98jzjjft,,Lossy Quantum Source Coding with a Global Error Criterion based on a Posterior Reference Map,https://arxiv.org/abs/2302.00625,pending_review
+15,B16,12,B19,2506.18888,qa_01m0qvjfgza8h360m4jqc250r4,,Finite-size security analysis for quantum protocols: A Python framework using the Entropy Accumulation Theorem with graphical interface,https://arxiv.org/abs/2506.18888,pending_review
+15,B16,13,B16,2104.08753,qa_01m0qvaw5w4qh6m7anwc06ae03,10.1109/tit.2023.3271316,One-shot quantum state redistribution and quantum Markov chains,https://arxiv.org/abs/2104.08753,pending_review
+15,B16,14,B19,2409.15149,qa_01m0qvgtm4haq90ys4kcwtkj39,,Joint State-Channel Decoupling and One-Shot Quantum Coding Theorem,https://arxiv.org/abs/2409.15149,pending_review
+15,B16,15,B16,2206.03501,qa_01m0qvcstpw3dpn9bnc3erv0q9,10.1103/physreva.107.052421,Rate Reduction of Blind Quantum Data Compression with Local Approximations Based on Unstable Structure of Quantum States,https://arxiv.org/abs/2206.03501,pending_review
+15,B16,16,B19,1809.10694,qa_01m0qv79bptb62e84bn0t4wkrb,,Interactive Leakage Chain Rule for Quantum Min-entropy,https://arxiv.org/abs/1809.10694,pending_review
+16,B16,17,B16,2112.11952,qa_01m0qvbzd3gkx9s3pvyh0yad3k,10.1109/tit.2024.3516505,A Rate-Distortion Perspective on Quantum State Redistribution,https://arxiv.org/abs/2112.11952,pending_review
+16,B16,18,B19,2502.02563,qa_01m0qvhkydeh7sqdxk2e37rqtw,,Marginal-constrained entropy accumulation theorem,https://arxiv.org/abs/2502.02563,pending_review
+16,B16,19,B16,1404.5940,qa_01m0qv39hm8w2bqpwk9hdg4rbh,,A strong converse for the quantum state merging protocol,https://arxiv.org/abs/1404.5940,pending_review
+16,B16,20,B19,0901.4506,qa_01m0qtzk61v7dsr315653gtstt,10.1088/1367-2630/11/12/123002,Private quantum decoupling and secure disposal of information,https://arxiv.org/abs/0901.4506,pending_review
+16,B16,21,B16,1508.03753,qa_01m0qv4bfsy5bhh67wt9sqy2sy,10.1088/1367-2630/ab70d7,Quantum state merging with bound entanglement,https://arxiv.org/abs/1508.03753,pending_review
+16,B16,22,B19,2602.17430,qa_01m0qvm2g8ws7fr2cvqttwdwbt,,Tight any-shot quantum decoupling,https://arxiv.org/abs/2602.17430,pending_review
+16,B16,23,B16,0805.1542,qa_01m0qtz6xwmyrvcr3zndgveszx,10.1103/physreva.78.030302,Quantum state redistribution based on a generalized decoupling,https://arxiv.org/abs/0805.1542,pending_review
+16,B16,24,B19,0907.5238,qa_01m0qtzw0bss5bmnkdpjxvk2gx,10.1109/tit.2010.2054130,Duality Between Smooth Min- and Max-Entropies,https://arxiv.org/abs/0907.5238,pending_review
+17,B16,25,B16,2203.11332,qa_01m0qvcbfqdbz6h344wp6kyp84,10.1088/1402-4896/acc492,Information loss and run time from practical application of quantum data compression,https://arxiv.org/abs/2203.11332,pending_review
+17,B16,26,B16,1008.4135,qa_01m0qv0g3z1b3mq6hvqaqmvp4p,10.1103/physreva.83.032323,Interpreting quantum discord through quantum state merging,https://arxiv.org/abs/1008.4135,pending_review
+17,B16,27,B16,0805.0328,qa_01m0qtz7pnqp43qfajvn21rbhx,10.1103/physreva.78.022311,Quantum Data Compression and Relative Entropy Revisited,https://arxiv.org/abs/0805.0328,pending_review
+17,B16,28,B16,1710.01513,qa_01m0qv6as5knv1kyy9vdmbtnbk,,Lossless quantum data compression with exponential penalization: an operational interpretation of the quantum R\'enyi entropy,https://arxiv.org/abs/1710.01513,pending_review
+17,B16,29,B16,1903.03619,qa_01m0qv7qhp5wfc4q741rqqjmrh,,Spread quantum information in one-shot quantum state merging,https://arxiv.org/abs/1903.03619,pending_review
+17,B16,30,B16,quant-ph/9912103,qa_01m0qvnh8vwzp47fdx81tga2kr,10.1063/1.1398335,Stationary quantum source coding,https://arxiv.org/abs/quant-ph/9912103,pending_review
+17,B16,31,B16,1901.06346,qa_01m0qv7jn5y87g44n82862zsz5,10.1109/isit.2019.8849352,Entanglement-Assisted Quantum Data Compression,https://arxiv.org/abs/1901.06346,pending_review
+17,B16,32,B16,1506.06380,qa_01m0qv4726j2q7fr8wg5z98vq4,,A lower bound on expected communication cost of quantum state redistribution,https://arxiv.org/abs/1506.06380,pending_review
+18,B16,33,B16,quant-ph/0101119,qa_01m0qtsyz7kxx83qfafyah7rgw,,Quantum Data Compression of Ensembles of Mixed States with Commuting Density Operators,https://arxiv.org/abs/quant-ph/0101119,pending_review
+18,B16,34,B16,1804.04915,qa_01m0qv6sgbddx8v5s8hktc6mrj,,Quantum state redistribution with local coherence,https://arxiv.org/abs/1804.04915,pending_review
+18,B16,35,B16,1106.2850,qa_01m0qv12dr13smtejqe5kjrkxv,10.1063/1.4795243,Universal quantum state merging,https://arxiv.org/abs/1106.2850,pending_review
+18,B16,36,B16,0912.4495,qa_01m0qv03zyh2vtbrw4ettdj55e,,Single-shot Quantum State Merging,https://arxiv.org/abs/0912.4495,pending_review
+18,B16,37,B16,1912.08506,qa_01m0qv8w1ptwvew2cp9s2r0vpt,10.1109/tit.2022.3143846,General Mixed State Quantum Data Compression with and without Entanglement Assistance,https://arxiv.org/abs/1912.08506,pending_review
+18,B16,38,B16,1410.3941,qa_01m0qv3nywc352dxb49jte2mgc,10.1103/physrevlett.113.160504,Quantum Data Compression of a Qubit Ensemble,https://arxiv.org/abs/1410.3941,pending_review
+18,B16,39,B16,quant-ph/0208039,qa_01m0qttxcva04s6spnyth8fn55,10.1103/physreva.68.042309,Energy Requirements for Quantum Data Compression and 1-1 Coding,https://arxiv.org/abs/quant-ph/0208039,pending_review
+18,B16,40,B16,1810.10710,qa_01m0qv7bg8x1r2fd739qr31gwy,10.1007/s11128-019-2364-9,Quantum data compression by principal component analysis,https://arxiv.org/abs/1810.10710,pending_review
+19,B16,41,B16,1304.2336,qa_01m0qv2edcz4dsbyz5rfhfr6mn,10.1109/tit.2013.2283723,One-shot lossy quantum data compression,https://arxiv.org/abs/1304.2336,pending_review
+19,B16,42,B16,quant-ph/0512247,qa_01m0qtxg2cdtfhb72aw0j6fqq1,10.1007/s00220-006-0118-x,Quantum state merging and negative information,https://arxiv.org/abs/quant-ph/0512247,pending_review
+19,B16,43,B16,1407.6616,qa_01m0qv3ede8zra41jmw7ty5n7w,10.1109/tit.2016.2571662,Second order asymptotics of visible mixed quantum source coding via universal codes,https://arxiv.org/abs/1407.6616,pending_review
+19,B16,44,B16,quant-ph/0204038,qa_01m0qttq3e70tcbbq36830wq54,10.1063/1.1497184,Trading quantum for classical resources in quantum data compression,https://arxiv.org/abs/quant-ph/0204038,pending_review
+19,B16,45,B16,0706.2907,qa_01m0qtypy1cpxb8j04sa749bcp,10.1109/tit.2009.2030494,Optimal quantum source coding with quantum information at the encoder and decoder,https://arxiv.org/abs/0706.2907,pending_review
+19,B16,46,B16,quant-ph/0105026,qa_01m0qtt4j8jt1tve7vwqh0kfaw,10.1103/physreva.65.032313,Lossless quantum data compression and variable-length coding,https://arxiv.org/abs/quant-ph/0105026,pending_review
+19,B16,47,B16,quant-ph/9603009,qa_01m0qvmnfh3mc3zbqpxhn9xg1k,10.1103/physreva.54.2636,Schumacher's quantum data compression as a quantum computation,https://arxiv.org/abs/quant-ph/9603009,pending_review
+19,B16,48,B16,quant-ph/0304036,qa_01m0qtvcpegb5ttvc6rfaw3jwq,10.1103/physrevlett.91.217902,Experimental demonstration of quantum source coding,https://arxiv.org/abs/quant-ph/0304036,pending_review
+20,B16,49,B16,quant-ph/0403078,qa_01m0qtw3ts7g3qe7kzpe878waq,10.1103/physreva.73.032336,Universal quantum data compression via gentle tomography,https://arxiv.org/abs/quant-ph/0403078,pending_review
+20,B16,50,B16,2511.02527,qa_01m0qvkdwhx01p0p68xsjvy9nx,,Photonic implementation of quantum hidden subgroup database compression,https://arxiv.org/abs/2511.02527,pending_review
+20,B16,51,B16,1401.6063,qa_01m0qv32nv1w5100g03xqb45ey,10.1063/1.4893635,Resource cost results for one-way entanglement distillation and state merging of compound and arbitrarily varying quantum sources,https://arxiv.org/abs/1401.6063,pending_review
+20,B16,52,B16,2403.14416,qa_01m0qvfvzgfmyctf0ha93e7pzf,,Quantum Channel Simulation in Fidelity is no more difficult than State Splitting,https://arxiv.org/abs/2403.14416,pending_review
+20,B16,53,B16,quant-ph/0101111,qa_01m0qtsytd9282hb1z3w95zqqw,10.1103/physreva.64.022308,Visible compression of commuting mixed states,https://arxiv.org/abs/quant-ph/0101111,pending_review
+20,B16,54,B16,1404.6891,qa_01m0qv38h4z2fpb2zykadbk5pb,10.1109/isit.2014.6874927,Resource Cost Results for Entanglement Distillation and State Merging under Source Uncertainties,https://arxiv.org/abs/1404.6891,pending_review
+20,B16,55,B19,2305.05859,qa_01m0qvedae72zacyn6had76c1q,10.1109/tit.2024.3378590,Fidelity-Based Smooth Min-Relative Entropy: Properties and Applications,https://arxiv.org/abs/2305.05859,pending_review
+20,B16,56,B16,2412.16337,qa_01m0qvhbtvqx2ep64n44js74mk,10.1088/2058-9565/adcd99,Schmidt quantum compressor,https://arxiv.org/abs/2412.16337,pending_review
+21,B16,57,B19,1805.11652,qa_01m0qv6xbwwn4fzh60pqyp1p74,10.1109/tit.2019.2929564,Entropy accumulation with improved second-order term,https://arxiv.org/abs/1805.11652,pending_review
+21,B16,58,B19,2203.06554,qa_01m0qvcaq1p5nqdx25wd2k0bjv,10.22331/q-2025-12-12-1941,Finite-Key Analysis of Quantum Key Distribution with Characterized Devices Using Entropy Accumulation,https://arxiv.org/abs/2203.06554,pending_review
+21,B16,59,B16,quant-ph/9607010,qa_01m0qvmph1yqbjmd64f3xj5q38,,Data Compression for Quantum Code,https://arxiv.org/abs/quant-ph/9607010,pending_review
+21,B16,60,B16,1410.3031,qa_01m0qv3ntf53vzxz3rw6cwxrgw,10.1103/physrevlett.119.120506,Quantum message compression with applications,https://arxiv.org/abs/1410.3031,pending_review
+21,B16,61,B19,2603.04493,qa_01m0qvm9cvn7y6sej3ebyckw1d,,Rethinking quantum smooth entropies: Tight one-shot analysis of quantum privacy amplification,https://arxiv.org/abs/2603.04493,pending_review
+21,B16,62,B19,2412.06723,qa_01m0qvhay3shqtj5bpn8ms7pg0,,Universal chain rules from entropic triangle inequalities,https://arxiv.org/abs/2412.06723,pending_review
+21,B16,63,B16,1410.7067,qa_01m0qv3nf1yvbpg8p57n87kyyk,10.1142/s0219749918500181,Measurement Induced Randomness and State Merging,https://arxiv.org/abs/1410.7067,pending_review
+21,B16,64,B19,2407.20396,qa_01m0qvgh7rkfaw4v38h7xggh7t,,Mutual information chain rules for security proofs robust against device imperfections,https://arxiv.org/abs/2407.20396,pending_review
+22,B16,65,B16,quant-ph/0612050,qa_01m0qtybx1c6wtkwt4jx1q2z35,10.1103/physrevlett.100.230501,The exact cost of redistributing multipartite quantum states,https://arxiv.org/abs/quant-ph/0612050,pending_review
+22,B16,66,B19,1205.0842,qa_01m0qv1qn2233z01aekr7bgpns,10.1103/physreva.86.042315,A min-entropy uncertainty relation for finite size cryptography,https://arxiv.org/abs/1205.0842,pending_review
+22,B16,67,B19,2507.03991,qa_01m0qvjp0va803xjqz4898zmhm,,Security proof for parallel DIQKD,https://arxiv.org/abs/2507.03991,pending_review
+22,B16,68,B16,2509.15451,qa_01m0qvk3862mgd1f1xmj0amedb,,Neural Architecture Search Algorithms for Quantum Autoencoders,https://arxiv.org/abs/2509.15451,pending_review
+22,B16,69,B16,1905.08268,qa_01m0qv81x7kasqyh2pa1rk9bve,10.1109/jsait.2020.3016899,On the Second-Order Asymptotics of the Partially Smoothed Conditional Min-Entropy & Application to Quantum Compression,https://arxiv.org/abs/1905.08268,pending_review
+22,B16,70,B19,2005.04773,qa_01m0qv9fdb2bb6srja21qhabvv,,A New High-Dimensional Quantum Entropic Uncertainty Relation with Applications,https://arxiv.org/abs/2005.04773,pending_review
+22,B16,71,B16,quant-ph/9805017,qa_01m0qvn15x3pj7en45m66qkzxt,10.1103/physrevlett.81.1714,Universal Quantum Information Compression,https://arxiv.org/abs/quant-ph/9805017,pending_review
+22,B16,72,B16,1309.4254,qa_01m0qv2sfxj8yybk47945ms4ks,10.1103/physreva.88.062321,Joining and splitting the quantum states of photons,https://arxiv.org/abs/1309.4254,pending_review
+23,B16,73,B19,2405.04244,qa_01m0qvg7n8m3cnqr3wcppv87h9,10.1103/dwdv-89bj,Improving semi-device-independent randomness certification by entropy accumulation,https://arxiv.org/abs/2405.04244,pending_review
+23,B16,74,B16,2304.12056,qa_01m0qve7a11s52x2jckzhms9t3,,Quantum Broadcast Channel Simulation via Multipartite Convex Splitting,https://arxiv.org/abs/2304.12056,pending_review
+23,B16,75,B16,1807.11483,qa_01m0qv72njg66yyrhb56ac50n7,10.1002/qute.201800066,Distributed Encoding and Decoding of Quantum Information over Networks,https://arxiv.org/abs/1807.11483,pending_review
+23,B16,76,B19,2011.14129,qa_01m0qva7xjqpkptt6qkhwtz2dz,10.1103/physrevapplied.15.054048,Quantum entropy model of an integrated QRNG chip,https://arxiv.org/abs/2011.14129,pending_review
+23,B16,77,B16,quant-ph/0011072,qa_01m0qtsvh9qb4hwqprkk291y1b,10.1098/rspa.2001.0816,On the reversible extraction of classical information from a quantum source,https://arxiv.org/abs/quant-ph/0011072,pending_review
+23,B16,78,B16,1803.09989,qa_01m0qv6r0qx8vmn6t67brzs1t7,10.1103/physrevlett.123.170501,Distributed Private Randomness Distillation,https://arxiv.org/abs/1803.09989,pending_review
+23,B16,79,B19,2406.10198,qa_01m0qvgc9k58p26yxfrkb8k9wb,10.1103/prxquantum.6.020342,Finite-size analysis of prepare-and-measure and decoy-state QKD via entropy accumulation,https://arxiv.org/abs/2406.10198,pending_review
+23,B16,80,B16,2112.07167,qa_01m0qvbzqh64j9798naxgf7yv4,10.1109/tit.2023.3262145,Moderate deviation expansion for fully quantum tasks,https://arxiv.org/abs/2112.07167,pending_review
+24,B16,81,B16,1212.4572,qa_01m0qv26m5kwcxswd8382xhvv3,,"Quantum Correlations, Chaos and Information",https://arxiv.org/abs/1212.4572,pending_review
+24,B16,82,B16,quant-ph/0309177,qa_01m0qtvp7gts96xh1gevrfg3qh,10.1103/physreva.69.032304,Towards a geometrical interpretation of quantum information compression,https://arxiv.org/abs/quant-ph/0309177,pending_review
+24,B16,83,B16,1204.6042,qa_01m0qv1nybfbaky394aan154cz,10.1142/s0217979213450410,Quantum discord as a resource in quantum communication,https://arxiv.org/abs/1204.6042,pending_review
+24,B16,84,B16,1103.1135,qa_01m0qv0wetmn4xytmx5ah4469e,10.1088/1367-2630/13/9/093042,The apex of the family tree of protocols: Optimal rates and resource inequalities,https://arxiv.org/abs/1103.1135,pending_review
+24,B16,85,B16,quant-ph/0505138,qa_01m0qtwzh8ckr1whgsawz4rnec,10.1103/physrevlett.97.140503,"A triangle of dualities: reversibly decomposable quantum channels, source-channel duality, and time reversal",https://arxiv.org/abs/quant-ph/0505138,pending_review
+24,B16,86,B16,1504.07075,qa_01m0qv42yj58zm7xsk8w5cg4p3,,Random coding exponents galore via decoupling,https://arxiv.org/abs/1504.07075,pending_review
+24,B16,87,B16,1212.5316,qa_01m0qv277may118jyf3h83mkzr,10.1109/tit.2013.2271772,Quantum rate distortion coding with auxiliary resources,https://arxiv.org/abs/1212.5316,pending_review
+24,B16,88,B16,1611.08802,qa_01m0qv5esn2wnmgbpgk6ctdkwt,,Relative entropies and their use in quantum information theory,https://arxiv.org/abs/1611.08802,pending_review
+25,B16,89,B19,1804.08788,qa_01m0qv6sdzges9rcf6mr26za36,,Quantum Sampling and Entropic Uncertainty,https://arxiv.org/abs/1804.08788,pending_review
+25,B16,90,B16,1811.09177,qa_01m0qv7dcd09c5yygc9v70ske1,10.1109/tit.2020.2981322,Distributed Compression of Correlated Classical-Quantum Sources or: The Price of Ignorance,https://arxiv.org/abs/1811.09177,pending_review
+25,B16,91,B19,1207.0085,qa_01m0qv1x4ah01y20ctbqszfev4,10.1103/physreva.87.012315,Secret key rates for coherent attacks,https://arxiv.org/abs/1207.0085,pending_review
+25,B16,92,B19,1605.04808,qa_01m0qv50jet1fyba1ff89gma1c,10.1088/2058-9565/1/1/015005,Enhanced security for multi-detector Quantum Random Number Generators,https://arxiv.org/abs/1605.04808,pending_review
+25,B16,93,B19,1107.0740,qa_01m0qv13c8n4cn9xd7xfnb16sx,,An intuitive proof of the data processing inequality,https://arxiv.org/abs/1107.0740,pending_review
+25,B16,94,B16,1008.3205,qa_01m0qv0fr3ebshwaxzebp8954j,10.1103/physreva.83.032324,Operational interpretations of quantum discord,https://arxiv.org/abs/1008.3205,pending_review
+26,B12,1,B12,1710.06214,qa_01m0qv6bgww46s8fvgnsv9j7vm,10.1103/physreva.100.032322,On the waiting time in quantum repeaters with probabilistic entanglement swapping,https://arxiv.org/abs/1710.06214,pending_review
+26,B12,2,B13,1910.00815,qa_01m0qv8nabg3gqggyecht8j1f0,10.1103/physreva.101.052301,Modeling of Measurement-based Quantum Network Coding on IBM Q Experience Devices,https://arxiv.org/abs/1910.00815,pending_review
+26,B12,3,B12,2109.00793,qa_01m0qvbhx05jv0k66x7t8dpww2,10.1103/physrevlett.128.150502,Optimal entanglement swapping in quantum repeaters,https://arxiv.org/abs/2109.00793,pending_review
+26,B12,4,B13,1205.3745,qa_01m0qv1r067nxm9q4x9sawb0d0,10.1103/physreva.86.032331,Quantum network coding for quantum repeaters,https://arxiv.org/abs/1205.3745,pending_review
+26,B12,5,B12,2203.10318,qa_01m0qvcb6qrqam0r9nk4y53eyn,,Exact rate analysis for quantum repeaters with imperfect memories and entanglement swapping as soon as possible,https://arxiv.org/abs/2203.10318,pending_review
+26,B12,6,B13,2305.15978,qa_01m0qvebvw4xt1czqhnbs3hyyk,,Efficient and secure quantum network coding based on quantum full homomorphic encryption,https://arxiv.org/abs/2305.15978,pending_review
+26,B12,7,B12,2305.13223,qa_01m0qved7724kq3y3w99885bw2,10.1103/physreva.108.022609,Protocol for suppression of noise from stimulated multi-photon emissions in concatenated entanglement swapping links and quantum repeaters,https://arxiv.org/abs/2305.13223,pending_review
+26,B12,8,B13,quant-ph/0601088,qa_01m0qtxjay6j05x1yr3nb6xmg4,10.1007/978-3-540-70918-3_52,Quantum Network Coding,https://arxiv.org/abs/quant-ph/0601088,pending_review
+27,B12,9,B12,2004.06345,qa_01m0qv9axysskgmr0ek13p3ncn,10.1103/physreva.102.052425,Quantum repeater for continuous variable entanglement distribution,https://arxiv.org/abs/2004.06345,pending_review
+27,B12,10,B13,1710.04827,qa_01m0qv6aes5t023caxf1gnay05,10.1103/physreva.97.062328,Analysis of Measurement-based Quantum Network Coding over Repeater Networks under Noisy Conditions,https://arxiv.org/abs/1710.04827,pending_review
+27,B12,11,B12,1908.05351,qa_01m0qv8ctp3yfv93j39seeshgx,10.1038/s41566-019-0468-5,Experimental quantum repeater without quantum memory,https://arxiv.org/abs/1908.05351,pending_review
+27,B12,12,B13,1910.00866,qa_01m0qv8n3h9k2njs45rczhf69h,10.1038/s41534-019-0207-2,Experimental Quantum Network Coding,https://arxiv.org/abs/1910.00866,pending_review
+27,B12,13,B12,2505.18031,qa_01m0qvj640vfee53vyhfcsvqm7,,Multiplexed multipartite quantum repeater rates in the stationary regime,https://arxiv.org/abs/2505.18031,pending_review
+27,B12,14,B13,0908.1457,qa_01m0qtzxxp9r0dqgs3ss8ex9px,10.1007/978-3-642-02927-1_52,General Scheme for Perfect Quantum Network Coding with Free Classical Communication,https://arxiv.org/abs/0908.1457,pending_review
+27,B12,15,B12,2105.10778,qa_01m0qvb0xc7gqm2ppypfjfx1kg,10.1088/1555-6611/ab1cbc,Toward a quantum repeater protocol based on the coherent state approach,https://arxiv.org/abs/2105.10778,pending_review
+27,B12,16,B13,2010.10369,qa_01m0qva1p5f4knpgr2cze58rt6,10.1364/optica.413657,Adaptive bandwidth management for entanglement distribution in quantum networks,https://arxiv.org/abs/2010.10369,pending_review
+28,B12,17,B12,2407.06598,qa_01m0qvgfqvce9g20qe6h4rz7hz,10.1109/qcnc62729.2024.00050,Parallel Segment Entanglement Swapping,https://arxiv.org/abs/2407.06598,pending_review
+28,B12,18,B13,1710.02779,qa_01m0qv6aten639g6x8bew769x7,10.1038/s41598-017-14394-w,Entanglement-Gradient Routing for Quantum Networks,https://arxiv.org/abs/1710.02779,pending_review
+28,B12,19,B12,2009.02555,qa_01m0qv9yrsmad02dkh7ppqdxd2,,Entanglement swapping theory and beyond,https://arxiv.org/abs/2009.02555,pending_review
+28,B12,20,B13,1012.4583,qa_01m0qv0q307b4m6mnsy6s2r0y8,10.1109/isit.2011.6033701,Constructing Quantum Network Coding Schemes from Classical Nonlinear Protocols,https://arxiv.org/abs/1012.4583,pending_review
+28,B12,21,B12,2512.23111,qa_01m0qvkpsbfb5q7z35vfxsvd1g,,Theoretical Analysis and Simulations of Memory-based and All-photonic Quantum Repeaters and Networks,https://arxiv.org/abs/2512.23111,pending_review
+28,B12,22,B13,1508.02141,qa_01m0qv4b43w1weeg4yjgqva1hy,10.1103/physreva.93.032302,Analysis of Quantum Network Coding for Realistic Repeater Networks,https://arxiv.org/abs/1508.02141,pending_review
+28,B12,23,B12,1003.1911,qa_01m0qv081fxreh6frv522dd9k8,10.1103/physreva.81.052329,Efficient quantum repeater based on deterministic Rydberg gates,https://arxiv.org/abs/1003.1911,pending_review
+28,B12,24,B13,2404.09048,qa_01m0qvg23ed9f9hxvzpf4vf0yf,,Adaptive User-Centric Entanglement Routing in Quantum Data Networks,https://arxiv.org/abs/2404.09048,pending_review
+29,B12,25,B12,2602.08472,qa_01m0qvm36kwfkns342tzd9r9be,10.1038/s41586-026-10177-4,A building block of quantum repeaters for scalable quantum networks,https://arxiv.org/abs/2602.08472,pending_review
+29,B12,26,B12,1512.06093,qa_01m0qv4k685xk489jazcnvn6aa,10.1103/physreva.94.012336,Entanglement Swapping of Two Arbitrarily Degraded Entangled States,https://arxiv.org/abs/1512.06093,pending_review
+29,B12,27,B12,2508.17940,qa_01m0qvjtynr6mj30f9gezefrmr,,A Metropolitan-scale Multiplexed Quantum Repeater with Bell Nonlocality,https://arxiv.org/abs/2508.17940,pending_review
+29,B12,28,B12,0711.1831,qa_01m0qtyybnnnm45cavy1xn9kj9,,A quantum repeater based on decoherence free subspaces,https://arxiv.org/abs/0711.1831,pending_review
+29,B12,29,B12,1612.04479,qa_01m0qv5jsfrr77mppvafsn83z3,10.1103/physrevlett.117.240503,Quantum entanglement swapping between two multipartite entangled states,https://arxiv.org/abs/1612.04479,pending_review
+29,B12,30,B12,2305.07467,qa_01m0qvec426f34jj5b87p78a1x,10.1016/j.physa.2023.129023,A Feasible Semi-quantum Private Comparison Based on Entanglement Swapping of Bell States,https://arxiv.org/abs/2305.07467,pending_review
+29,B12,31,B12,2009.04584,qa_01m0qv9zd657n52hgttgssfrv3,10.1007/s11128-021-03189-8,Design of a Quantum-Repeater using Quantum-Circuits and benchmarking its performance on an IBM Quantum-Computer,https://arxiv.org/abs/2009.04584,pending_review
+29,B12,32,B12,1511.00095,qa_01m0qv4h30gkk1w1q9vnbybx5m,10.1038/srep15610,Heralded high-efficiency quantum repeater with atomic ensembles assisted by faithful single-photon transmission,https://arxiv.org/abs/1511.00095,pending_review
+30,B12,33,B12,0902.3127,qa_01m0qtzm754sc9p4s5x79ydk0z,10.1103/physreva.79.042340,Quantum Repeaters based on Single Trapped Ions,https://arxiv.org/abs/0902.3127,pending_review
+30,B12,34,B12,1912.07688,qa_01m0qv8wc15rc84wk4myx9ds2m,10.1109/jsac.2020.2969037,Efficient computation of the waiting time and fidelity in quantum repeater chains,https://arxiv.org/abs/1912.07688,pending_review
+30,B12,35,B12,2509.02817,qa_01m0qvk1qq5yv2951xms5bz16r,10.1364/oe.592481,Efficient Entanglement Swapping in High-Dimensions with only Linear Optics,https://arxiv.org/abs/2509.02817,pending_review
+30,B12,36,B12,2012.13011,qa_01m0qvaatfwhxnc2641jj6j0m3,10.1103/physrevapplied.15.044027,Simple efficient decoders for quantum key distribution over quantum repeaters with encoding,https://arxiv.org/abs/2012.13011,pending_review
+30,B12,37,B12,1608.04882,qa_01m0qv58jvkf412mfaxxn2vv84,10.1103/physreva.94.062337,Loss-resilient photonic entanglement swapping using optical hybrid states,https://arxiv.org/abs/1608.04882,pending_review
+30,B12,38,B12,2512.10651,qa_01m0qvkp79w10yt2749me2a8x2,,All-photonic entanglement swapping with remote quantum dots,https://arxiv.org/abs/2512.10651,pending_review
+30,B12,39,B12,0808.2972,qa_01m0qtzbqtpfhsvy003vnw43fk,10.1103/physrevlett.101.080403,Multistage Entanglement Swapping,https://arxiv.org/abs/0808.2972,pending_review
+30,B12,40,B12,1309.7207,qa_01m0qv2svkjcck12d30svxpdvg,10.1038/ncomms7787,All photonic quantum repeaters,https://arxiv.org/abs/1309.7207,pending_review
+31,B12,41,B12,2212.03413,qa_01m0qvdnpkr4frbb4s2rhq6ya3,10.3390/e25030415,Entanglement swapping and swapped entanglement,https://arxiv.org/abs/2212.03413,pending_review
+31,B12,42,B12,2601.08581,qa_01m0qvkv4hw83j86z747jd5wad,10.1088/2058-9565/ae9b3e,Entanglement-swapping measurements for deterministic entanglement distribution,https://arxiv.org/abs/2601.08581,pending_review
+31,B12,43,B12,1407.3362,qa_01m0qv3expm3eg2spfrys295qv,10.1103/physreva.90.032306,Repeat-until-success quantum repeaters,https://arxiv.org/abs/1407.3362,pending_review
+31,B12,44,B12,2603.11127,qa_01m0qvm8kmc9pjd2yhbhy134tr,,Feasibility of satellite-augmented global quantum repeater networks,https://arxiv.org/abs/2603.11127,pending_review
+31,B12,45,B12,0803.1350,qa_01m0qtz450m12dz1yn3dtaq0xt,,Quantum Correlations over Long-distances Using Noisy Quantum Repeaters,https://arxiv.org/abs/0803.1350,pending_review
+31,B12,46,B12,1911.09875,qa_01m0qv8qwsvwjg56xxsg5fy4hh,10.1016/j.physa.2021.126400,Entanglement swapping for Bell states and Greenberger-Horne-Zeilinger states in qubit systems,https://arxiv.org/abs/1911.09875,pending_review
+31,B12,47,B12,2405.13819,qa_01m0qvg5r4cgwbya67rw00k6xj,10.1103/physreva.110.022225,"Entanglement-swapping in generalised probabilistic theories, and iterated CHSH games",https://arxiv.org/abs/2405.13819,pending_review
+31,B12,48,B12,2404.09082,qa_01m0qvg2pgtemfa27whas5864j,10.1007/s11128-025-04837-z,One-Way Quantum Repeater with Rare-Earth-Ions Doped in Solids,https://arxiv.org/abs/2404.09082,pending_review
+32,B12,49,B12,1410.0087,qa_01m0qv3pk0yjshgxar7xtgfkhz,10.1038/srep09333,Highly efficient entanglement swapping and teleportation at telecom wavelength,https://arxiv.org/abs/1410.0087,pending_review
+32,B12,50,B12,2407.11376,qa_01m0qvggfe6vers8vbrn3ttxe3,10.1109/qce60285.2024.00226,Analytical Performance Estimations for Quantum Repeater Network Scenarios,https://arxiv.org/abs/2407.11376,pending_review
+32,B12,51,B12,0902.4498,qa_01m0qtzmd12ax0nwd1ymtc314k,10.1103/physreva.79.044302,Quantum repeaters free of polarization disturbance and phase noise,https://arxiv.org/abs/0902.4498,pending_review
+32,B12,52,B12,0904.1184,qa_01m0qtzqj8jkkrx3bzadw8a9ed,10.1103/physreva.80.062310,Quantum states prepared by realistic entanglement swapping,https://arxiv.org/abs/0904.1184,pending_review
+32,B12,53,B12,2101.08541,qa_01m0qvaf5av8hn65ska02mypdm,10.1038/s41566-021-00764-4,Experimental demonstration of memory-enhanced scaling for entanglement connection of quantum repeater segments,https://arxiv.org/abs/2101.08541,pending_review
+32,B12,54,B12,2602.15653,qa_01m0qvm30mx9f5ttha1wtgne2b,,High-rate Scalable Entanglement Swapping Between Remote Entanglement Sources on Deployed New York City Fibers,https://arxiv.org/abs/2602.15653,pending_review
+32,B12,55,B12,1009.3482,qa_01m0qv0j17y4m139fz5sbcrpgg,10.1103/physreva.83.012319,Optimal Gaussian Entanglement Swapping,https://arxiv.org/abs/1009.3482,pending_review
+32,B12,56,B12,2410.11422,qa_01m0qvh0pyn5wgxfwmzas4h3jp,10.1140/epjqt/s40507-025-00307-8,Simulation of satellite and optical link dynamics in a quantum repeater constellation,https://arxiv.org/abs/2410.11422,pending_review
+33,B12,57,B12,0803.1810,qa_01m0qtz4ea789vq3kskn3e7amp,10.1038/nature07241,Experimental demonstration of a BDCZ quantum repeater node,https://arxiv.org/abs/0803.1810,pending_review
+33,B12,58,B12,1712.00854,qa_01m0qv6fhxz7nhh4bwrbxt2rz6,10.1007/s11128-019-2229-2,Demonstration of Entanglement Purification and Swapping Protocol to Design Quantum Repeater in IBM Quantum Computer,https://arxiv.org/abs/1712.00854,pending_review
+33,B12,59,B12,2507.04499,qa_01m0qvjn3j14nqtqtyw0f725q3,,Quantum Repeater Chains via Cavity Magnon for Scalable Quantum Networks,https://arxiv.org/abs/2507.04499,pending_review
+33,B12,60,B12,2401.09578,qa_01m0qvfm7gzmzhvrh9kw5r5zrj,10.1038/s42005-024-01849-6,Multiplexed quantum repeaters based on single-photon interference with mild stabilization,https://arxiv.org/abs/2401.09578,pending_review
+33,B12,61,B12,1110.2553,qa_01m0qv19gmf3440a0rfpsrh278,10.1103/physreva.84.042305,Quantum Repeaters based on Deterministic Storage of a Single Photon in distant Atomic Ensembles,https://arxiv.org/abs/1110.2553,pending_review
+33,B12,62,B12,2510.06737,qa_01m0qvk957srjy5yrtxjbshnf8,,Advantages of Global Entanglement-Distillation Policies in Quantum Repeater Chains,https://arxiv.org/abs/2510.06737,pending_review
+33,B12,63,B12,0705.4128,qa_01m0qtynpwm0a5z1rc9s95kt7z,10.1109/tnet.2008.927260,System Design for a Long-Line Quantum Repeater,https://arxiv.org/abs/0705.4128,pending_review
+33,B12,64,B12,1507.07849,qa_01m0qv4853mrjywjm0y6bwb0kw,10.1007/s00340-015-6299-2,An integrated quantum repeater at telecom wavelength with single atoms in optical fiber cavities,https://arxiv.org/abs/1507.07849,pending_review
+34,B12,65,B12,2405.09876,qa_01m0qvg6hf3tbftpqaxen6xpc9,10.1109/mnet.2024.3411802,Engineering Challenges in All-photonic Quantum Repeaters,https://arxiv.org/abs/2405.09876,pending_review
+34,B12,66,B12,2409.15184,qa_01m0qvgv60g8zfea5qp26vjb1g,10.1007/s44464-026-00016-w,Efficient Quantum Repeater with Single Atoms in Cavities,https://arxiv.org/abs/2409.15184,pending_review
+34,B12,67,B12,1809.00364,qa_01m0qv78r0xbt361w5qm2bkcva,10.1103/physreva.99.052330,Near-term quantum-repeater experiments with nitrogen-vacancy centers: Overcoming the limitations of direct transmission,https://arxiv.org/abs/1809.00364,pending_review
+34,B12,68,B12,2005.10146,qa_01m0qv9fpzmrb4pxkpmk0s649e,10.1088/1367-2630/abfa63,Quantum repeaters in space,https://arxiv.org/abs/2005.10146,pending_review
+34,B12,69,B12,quant-ph/0703095,qa_01m0qtykg1baqxa9frpmnk5p8x,10.1103/physreva.77.060307,Entanglement-swapping boxes and their communication properties,https://arxiv.org/abs/quant-ph/0703095,pending_review
+34,B12,70,B12,1401.6859,qa_01m0qv31rjtx02qephd1fjr0hd,10.1103/physreva.89.032335,Secret key rates for an encoded quantum repeater,https://arxiv.org/abs/1401.6859,pending_review
+34,B12,71,B12,2305.09895,qa_01m0qvebhp2dkdmzw2mq6xfmtw,,RuLa: A Programming Language for RuleSet-based Quantum Repeaters,https://arxiv.org/abs/2305.09895,pending_review
+34,B12,72,B12,2212.10820,qa_01m0qvdpjh3ckf8c6zgfrcyrwb,10.1103/revmodphys.95.045006,Quantum repeaters: From quantum networks to the quantum internet,https://arxiv.org/abs/2212.10820,pending_review
+35,B12,73,B12,1907.11253,qa_01m0qv89kqzghr3rqf3fmbaebx,10.1103/physreva.103.022402,"Absolutely maximally entangled states, quantum maximum distance separable codes, and quantum repeaters",https://arxiv.org/abs/1907.11253,pending_review
+35,B12,74,B12,0906.2699,qa_01m0qtzvds9837y1wys9s26sfn,,Quantum repeaters based on atomic ensembles and linear optics,https://arxiv.org/abs/0906.2699,pending_review
+35,B12,75,B12,1303.3456,qa_01m0qv2ct4na446mamy7q8f1am,10.1103/physreva.87.062335,Quantum repeaters and quantum key distribution: the impact of entanglement distillation on the secret key rate,https://arxiv.org/abs/1303.3456,pending_review
+35,B12,76,B12,2308.14587,qa_01m0qves0fwv243eszmhkg3fda,,Proof-of-principle demonstration of temporally multiplexed quantum repeater link based on atomic ensemble,https://arxiv.org/abs/2308.14587,pending_review
+35,B12,77,B12,2305.09855,qa_01m0qvec6600zhe4csjv73bbk4,,Scalable Quantum Repeater Deployment Modeling,https://arxiv.org/abs/2305.09855,pending_review
+35,B12,78,B12,1901.06646,qa_01m0qv7k9fpdgjxed9masbcpwk,10.1103/physrevlett.123.160501,Entanglement swapping with photons generated on-demand by a quantum dot,https://arxiv.org/abs/1901.06646,pending_review
+35,B12,79,B12,2508.16310,qa_01m0qvjvb62vbysw5p5bdv1ca3,,"Rethinking Quantum Repeaters: Balancing Scalability, Feasibility, and Interoperability",https://arxiv.org/abs/2508.16310,pending_review
+35,B12,80,B12,0809.3991,qa_01m0qtzckjbpp79qcpk9grb8p7,10.1103/physreva.79.040302,High-fidelity entanglement swapping with fully independent sources,https://arxiv.org/abs/0809.3991,pending_review
+36,B12,81,B12,1711.06072,qa_01m0qv6daczcm00sb2h39kzswd,10.1103/physreva.97.012337,Device-independent secret-key-rate analysis for quantum repeaters,https://arxiv.org/abs/1711.06072,pending_review
+36,B12,82,B12,2501.06291,qa_01m0qvhhhwschm6pf33c89jjwe,10.1103/2g9m-h3jm,Optimization of Quantum-Repeater Networks using Stochastic Automatic Differentiation,https://arxiv.org/abs/2501.06291,pending_review
+36,B12,83,B12,2405.03951,qa_01m0qvg7xqrdsdkq395sb28x6y,,Entanglement swapping via lossy channels using photon-number-encoded states,https://arxiv.org/abs/2405.03951,pending_review
+36,B12,84,B13,1905.06881,qa_01m0qv82r92qtnxtg9368k04fd,10.1103/physrevresearch.1.023032,Practical figures of merit and thresholds for entanglement distribution in quantum networks,https://arxiv.org/abs/1905.06881,pending_review
+36,B12,85,B12,2407.03603,qa_01m0qvghbm7nw04emweh5nvg0a,,Deterministic entanglement swapping of W states,https://arxiv.org/abs/2407.03603,pending_review
+36,B12,86,B12,quant-ph/0311194,qa_01m0qtvsmmxs0rm247njbsqhkj,10.1103/physreva.72.042310,Entanglement swapping of noisy states: A kind of superadditivity in nonclassicality,https://arxiv.org/abs/quant-ph/0311194,pending_review
+36,B12,87,B12,1811.12393,qa_01m0qv7ey881n892h66skj97ks,10.1103/physrevresearch.2.013310,Continuous-variable quantum repeater based on quantum scissors and mode multiplexing,https://arxiv.org/abs/1811.12393,pending_review
+36,B12,88,B12,2105.14122,qa_01m0qvazhd0k2f48ds5thc8pa0,10.1103/physrevapplied.18.024041,Quantum repeaters with encoding on nitrogen-vacancy center platforms,https://arxiv.org/abs/2105.14122,pending_review
+37,B12,89,B12,2603.25563,qa_01m0qvmcptmam7jgp303sm1vz5,,Stochastic Multipath Routing for High-Throughput Entanglement Distribution in Quantum Repeater Networks,https://arxiv.org/abs/2603.25563,pending_review
+37,B12,90,B12,1806.02407,qa_01m0qv704njq3q9jmv1qjakk9q,10.1016/j.physleta.2020.126301,Relativity of quantum states in entanglement swapping: Violation of Bell's inequality with no entanglement,https://arxiv.org/abs/1806.02407,pending_review
+37,B12,91,B12,2212.03896,qa_01m0qvdnfsswrqbpt2f15cdpkq,10.1103/prxquantum.5.010351,ReQuSim: Faithfully simulating near-term quantum repeaters,https://arxiv.org/abs/2212.03896,pending_review
+37,B12,92,B12,0912.3871,qa_01m0qv03d2422qa03vf004ngxr,10.1364/josab.27.00a137,Quantum repeaters with entangled coherent states,https://arxiv.org/abs/0912.3871,pending_review
+37,B12,93,B12,1511.08710,qa_01m0qv4gdhz03h26wk640aksvb,10.1088/1367-2630/18/6/063005,Assessing the performance of quantum repeaters for all phase-insensitive Gaussian bosonic channels,https://arxiv.org/abs/1511.08710,pending_review
+37,B12,94,B12,2401.05732,qa_01m0qvfkqs5m8gpnny43wvvnfm,10.1088/1361-6633/ad91de,Asynchronous Quantum Repeater using Multiple Quantum Memory,https://arxiv.org/abs/2401.05732,pending_review
+37,B12,95,B12,1712.09164,qa_01m0qv6fbvg2d8gqz9d6xzs0fr,,Quantum repeater without Bell measurment in double quantum dot system,https://arxiv.org/abs/1712.09164,pending_review
+37,B12,96,B12,0802.1475,qa_01m0qtz20d95cz3y7rfmpw046b,10.1103/physreva.77.062301,Robust and Efficient Quantum Repeaters with Atomic Ensembles and Linear Optics,https://arxiv.org/abs/0802.1475,pending_review
+38,B12,97,B12,1902.10959,qa_01m0qv7pk2rr6tex6wq0n7bd8g,10.1103/physrevlett.123.060502,Deterministic entanglement swapping in a superconducting circuit,https://arxiv.org/abs/1902.10959,pending_review
+38,B12,98,B12,2501.05537,qa_01m0qvhfphndyfxv80ea8d53ga,10.1103/9cpm-kr4h,Teleportation and Entanglement Swapping of Continuous Quantum Variables of Microwave Radiation,https://arxiv.org/abs/2501.05537,pending_review
+38,B12,99,B13,2308.13700,qa_01m0qvev5d208sqpsnmwqk6bh2,10.22331/q-2025-11-17-1911,Multipartite Entanglement Distribution in Quantum Networks using Subgraph Complementations,https://arxiv.org/abs/2308.13700,pending_review
+38,B12,100,B12,1912.10123,qa_01m0qv8vyv1gejnwm3dbs18r9b,,Extending Quantum Links: Modules for Fiber- and Memory-Based Quantum Repeaters,https://arxiv.org/abs/1912.10123,pending_review
+38,B12,101,B13,2406.13452,qa_01m0qvgd1t2m1akr42q9f9tf1t,,Multipartite Entanglement Routing as a Hypergraph Immersion Problem,https://arxiv.org/abs/2406.13452,pending_review
+38,B12,102,B12,0903.3791,qa_01m0qtzp3jzy1b4rrey8jvcmp7,,Entanglement swapping of the valence-bond solid state with local filtering operations,https://arxiv.org/abs/0903.3791,pending_review
+38,B12,103,B12,1505.03470,qa_01m0qv44x7y14gpbk6xxx44dh2,10.1007/s00340-015-6297-4,Practical Quantum Repeaters with Parametric Down-Conversion Sources,https://arxiv.org/abs/1505.03470,pending_review
+39,B18,1,B18,2402.00161,qa_01m0qvfs5wxn14ea58wy9sayqk,,Device-Independent Quantum Key Distribution beyond qubits,https://arxiv.org/abs/2402.00161,pending_review
+39,B18,2,B18,1603.02921,qa_01m0qv4s1c5xtq047fds2f3bzd,10.1088/0031-8949/91/4/043003,Implementations for Device-Independent Quantum Key Distribution,https://arxiv.org/abs/1603.02921,pending_review
+39,B18,3,B18,2005.13511,qa_01m0qv9fn28b5vmezssh9nybmk,10.1103/physrevlett.126.160501,Upper bounds on device-independent quantum key distribution,https://arxiv.org/abs/2005.13511,pending_review
+39,B18,4,B18,0903.4460,qa_01m0qtzp5c4ad59j0c685raxej,10.1088/1367-2630/11/4/045021,Device-independent quantum key distribution secure against collective attacks,https://arxiv.org/abs/0903.4460,pending_review
+39,B18,5,B18,1903.10535,qa_01m0qv7qr3mn3zq2wteavqzfb5,10.1103/physrevlett.124.020502,Advantage distillation for device-independent quantum key distribution,https://arxiv.org/abs/1903.10535,pending_review
+39,B18,6,B18,2505.14243,qa_01m0qvj7dxdgp5k2faj489rzzb,,"Device-Independent Quantum Key Distribution: Protocols, Quantum Games, and Security",https://arxiv.org/abs/2505.14243,pending_review
+39,B18,7,B18,2411.16822,qa_01m0qvh7p97x3jfjp9vz07gpws,10.1007/s11128-026-05225-x,Security of Device-independent Quantum Key Distribution under Sequential Attack,https://arxiv.org/abs/2411.16822,pending_review
+39,B18,8,B18,1003.0635,qa_01m0qv079vnc5qxkcajnba68wq,10.1103/physrevlett.105.070501,Proposal for Implementing Device-Independent Quantum Key Distribution based on a Heralded Qubit Amplification,https://arxiv.org/abs/1003.0635,pending_review
+40,B18,9,B18,2404.01202,qa_01m0qvg1r7np7zkzgx04gh02xq,10.1103/prxquantum.6.020311,Device-Independent Quantum Key Distribution Based on Routed Bell Tests,https://arxiv.org/abs/2404.01202,pending_review
+40,B18,10,B18,0908.0503,qa_01m0qtzxsya0vr0zfqb4yjqy4q,10.1088/1367-2630/11/10/103037,Device independent quantum key distribution secure against coherent attacks with memoryless measurement devices,https://arxiv.org/abs/0908.0503,pending_review
+40,B18,11,B18,1208.0023,qa_01m0qv1zftsttke3bhday1bvpz,10.1103/physrevx.3.031006,Device-Independent Quantum Key Distribution with Local Bell Test,https://arxiv.org/abs/1208.0023,pending_review
+40,B18,12,B18,2212.06975,qa_01m0qvdmz6smmbnvdd69jmbed3,10.1103/physreva.111.022631,Quantum Chernoff divergence in advantage distillation for quantum key distribution and device-independent quantum key distribution,https://arxiv.org/abs/2212.06975,pending_review
+40,B18,13,B18,2005.02691,qa_01m0qv9f977rn3rj0e6mnr44mz,10.1038/s41467-021-23147-3,Device-Independent Quantum Key Distribution with Random Key Basis,https://arxiv.org/abs/2005.02691,pending_review
+40,B18,14,B18,1109.1435,qa_01m0qv1717g2eftmx6g7eh5qxn,10.1103/physreva.85.010301,"One-sided Device-Independent Quantum Key Distribution: Security, feasibility, and the connection with steering",https://arxiv.org/abs/1109.1435,pending_review
+40,B18,15,B18,2404.00792,qa_01m0qvg0h9b0thtdj91bj4aag3,10.1103/physrevlett.133.120803,Entropy bounds for device-independent quantum key distribution with local Bell test,https://arxiv.org/abs/2404.00792,pending_review
+40,B18,16,B18,1211.1402,qa_01m0qv255wqst09413yrh1cjgp,10.1103/physrevx.3.031007,Device-independent quantum key distribution secure against adversaries with no long-term quantum memory,https://arxiv.org/abs/1211.1402,pending_review
+41,B18,17,B18,2209.06468,qa_01m0qvd6jz9hjwef9cdkgd8ga5,10.1103/physreva.107.062607,Automated design of quantum optical experiments for device-independent quantum key distribution,https://arxiv.org/abs/2209.06468,pending_review
+41,B18,18,B18,2104.00413,qa_01m0qvavjhxd1kx0j8bbza1czc,10.1103/physreva.103.052436,Device-independent quantum key distribution based on Bell inequalities with more than two inputs and two outputs,https://arxiv.org/abs/2104.00413,pending_review
+41,B18,19,B18,1306.2571,qa_01m0qv2jj385315r83g783sqre,10.1103/physreva.88.062319,Device-independent quantum key distribution with spin-coupled cavities,https://arxiv.org/abs/1306.2571,pending_review
+41,B18,20,B18,2308.14037,qa_01m0qvet30h13r8eef4chnbhgr,,Device-Independent Quantum Key Distribution Based on the Mermin-Peres Magic Square Game,https://arxiv.org/abs/2308.14037,pending_review
+41,B18,21,B18,1507.05752,qa_01m0qv486fsx8wa52q1fp27dtf,10.1103/physreva.94.022305,Completely Device Independent Quantum Key Distribution,https://arxiv.org/abs/1507.05752,pending_review
+41,B18,22,B18,2010.04175,qa_01m0qva3qmwtfn0tgzj0z45ydj,10.1088/1367-2630/ac304b,Device-independent quantum key distribution from computational assumptions,https://arxiv.org/abs/2010.04175,pending_review
+41,B18,23,B18,2603.28085,qa_01m0qvm90tdfrmhh5z8ajtjyjb,,Device independent quantum key distribution with robust self-tests,https://arxiv.org/abs/2603.28085,pending_review
+41,B18,24,B18,1905.03591,qa_01m0qv826b9jvgqp885z460nwq,10.1038/s41598-019-53803-0,Long-distance device-independent quantum key distribution,https://arxiv.org/abs/1905.03591,pending_review
+42,B18,25,B18,2103.17135,qa_01m0qvaspvasnbf12x6vmcnf48,10.1364/ol.417851,Overcoming the rate-distance limit of device-independent quantum key distribution,https://arxiv.org/abs/2103.17135,pending_review
+42,B18,26,B18,1811.07983,qa_01m0qv7e32vk5djesdcn7wc0xt,10.1088/2058-9565/ab2819,Towards a realization of device-independent quantum key distribution,https://arxiv.org/abs/1811.07983,pending_review
+42,B18,27,B18,2311.09871,qa_01m0qvfawpddwxqargv3rxp7qn,,Efficient Device-Independent Quantum Key Distribution,https://arxiv.org/abs/2311.09871,pending_review
+42,B18,28,B18,2603.00937,qa_01m0qvm8x9nrb7pwm627ahwrg8,,Multipartite device-independent quantum key distribution using W states,https://arxiv.org/abs/2603.00937,pending_review
+42,B18,29,B18,1009.1567,qa_01m0qv0hbz9yw3a4937zyvjjkb,10.1038/ncomms1244,Secure device-independent quantum key distribution with causally independent measurement devices,https://arxiv.org/abs/1009.1567,pending_review
+42,B18,30,B18,2208.12842,qa_01m0qvd2n3cn335z4q85naen5h,10.1038/s41534-023-00684-x,Advances in device-independent quantum key distribution,https://arxiv.org/abs/2208.12842,pending_review
+42,B18,31,B18,1512.06876,qa_01m0qv4kmk396mvsnc4dn47e9s,10.1103/physreva.93.042328,"Towards practical device-independent quantum key distribution with spontaneous parametric downconversion sources, on-off photodetectors and entanglement swapping",https://arxiv.org/abs/1512.06876,pending_review
+42,B18,32,B18,2409.17075,qa_01m0qvgtfbfmbdkwfe66qqc1bz,,Long-distance device-independent quantum key distribution using single-photon entanglement,https://arxiv.org/abs/2409.17075,pending_review
+43,B18,33,B18,2507.23254,qa_01m0qvjjpwy5b991r1zwj4ftd9,,Long-range photonic device-independent quantum key distribution using SPDC sources and linear optics,https://arxiv.org/abs/2507.23254,pending_review
+43,B18,34,B18,1012.3878,qa_01m0qv0qemg73zrmj78hf1abyb,10.3929/ethz-a-006264278,Device-independent quantum key distribution,https://arxiv.org/abs/1012.3878,pending_review
+43,B18,35,B18,2103.02639,qa_01m0qvas5dwqsf788kdxzncyhn,10.1103/physrevlett.127.050503,Bell nonlocality is not sufficient for the security of standard device-independent quantum key distribution protocols,https://arxiv.org/abs/2103.02639,pending_review
+43,B18,36,B18,1803.07089,qa_01m0qv6q085fmbtxr4smheg69p,10.22331/q-2020-04-30-260,Device-independent quantum key distribution with single-photon sources,https://arxiv.org/abs/1803.07089,pending_review
+43,B18,37,B18,2110.02701,qa_01m0qvbpqjkmmbce0kj74dd8v4,10.1103/physrevlett.128.110506,Device-independent quantum key distribution with random postselection,https://arxiv.org/abs/2110.02701,pending_review
+43,B18,38,B18,2604.11442,qa_01m0qvmgx1nwg8b6zfpvdmqj8e,,Topological Device-Independent Quantum Key Distribution Using Majorana-Based Qubits,https://arxiv.org/abs/2604.11442,pending_review
+43,B18,39,B18,1202.3232,qa_01m0qv1hpns1hang94ccqr72bx,,Symmetric Device-Independent Quantum Key Distribution Against General Attack,https://arxiv.org/abs/1202.3232,pending_review
+43,B18,40,B18,2508.02262,qa_01m0qvjvmjhntvp9tq69zzct0y,10.1364/opticaq.579526,Long-distance device-independent quantum key distribution with standard optics tools,https://arxiv.org/abs/2508.02262,pending_review
+44,B18,41,B18,1904.06179,qa_01m0qv7x8vnpbjcvfk4tgynan6,10.1088/1367-2630/ab61da,Heralded amplification of nonlocality via entanglement swapping for long-distance device-independent quantum key distribution,https://arxiv.org/abs/1904.06179,pending_review
+44,B18,42,B18,2206.04960,qa_01m0qvcr8612ra570b9a9vscgz,10.22331/q-2023-03-02-932,Security of device-independent quantum key distribution protocols: a review,https://arxiv.org/abs/2206.04960,pending_review
+44,B18,43,B18,2602.09596,qa_01m0qvm0sg1gwpz9w98ynp3pyb,10.1126/science.aec6243,Device-independent quantum key distribution over 100 km with single atoms,https://arxiv.org/abs/2602.09596,pending_review
+44,B18,44,B18,1210.1810,qa_01m0qv21y5gtekv6gwd0c448h1,10.1103/physrevlett.113.140501,Fully device independent quantum key distribution,https://arxiv.org/abs/1210.1810,pending_review
+44,B18,45,B18,2507.18744,qa_01m0qvjk49j2fs0c0j3fw6063z,10.1007/s11128-026-05073-9,Secure One-Sided Device-Independent Quantum Key Distribution Under Collective Attacks with Enhanced Robustness,https://arxiv.org/abs/2507.18744,pending_review
+44,B18,46,B18,1503.01688,qa_01m0qv40mdvvs9rcdws250g4jk,,"Device-independent quantum key distribution with generalized two-mode Schr\""odinger cat states",https://arxiv.org/abs/1503.01688,pending_review
+44,B18,47,B18,2110.00575,qa_01m0qvbp4ymweh7k4q6zh46160,10.1038/s41586-022-04891-y,Experimental device-independent quantum key distribution between distant users,https://arxiv.org/abs/2110.00575,pending_review
+44,B18,48,B18,2309.09650,qa_01m0qvf0sz57a5h7sxg251de66,10.1103/physrevlett.132.210802,Device-independent quantum key distribution with arbitrarily small nonlocality,https://arxiv.org/abs/2309.09650,pending_review
+45,B18,49,B18,1209.0435,qa_01m0qv2017nkmz3sy9wn894zyf,10.1103/physreva.86.062326,Unconditionally secure device-independent quantum key distribution with only two devices,https://arxiv.org/abs/1209.0435,pending_review
+45,B18,50,B18,2111.11769,qa_01m0qvbs1c046qqz3qtfmfd4hn,,Prospects for device-independent quantum key distribution,https://arxiv.org/abs/2111.11769,pending_review
+45,B18,51,B18,1703.05426,qa_01m0qv5sdjsa37za70g2wa13h8,10.1109/tit.2020.2986740,Parallel Device-Independent Quantum Key Distribution,https://arxiv.org/abs/1703.05426,pending_review
+45,B18,52,B18,2206.06245,qa_01m0qvcsa8cc3m4j2mwkk5rywy,10.22331/q-2023-12-06-1199,Upper bounds on key rates in device-independent quantum key distribution based on convex-combination attacks,https://arxiv.org/abs/2206.06245,pending_review
+45,B18,53,B18,2601.14373,qa_01m0qvkwzkfrp5y75rdfatjj56,,Towards Device-Independent Quantum Key Distribution with Photonic Devices,https://arxiv.org/abs/2601.14373,pending_review
+45,B18,54,B18,1912.11159,qa_01m0qv8vfjy6dzxfywja62v905,10.1038/s41567-020-01147-2,Device-independent randomness expansion against quantum side information,https://arxiv.org/abs/1912.11159,pending_review
+45,B18,55,B18,2107.06411,qa_01m0qvb9zw4tg8w484ykdy7m2r,10.1103/physrevapplied.18.054033,Upper bounds on device-independent quantum key distribution rates in static and dynamic scenarios,https://arxiv.org/abs/2107.06411,pending_review
+45,B18,56,B18,1211.5921,qa_01m0qv24n6mhrhwg57nnrrsw0k,10.1103/physrevlett.110.100504,Device-Independent Randomness Generation in the Presence of Weak Cross-Talk,https://arxiv.org/abs/1211.5921,pending_review
+46,B18,57,B18,2005.13015,qa_01m0qv9ebc8ay82x3e3d84524q,10.1103/physrevlett.124.230502,Noisy pre-processing facilitating a photonic realisation of device-independent quantum key distribution,https://arxiv.org/abs/2005.13015,pending_review
+46,B18,58,B18,2211.16472,qa_01m0qvdh13bm8nqe4szkzv0yb6,10.1364/oe.497935,Device Independent Quantum Key Distribution with realistic single-photon source implementations,https://arxiv.org/abs/2211.16472,pending_review
+46,B18,59,B18,1811.11973,qa_01m0qv7e7kb2gw05jjxkenxt7d,10.1038/s41598-020-63024-5,Continuous-variable source-device-independent quantum key distribution against general attacks,https://arxiv.org/abs/1811.11973,pending_review
+46,B18,60,B18,2308.03030,qa_01m0qvev9prq8qzd2ah5vbh2qq,,Monte Carlo approach to the evaluation of the security of device-independent quantum key distribution,https://arxiv.org/abs/2308.03030,pending_review
+46,B18,61,B18,1310.6664,qa_01m0qv2w4wgw2hzf954hn72xbv,10.1088/1367-2630/16/6/063064,Loss tolerant device-independent quantum key distribution: a proof of principle,https://arxiv.org/abs/1310.6664,pending_review
+46,B18,62,B18,2009.01784,qa_01m0qv9y15nfk3cyzh5eft222h,10.22331/q-2021-04-26-444,Device-independent quantum key distribution from generalized CHSH inequalities,https://arxiv.org/abs/2009.01784,pending_review
+46,B18,63,B18,2508.12938,qa_01m0qvjw0m02a9nvc6fxa3e6f2,,Modified security analysis of device-independent quantum key distribution with random key basis,https://arxiv.org/abs/2508.12938,pending_review
+46,B18,64,B18,1105.2811,qa_01m0qv100vtqfxc9efdv7j7ks8,10.1103/physreva.84.022325,Efficient Heralding of Photonic Qubits with Apllications to Device Independent Quantum Key Distribution,https://arxiv.org/abs/1105.2811,pending_review
+47,B18,65,B18,2103.07504,qa_01m0qvar9559gd39cyzaxvyrer,10.1088/1367-2630/acf393,Improved device-independent randomness expansion rates using two sided randomness,https://arxiv.org/abs/2103.07504,pending_review
+47,B18,66,B18,1405.6593,qa_01m0qv3arbp1401bgxjqghayw6,10.1364/optica.3.000634,Experimental demonstration of Gaussian protocols for one-sided device-independent quantum key distribution,https://arxiv.org/abs/1405.6593,pending_review
+47,B18,67,B18,2405.20115,qa_01m0qvg6z3vzmejw9x0rmzjvhm,10.1103/jnng-m87v,Security of device-independent quantum key distribution via monogamy relations from multipartite information causality,https://arxiv.org/abs/2405.20115,pending_review
+47,B18,68,B18,2110.14530,qa_01m0qvbpm285bj0ygx09feeyjc,,Fully device-independent quantum key distribution using synchronous correlations,https://arxiv.org/abs/2110.14530,pending_review
+47,B18,69,B18,1301.2455,qa_01m0qv27zt2hfpe815ye3krxp8,10.1103/physreva.88.032309,Weak randomness in device independent quantum key distribution and the advantage of using high dimensional entanglement,https://arxiv.org/abs/1301.2455,pending_review
+47,B18,70,B18,2110.01480,qa_01m0qvbnvgwgmt6zhg6mvre3vr,10.1103/physrevlett.129.050502,Photonic verification of device-independent quantum key distribution against collective attacks,https://arxiv.org/abs/2110.01480,pending_review
+47,B18,71,B18,1308.6447,qa_01m0qv2rbs71fp5rw9ca31sn3x,10.1103/physreva.92.062304,Device-independent quantum key distribution based on measurement inputs,https://arxiv.org/abs/1308.6447,pending_review
+47,B18,72,B18,2205.07464,qa_01m0qvcmwhr2q4amm5z3pp3gcw,10.1007/s11128-023-03852-2,Device-Independent Quantum Key Distribution Using Random Quantum States,https://arxiv.org/abs/2205.07464,pending_review
+48,B18,73,B18,2104.14574,qa_01m0qvawcdww3thpb8m5k8h84n,10.22331/q-2022-05-24-718,Receiver-Device-Independent Quantum Key Distribution,https://arxiv.org/abs/2104.14574,pending_review
+48,B18,74,B18,1611.00352,qa_01m0qv5esvsdtjzkvy6j45yrvv,10.1088/1367-2630/aaaa06,Device-independent randomness generation from several Bell estimators,https://arxiv.org/abs/1611.00352,pending_review
+48,B18,75,B18,1912.01886,qa_01m0qv8wkmnxd5abw3s3n5ntg7,10.1103/physreva.102.012617,Quantifying nonlocality as a resource for device-independent quantum key distribution,https://arxiv.org/abs/1912.01886,pending_review
+48,B18,76,B18,2412.17931,qa_01m0qvhanwn2zcedraybe2a53p,,Device-Independent Randomness Amplification,https://arxiv.org/abs/2412.17931,pending_review
+48,B18,77,B18,2012.08714,qa_01m0qvackq7625ta8600wvtwh1,10.22331/q-2022-12-22-880,Improved DIQKD protocols with finite-size analysis,https://arxiv.org/abs/2012.08714,pending_review
+48,B18,78,B18,1607.05814,qa_01m0qv54wjycvnvykdppb6seap,10.1103/physrevlett.117.250505,Insecurity of detector-device-independent quantum key distribution,https://arxiv.org/abs/1607.05814,pending_review
+48,B18,79,B18,2305.14084,qa_01m0qvee8zj6sacp4f4244npnt,10.1103/physreva.107.052415,Device-independent randomness based on a tight upper bound of the maximal quantum value of chained inequality,https://arxiv.org/abs/2305.14084,pending_review
+48,B18,80,B18,1105.2573,qa_01m0qv0z1ajqnkejmpy9h8s20a,10.1103/physreva.84.010304,Heralded qubit amplifiers for practical device-independent quantum key distribution,https://arxiv.org/abs/1105.2573,pending_review
+49,B18,81,B18,2212.14341,qa_01m0qvdmekbxavf0tm2eyj48k1,10.1016/j.physleta.2022.128534(2022),Device-independent randomness certification using multiple copies of entangled states,https://arxiv.org/abs/2212.14341,pending_review
+49,B18,82,B18,2502.12241,qa_01m0qvhkwed1ngaevpzcp7232n,,Certification of quantum correlations and DIQKD at arbitrary distances through routed Bell tests,https://arxiv.org/abs/2502.12241,pending_review
+49,B18,83,B18,1308.2212,qa_01m0qv2qznrq4hwqyes27yb6c4,,Security limitation on a class of device-independent quantum key distribution,https://arxiv.org/abs/1308.2212,pending_review
+49,B18,84,B18,2409.18916,qa_01m0qvgtn40jb76z5pq9nstpbq,10.1038/s41567-025-03141-y,Maximal device-independent randomness in every dimension,https://arxiv.org/abs/2409.18916,pending_review
+49,B18,85,B18,1009.1833,qa_01m0qv0jgzeksb54s6g8yzagc9,,Device-Independent Quantum Key Distribution with Commuting Measurements,https://arxiv.org/abs/1009.1833,pending_review
+49,B18,86,B18,2403.11850,qa_01m0qvfvsp8a6n5d5wa12a1w57,10.1088/1367-2630/ae6def,One-sided DI-QKD secure against coherent attacks over long distances,https://arxiv.org/abs/2403.11850,pending_review
+49,B18,87,B18,2512.18513,qa_01m0qvkq84nmnewg0xha6rfxw8,,Quantum Nonlocality and Device-Independent Randomness Robust to Relaxations of Bell Assumptions,https://arxiv.org/abs/2512.18513,pending_review
+49,B18,88,B18,1810.05627,qa_01m0qv7c1z528hka68q2m8c262,10.1088/1367-2630/ab6eaa,Fundamental limits on key rates in device-independent quantum key distribution,https://arxiv.org/abs/1810.05627,pending_review
+50,B18,89,B18,2401.08452,qa_01m0qvfkqkpcrjyedfs7dnskhv,,Incorporating Zero-Probability Constraints to Device-Independent Randomness Expansion,https://arxiv.org/abs/2401.08452,pending_review
+50,B18,90,B18,1308.5677,qa_01m0qv2q96mz4x8ndp6za92t6q,10.1103/physreva.88.062339,Three-intensity decoy state method for device independent quantum key distribution,https://arxiv.org/abs/1308.5677,pending_review
+50,B18,91,B18,2111.04351,qa_01m0qvbv9btenv4ac8b5ntscf3,10.1088/1367-2630/ac71bc,Receiver-Device-Independent Quantum Key Distribution Protocols,https://arxiv.org/abs/2111.04351,pending_review
+50,B18,92,B18,2011.12518,qa_01m0qva6518bcptc7nsqd1vqc0,,"Revealing Incommensurability between Device-Independent Randomness, Nonlocality, and Entanglement using Hardy and Hardy-type Relations",https://arxiv.org/abs/2011.12518,pending_review
+50,B18,93,B18,1311.3343,qa_01m0qv2xj9r2kgax09z3eztz3z,10.1088/1367-2630/16/4/043002,Device-dependent and device-independent quantum key distribution without a shared reference frame,https://arxiv.org/abs/1311.3343,pending_review
+50,B18,94,B18,2205.02751,qa_01m0qvcm2kjh4twkpgkhbadbxm,10.22331/q-2023-09-15-1114,Tilted Hardy paradoxes for device-independent randomness extraction,https://arxiv.org/abs/2205.02751,pending_review
+50,B18,95,B18,1502.04802,qa_01m0qv3z8289mp62yft68v5ys3,10.1088/1367-2630/18/10/103043,Multi-partite squash operation and its application to device-independent quantum key distribution,https://arxiv.org/abs/1502.04802,pending_review
+50,B18,96,B18,2306.07364,qa_01m0qvegy46fq0a9pze0bgkggv,,Coherent attacks are stronger than collective attacks on DIQKD with random postselection,https://arxiv.org/abs/2306.07364,pending_review
+51,B18,97,B18,1109.1203,qa_01m0qv16tw9ebd7zbsfmjz86zk,,Improved Data Post-Processing in Quantum Key Distribution and Application to Loss Thresholds in Device Independent QKD,https://arxiv.org/abs/1109.1203,pending_review
+51,B18,98,B18,2205.00124,qa_01m0qvcpgz7zg9hds6hy8p8yn9,10.1103/physrevlett.129.150403,Tight analytic bound on the trade-off between device-independent randomness and nonlocality,https://arxiv.org/abs/2205.00124,pending_review
+51,B18,99,B18,1410.1850,qa_01m0qv3n48zbn793ht11rpf82t,10.1063/1.4903350,Detector-Device-Independent Quantum Key Distribution,https://arxiv.org/abs/1410.1850,pending_review
+51,B18,100,B18,2107.08894,qa_01m0qvb8h7ywsan8r0qstcs63w,10.22331/q-2022-10-20-843,Simple and practical DIQKD security analysis via BB84-type uncertainty relations and Pauli correlation constraints,https://arxiv.org/abs/2107.08894,pending_review
+51,B18,101,B18,1207.0392,qa_01m0qv1wg5kw0sxxbxfxj5tkep,10.1103/physreva.87.012320,Three-intensity decoy state method for device independent quantum key distribution with basis dependent errors,https://arxiv.org/abs/1207.0392,pending_review
+51,B18,102,B18,1810.13346,qa_01m0qv7bn92hg68avq118zpvy2,10.1109/tit.2019.2960252,A framework for quantum-secure device-independent randomness expansion,https://arxiv.org/abs/1810.13346,pending_review
+51,B18,103,B18,1308.4635,qa_01m0qv2qeck88mfe8gvqahqs8x,,Robust Device Independent Randomness Amplification,https://arxiv.org/abs/1308.4635,pending_review
+51,B18,104,B18,1911.11056,qa_01m0qv8rz77at27ksfhnkxdkkd,10.22331/q-2020-10-19-344,Bounding sets of sequential quantum correlations and device-independent randomness certification,https://arxiv.org/abs/1911.11056,pending_review
+52,B14,1,B14,2409.03927,qa_01m0qvgw0zh7jac4q8pc2paf51,10.1109/tit.2025.3583936,Additivity of quantum capacities in simple non-degradable quantum channels,https://arxiv.org/abs/2409.03927,pending_review
+52,B14,2,B14,1304.5666,qa_01m0qv2en5e0vjfhfds86h6b36,10.1109/access.2014.2317652,The Structure and Quantum Capacity of a Partially Degradable Quantum Channel,https://arxiv.org/abs/1304.5666,pending_review
+52,B14,3,B14,2601.22471,qa_01m0qvkx9p5146wec1q73vys8c,,On the undecidability of quantum channel capacities,https://arxiv.org/abs/2601.22471,pending_review
+52,B14,4,B14,0903.4308,qa_01m0qtzp4kxdds2tyjp8bynxvd,10.1103/physrevlett.103.120501,The private capacity of quantum channels is not additive,https://arxiv.org/abs/0903.4308,pending_review
+52,B14,5,B14,1201.2906,qa_01m0qv1ft6f6q45x69mrt9x21d,10.1109/isit.2012.6284203,Quantum polar codes for arbitrary channels,https://arxiv.org/abs/1201.2906,pending_review
+52,B14,6,B14,2505.22142,qa_01m0qvj548vpepcjmzrb4ztn7n,,Interpolation of Quantum Polar Codes and Quantum Reed-Muller Codes,https://arxiv.org/abs/2505.22142,pending_review
+52,B14,7,B14,1109.5346,qa_01m0qv17c5vm436g10m176h2n5,10.1109/tit.2013.2250575,Polar codes for degradable quantum channels,https://arxiv.org/abs/1109.5346,pending_review
+52,B14,8,B14,2601.15393,qa_01m0qvkx26bgebv54ff9w8k69p,,The computational two-way quantum capacity,https://arxiv.org/abs/2601.15393,pending_review
+53,B14,9,B14,quant-ph/9811085,qa_01m0qvn5yvjy834vakh37er979,10.1016/s0375-9601(98)00896-2,Derivation of classical capacity of quantum channel for discrete information source,https://arxiv.org/abs/quant-ph/9811085,pending_review
+53,B14,10,B14,1008.3350,qa_01m0qv0fwrhf4m80aaq82m2fpa,10.1103/physreva.82.062324,Quantum Capacity Approaching Codes for the Detected-Jump Channel,https://arxiv.org/abs/1008.3350,pending_review
+53,B14,11,B14,2101.05686,qa_01m0qvag03cxv5nnph8tt3yw06,10.1088/1751-8121/abfd61,Capacity of trace decreasing quantum operations and superadditivity of coherent information for a generalized erasure channel,https://arxiv.org/abs/2101.05686,pending_review
+53,B14,12,B14,2408.16267,qa_01m0qvgr0kgw33kn7cktnsza1g,10.1103/b8tq-z48t,Coherent Information Phase Transition in a Noisy Quantum Circuit,https://arxiv.org/abs/2408.16267,pending_review
+53,B14,13,B14,1601.06888,qa_01m0qv4mnw6tz9005z9wk67tzj,10.1109/isit.2016.7541587,A semidefinite programming upper bound of quantum capacity,https://arxiv.org/abs/1601.06888,pending_review
+53,B14,14,B14,2510.04527,qa_01m0qvk9ka92tq79mfnhfnbby8,,Quantum capacity amplification via privacy,https://arxiv.org/abs/2510.04527,pending_review
+53,B14,15,B14,0909.3297,qa_01m0qtzz5epjtqxjsqqet5tg9d,10.1063/1.3449555,Conjugate Degradability and the Quantum Capacity of Cloning Channels,https://arxiv.org/abs/0909.3297,pending_review
+53,B14,16,B14,1407.8202,qa_01m0qv3er2tchs2eh3b6skz78f,10.1109/tit.2015.2503755,Efficient Approximation of Quantum Channel Capacities,https://arxiv.org/abs/1407.8202,pending_review
+54,B14,17,B14,2003.13000,qa_01m0qv98jxv3b77bm1933bpdjr,10.1103/physrevlett.125.060502,Experimental observation of coherent-information superadditivity in a dephrasure channel,https://arxiv.org/abs/2003.13000,pending_review
+54,B14,18,B14,2301.10132,qa_01m0qvdvb846whp11ekqqd87n8,10.1103/physreva.108.032602,The superadditivity effects of quantum capacity decrease with the dimension for qudit depolarizing channels,https://arxiv.org/abs/2301.10132,pending_review
+54,B14,19,B14,1301.4927,qa_01m0qv27wfnsz3ay1mm79yz8ah,10.1109/tit.2013.2288971,"""Pretty strong"" converse for the quantum capacity of degradable channels",https://arxiv.org/abs/1301.4927,pending_review
+54,B14,20,B14,2507.16920,qa_01m0qvjm2swfwy7st6aycj3fwa,,On small perturbations of coherent information,https://arxiv.org/abs/2507.16920,pending_review
+54,B14,21,B14,quant-ph/9912113,qa_01m0qvnh85fqhr16fynnjvnxgk,10.1103/physreva.62.032303,Coherent information analysis of quantum channels in simple quantum systems,https://arxiv.org/abs/quant-ph/9912113,pending_review
+54,B14,22,B14,1402.3626,qa_01m0qv34f9znrkr6x4srcgrd3y,10.4230/lipics.tqc.2014.52,Strong converse for the quantum capacity of the erasure channel for almost all codes,https://arxiv.org/abs/1402.3626,pending_review
+54,B14,23,B14,2107.00392,qa_01m0qvbaca366vdh5zs32f2hh4,10.22331/q-2022-08-11-775,Coherent information of a quantum channel or its complement is generically positive,https://arxiv.org/abs/2107.00392,pending_review
+54,B14,24,B14,2304.04743,qa_01m0qve7wz78yz4136ep4adm2b,10.1109/isit57864.2024.10619465,Improved Logical Error Rate via List Decoding of Quantum Polar Codes,https://arxiv.org/abs/2304.04743,pending_review
+55,B14,25,B14,0909.4115,qa_01m0qtzz83zjb3yyzszb2stmn0,,The coherent information of Pauli channels with coded inputs,https://arxiv.org/abs/0909.4115,pending_review
+55,B14,26,B14,2401.12105,qa_01m0qvfjtg2kwr5eeerjsx2t0t,10.1103/physrevlett.134.050202,Magic Resource Can Enhance the Quantum Capacity of Channels,https://arxiv.org/abs/2401.12105,pending_review
+55,B14,27,B14,0902.0158,qa_01m0qtzmbq7drvd5gakrvgm2ty,10.1109/tit.2009.2039166,The quantum capacity of channels with arbitrarily correlated noise,https://arxiv.org/abs/0902.0158,pending_review
+55,B14,28,B14,1408.5115,qa_01m0qv3h71x6m4x0ht68y5xg0m,10.1038/ncomms7739,Unbounded number of channel uses are required to see quantum capacity,https://arxiv.org/abs/1408.5115,pending_review
+55,B14,29,B14,2003.01942,qa_01m0qv97x9f3nhe4h4f0r51ann,10.1038/s41598-018-35777-7,Holevo Capacity of Discrete Weyl Channels,https://arxiv.org/abs/2003.01942,pending_review
+55,B14,30,B14,2312.06664,qa_01m0qvfgab6ebaqr874gr8hkas,10.1103/physrevresearch.6.l042014,Accurate optimal quantum error correction thresholds from coherent information,https://arxiv.org/abs/2312.06664,pending_review
+55,B14,31,B14,1202.0533,qa_01m0qv1j0q77jjts4663qfc69n,10.1109/isit.2012.6284250,Polar coding to achieve the Holevo capacity of a pure-loss optical channel,https://arxiv.org/abs/1202.0533,pending_review
+55,B14,32,B14,2109.03577,qa_01m0qvbjf3gj884w6ts8gdqjwp,10.1103/physreva.105.062606,Multipartite entanglement to boost superadditivity of coherent information in quantum communication lines with polarization dependent losses,https://arxiv.org/abs/2109.03577,pending_review
+56,B14,33,B14,quant-ph/0408009,qa_01m0qtweqagqxj19sydekyd671,10.1007/s00220-005-1457-8,The Holevo capacity of infinite dimensional channels and the additivity problem,https://arxiv.org/abs/quant-ph/0408009,pending_review
+56,B14,34,B14,1611.09248,qa_01m0qv5f1041cj2jhh3j6p1fmj,10.1109/itw.2017.8277947,An upper bound on quantum capacity of unital channels,https://arxiv.org/abs/1611.09248,pending_review
+56,B14,35,B14,2505.24661,qa_01m0qvj7rjt1dey75wp3ndq4w6,,Super-additivity of quantum capacity in simple channels,https://arxiv.org/abs/2505.24661,pending_review
+56,B14,36,B14,2303.07228,qa_01m0qve32r67n4995cggftw6gm,10.1109/jsac.2024.3380081,Estimate distillable entanglement and quantum capacity by squeezing useless entanglement,https://arxiv.org/abs/2303.07228,pending_review
+56,B14,37,B14,1801.04731,qa_01m0qv6hp8vqjfhwrq73rtz6qp,10.1038/s41467-018-06848-0,Narrow Bounds for the Quantum Capacity of Thermal Attenuators,https://arxiv.org/abs/1801.04731,pending_review
+56,B14,38,B14,2111.04173,qa_01m0qvbv15t20zbp4da3890mmm,10.3390/e25071001,Energy-constrained LOCC-assisted quantum capacity of bosonic dephasing channel,https://arxiv.org/abs/2111.04173,pending_review
+56,B14,39,B14,0902.2834,qa_01m0qtzmph2wqejj38sf8aqh14,10.1103/physreva.79.032320,The classical capacity of quantum channels with memory,https://arxiv.org/abs/0902.2834,pending_review
+56,B14,40,B14,1106.2337,qa_01m0qv11rzsa1n399ave1jrxw5,10.26421/qic14.11-12-2,"Channel covariance, twirling, contraction, and some upper bounds on the quantum capacity",https://arxiv.org/abs/1106.2337,pending_review
+57,B14,41,B14,2011.08749,qa_01m0qva6anw02t1ncywznh8s5c,10.1103/physreva.103.062414,Experimental Lower Bounds to the Classical Capacity of Quantum Channels,https://arxiv.org/abs/2011.08749,pending_review
+57,B14,42,B14,2007.09983,qa_01m0qv9r08341s1ear2rqb475v,10.1103/physreva.102.052404,Experimental witnessing of the quantum channel capacity in the presence of correlated noise,https://arxiv.org/abs/2007.09983,pending_review
+57,B14,43,B14,1108.0226,qa_01m0qv15n8cb1v9wzy7ghcyb2q,,SeCQC: An open-source program code for the numerical Search for the classical Capacity of Quantum Channels,https://arxiv.org/abs/1108.0226,pending_review
+57,B14,44,B14,2110.06499,qa_01m0qvbqjej2cd1kbzvbv6kaj0,10.1088/1751-8121/ac6bce,Transmission of coherent information at the onset of interactions,https://arxiv.org/abs/2110.06499,pending_review
+57,B14,45,B14,quant-ph/9711032,qa_01m0qvmxa7t8ntvg1dezzmnxpw,10.1103/physreva.58.3496,The quantum capacity is properly defined without encodings,https://arxiv.org/abs/quant-ph/9711032,pending_review
+57,B14,46,B14,1806.08327,qa_01m0qv6zh7rewz1rqr433xqrc7,10.1103/physrevlett.121.160501,Dephrasure channel and superadditivity of coherent information,https://arxiv.org/abs/1806.08327,pending_review
+57,B14,47,B14,2105.06327,qa_01m0qvaz6kgt2cz5262423f3me,10.1038/s41534-022-00550-2,Detecting positive quantum capacities of quantum channels,https://arxiv.org/abs/2105.06327,pending_review
+57,B14,48,B14,2201.03958,qa_01m0qvc3q7hn1bgq750t38ghfn,10.1103/physreva.106.012432,Exploring super-additivity of coherent information of noisy quantum channels through Genetic algorithms,https://arxiv.org/abs/2201.03958,pending_review
+58,B14,49,B14,1803.04230,qa_01m0qv6ppt57cgfvy9bjwj37a3,10.1103/physreva.98.012326,Activation of quantum capacity of Gaussian channels,https://arxiv.org/abs/1803.04230,pending_review
+58,B14,50,B14,2501.06839,qa_01m0qvhfp4t1fx1xgap7jzrqms,,Capability of anti-degradable quantum channel with additional entanglement,https://arxiv.org/abs/2501.06839,pending_review
+58,B14,51,B14,quant-ph/0602095,qa_01m0qtxmqy0d9j2988a2157218,,Quantum capacity of channel with thermal noise,https://arxiv.org/abs/quant-ph/0602095,pending_review
+58,B14,52,B14,1106.3089,qa_01m0qv117vrnjd9f4tt89axzg6,10.1109/tit.2013.2282160,A smooth entropy approach to quantum hypothesis testing and the classical capacity of quantum channels,https://arxiv.org/abs/1106.3089,pending_review
+58,B14,53,B14,2506.03429,qa_01m0qvjfzpm4vbwg7nmxkmsekk,,Flagged Extensions and Numerical Simulations for Quantum Channel Capacity: Bridging Theory and Computation,https://arxiv.org/abs/2506.03429,pending_review
+58,B14,54,B14,2601.18538,qa_01m0qvkwpm5djpn8qpa88f5zet,,Sufficient conditions for additivity of the zero-error classical capacity of quantum channels,https://arxiv.org/abs/2601.18538,pending_review
+58,B14,55,B14,1511.05532,qa_01m0qv4gyxzjwb4rh9sn191q0p,10.1103/physreva.94.052331,Degradable Quantum Channels Using Pure to Product of Pure States Isometries,https://arxiv.org/abs/1511.05532,pending_review
+58,B14,56,B14,2007.03897,qa_01m0qv9q48avqcvnkx4a480q7e,10.1103/physreva.102.042413,Quantum capacity of bosonic dephasing channel,https://arxiv.org/abs/2007.03897,pending_review
+59,B14,57,B14,0810.4931,qa_01m0qtze2hpmbwq9a0qce9p2ev,10.1007/s00220-009-0833-1,Continuity of quantum channel capacities,https://arxiv.org/abs/0810.4931,pending_review
+59,B14,58,B14,1409.3562,qa_01m0qv3jsnsrxefk2gk9h6hzs3,10.1007/s00220-017-2928-4,Strong converse exponent for classical-quantum channel coding,https://arxiv.org/abs/1409.3562,pending_review
+59,B14,59,B14,2410.01084,qa_01m0qvh2gbv6be6096jpa41v8x,,Error exponent of activated non-signaling assisted classical-quantum channel coding,https://arxiv.org/abs/2410.01084,pending_review
+59,B14,60,B14,2410.21124,qa_01m0qvgzdgrdvq7fm32cvne0g4,10.22331/q-2025-10-06-1877,Quantum channel coding: Approximation algorithms and strong converse exponents,https://arxiv.org/abs/2410.21124,pending_review
+59,B14,61,B14,1110.5746,qa_01m0qv19qh3tfy7wfnd26bkcpz,10.1103/physreva.85.012326,Private and Quantum Capacities of More Capable and Less Noisy Quantum Channels,https://arxiv.org/abs/1110.5746,pending_review
+59,B14,62,B14,2203.00012,qa_01m0qvca7frsxh83kkrs853kwd,10.1038/s41467-022-34373-8,Quantum capacities of transducers,https://arxiv.org/abs/2203.00012,pending_review
+59,B14,63,B14,0712.0722,qa_01m0qtz05hnhnw7pd086qw0y31,10.1007/s10955-009-9726-0,Classical capacity of quantum channels with general Markovian correlated noise,https://arxiv.org/abs/0712.0722,pending_review
+59,B14,64,B14,1609.08592,qa_01m0qv5b4qn4txbmk3gec0qb2m,10.1103/physrevlett.118.200503,Additive Classical Capacity of Quantum Channels Assisted by Noisy Entanglement,https://arxiv.org/abs/1609.08592,pending_review
+60,B14,65,B14,2307.15226,qa_01m0qven5673ejhq4cmvy16g24,10.1103/physreva.110.012438,Factory-based Fault-tolerant Preparation of Quantum Polar Codes Encoding One logical Qubit,https://arxiv.org/abs/2307.15226,pending_review
+60,B14,66,B14,2501.11576,qa_01m0qvhgkv2v1b1y4hnw4y8av8,,Riemannian Optimization for Holevo Capacity,https://arxiv.org/abs/2501.11576,pending_review
+60,B14,67,B14,1602.02036,qa_01m0qv4qcs0mpf8vjtc9vm6r15,10.1134/s0032946016030029,Classical capacities of quantum channels with environment assistance,https://arxiv.org/abs/1602.02036,pending_review
+60,B14,68,B14,2507.15661,qa_01m0qvjpcpdq8ngnngrs8d427j,,On Strong Converse Bounds for the Private and Quantum Capacities of Anti-degradable Channels,https://arxiv.org/abs/2507.15661,pending_review
+60,B14,69,B14,quant-ph/0108066,qa_01m0qtt908qerkjsgd76t1whh7,10.1063/1.1498489,Scalable programmable quantum gates and a new aspect of the additivity problem for the classical capacity of quantum channels,https://arxiv.org/abs/quant-ph/0108066,pending_review
+60,B14,70,B14,1510.01366,qa_01m0qv4esy5sy5ryzdv8p4yjfb,10.22331/q-2017-09-19-28,On the complementary quantum capacity of the depolarizing channel,https://arxiv.org/abs/1510.01366,pending_review
+60,B14,71,B14,2003.00583,qa_01m0qv97ce2esgsmqfqz1ye0qh,10.1109/tit.2021.3080819,Positivity and nonadditivity of quantum capacities using generalized erasure channels,https://arxiv.org/abs/2003.00583,pending_review
+60,B14,72,B14,2211.09012,qa_01m0qvdhdz4m22tdzkdakj5ddq,,Quantum capacity of a deformed bosonic dephasing channel,https://arxiv.org/abs/2211.09012,pending_review
+61,B14,73,B14,1305.5970,qa_01m0qv2gav32xavykmvxkv55vb,10.1088/0031-8949/2014/t163/014030,The Private Classical Capacity of a Partially Degradable Quantum Channel,https://arxiv.org/abs/1305.5970,pending_review
+61,B14,74,B14,2205.07205,qa_01m0qvckwf8bfs1pbc96e17rjr,10.1142/s1230161225500015,An additive refinement of quantum channel capacities,https://arxiv.org/abs/2205.07205,pending_review
+61,B14,75,B14,0802.1360,qa_01m0qtz25ye9h9vcqzp3enz9t3,10.1063/1.2953685,The structure of degradable quantum channels,https://arxiv.org/abs/0802.1360,pending_review
+61,B14,76,B14,1307.1136,qa_01m0qv2ny1hdg4jdrb7m2faqky,10.1109/tit.2015.2468084,Efficient Quantum Polar Codes Requiring No Preshared Entanglement,https://arxiv.org/abs/1307.1136,pending_review
+61,B14,77,B14,2507.09873,qa_01m0qvjmcgfkggqncn5jnn7e3x,,High-throughput bidirectional electro-optic transduction assessed with a practical quantum capacity,https://arxiv.org/abs/2507.09873,pending_review
+61,B14,78,B14,2004.12593,qa_01m0qv9bgj6v5sf4ppacddvw4p,10.1109/tit.2022.3222775,One-Shot Triple-Resource Trade-Off in Quantum Channel Coding,https://arxiv.org/abs/2004.12593,pending_review
+61,B14,79,B14,1908.01614,qa_01m0qv8dk77h45e6f8ekxa5jwk,10.1103/physrevlett.123.090503,Efficient accessible bounds to the classical capacity of quantum channels,https://arxiv.org/abs/1908.01614,pending_review
+61,B14,80,B14,2506.13397,qa_01m0qvjctkx49j9acxr3j1qhzh,10.1103/s124-z299,Exact Quantum Capacity of Decohering Channels in Arbitrary Dimensions,https://arxiv.org/abs/2506.13397,pending_review
+62,B14,81,B14,quant-ph/0212025,qa_01m0qtv65zkvm64p91m578ydkx,,Remarks on the classical capacity of quantum channel,https://arxiv.org/abs/quant-ph/0212025,pending_review
+62,B14,82,B14,1305.1326,qa_01m0qv2gnvmwxq7ppk2jcqxhyj,10.1103/physreva.88.032311,Parrondo's paradox and superactivation of classical and quantum capacity of communication channels with memory,https://arxiv.org/abs/1305.1326,pending_review
+62,B14,83,B14,2202.11688,qa_01m0qvc7c8hyxhf6t7t32p68gc,10.1109/tit.2022.3199578,Bounding quantum capacities via partial orders and complementarity,https://arxiv.org/abs/2202.11688,pending_review
+62,B14,84,B14,1612.07754,qa_01m0qv5j1mssfvc3vrw40t36nn,10.1103/physrevlett.119.100502,Experimental detection of quantum channel capacities,https://arxiv.org/abs/1612.07754,pending_review
+62,B14,85,B14,2412.12279,qa_01m0qvhcaa1ertgex9c3tsms9y,10.1103/fx56-8nvy,Coherent information as a mixed-state topological order parameter of fermions,https://arxiv.org/abs/2412.12279,pending_review
+62,B14,86,B14,0709.2090,qa_01m0qtyvxz6dqxedfry27j62ac,,On the Complexity of Computing Zero-Error and Holevo Capacity of Quantum Channels,https://arxiv.org/abs/0709.2090,pending_review
+62,B14,87,B14,1609.01997,qa_01m0qv5ajr7n9mw0tbdm9d6hh9,10.1109/tit.2018.2854766,Energy-constrained private and quantum capacities of quantum channels,https://arxiv.org/abs/1609.01997,pending_review
+62,B14,88,B14,2603.22336,qa_01m0qvma23nen5jvf0ndvjt48r,,Geometric Classification of Biased Quantum Capacity via Harmonic Translation,https://arxiv.org/abs/2603.22336,pending_review
+63,B14,89,B14,2601.18960,qa_01m0qvkw0a553nxj3ed0x68w7e,,Quantum capacity analysis of finite-dimensional lossy channels,https://arxiv.org/abs/2601.18960,pending_review
+63,B14,90,B14,2310.17329,qa_01m0qvf66rb72khwqq45vjnb17,10.1109/jsait.2024.3469929,Tightening continuity bounds for entropies and bounds on quantum capacities,https://arxiv.org/abs/2310.17329,pending_review
+63,B14,91,B14,quant-ph/9808063,qa_01m0qvn3fxc91mf0454zjrj69v,10.1109/18.796386,Strong Converse to the Quantum Channel Coding Theorem,https://arxiv.org/abs/quant-ph/9808063,pending_review
+63,B14,92,B14,1412.0980,qa_01m0qv3v7ygyy30nhexwbmf1qg,10.1109/tit.2017.2754268,Approximate Degradable Quantum Channels,https://arxiv.org/abs/1412.0980,pending_review
+63,B14,93,B14,2412.16727,qa_01m0qvhabfwd5s5b4bnk3wthwk,10.1103/d8rx-srpn,Fundamental thresholds for computational and erasure errors via the coherent information,https://arxiv.org/abs/2412.16727,pending_review
+63,B14,94,B14,2108.13348,qa_01m0qvbe3xvgjbzq6wg4ds5ef6,10.1103/physrevresearch.4.043149,Detecting Quantum Capacities of Continuous-Variable Quantum Channels,https://arxiv.org/abs/2108.13348,pending_review
+63,B14,95,B14,1312.3586,qa_01m0qv300grxqw778shtfmbfe0,,On superactivation of one-shot zero-error quantum capacity and the related property of quantum measurements,https://arxiv.org/abs/1312.3586,pending_review
+63,B14,96,B14,2203.02127,qa_01m0qvcc95ks4b18a4fdzz9vvv,10.1109/tit.2022.3182101,A hierarchy of efficient bounds on quantum capacities exploiting symmetry,https://arxiv.org/abs/2203.02127,pending_review
+64,B14,97,B14,quant-ph/0003040,qa_01m0qtshxrms0vjghddgcm0bvq,10.1103/physrevlett.85.433,Unified approach to quantum capacities: towards quantum noisy coding theorem,https://arxiv.org/abs/quant-ph/0003040,pending_review
+64,B14,98,B14,1911.01977,qa_01m0qv8rmn8hpcff825ew0v6dq,10.1103/physrevlett.125.020503,"Quantum flags, and new bounds on the quantum capacity of the depolarizing channel",https://arxiv.org/abs/1911.01977,pending_review
+64,B14,99,B14,2008.02461,qa_01m0qv9vkpfvjmntgerm1pz5sd,10.22331/q-2022-02-09-647,Bounding the quantum capacity with flagged extensions,https://arxiv.org/abs/2008.02461,pending_review
+64,B14,100,B14,2008.00477,qa_01m0qv9v67ep17kjbb1gb4d9tp,10.1038/s42005-021-00524-4,Quantum capacity analysis of multi-level amplitude damping channels,https://arxiv.org/abs/2008.00477,pending_review
+64,B14,101,B14,1411.5386,qa_01m0qv3qwn018tg5g3np94xb7a,10.1134/s0032946015020015,On n-partite superactivation of quantum channel capacities,https://arxiv.org/abs/1411.5386,pending_review
+64,B14,102,B14,2205.00341,qa_01m0qvcpbmc55stz46s2pv41x2,10.22331/q-2022-09-29-821,Quantum capacity and codes for the bosonic loss-dephasing channel,https://arxiv.org/abs/2205.00341,pending_review
+64,B14,103,B14,0808.0210,qa_01m0qtzbe619fvbswc6bjh9bjr,10.1103/physrevlett.102.210501,Reverse Coherent Information,https://arxiv.org/abs/0808.0210,pending_review
+65,B15,1,B15,2603.19105,qa_01m0qvmb12d4sybcsyq7d1fnp0,,Entanglement assisted communication complexity measured by distinguishability,https://arxiv.org/abs/2603.19105,pending_review
+65,B15,2,B15,1107.1347,qa_01m0qv13ba86hg1st707aad316,10.1007/s11128-012-0410-y,"Sequential, successive, and simultaneous decoders for entanglement-assisted classical communication",https://arxiv.org/abs/1107.1347,pending_review
+65,B15,3,B15,2312.15892,qa_01m0qvff0b5fedw87t1ye29c8c,,Capacity Enhancement of n-GHZ State Super-dense Coding Channels by Purification and Quantum Neural Network,https://arxiv.org/abs/2312.15892,pending_review
+65,B15,4,B15,quant-ph/9904023,qa_01m0qvn9vvvs4vm0tjgc23vx7x,10.1103/physrevlett.83.3081,Entanglement-Assisted Classical Capacity of Noisy Quantum Channels,https://arxiv.org/abs/quant-ph/9904023,pending_review
+65,B15,5,B15,1210.6926,qa_01m0qv22rbdxkdq6wjen38rnkg,,On the entanglement-assisted classical capacity of infinite-dimensional quantum channels,https://arxiv.org/abs/1210.6926,pending_review
+65,B15,6,B15,2310.19774,qa_01m0qvf6r60d0q9gj6c49s69g3,10.1038/s41534-024-00954-2,Codes for entanglement-assisted classical communication,https://arxiv.org/abs/2310.19774,pending_review
+65,B15,7,B15,2602.15125,qa_01m0qvm3nx00mxafn1xsd456zr,,GKP-inspired high-dimensional superdense coding with energy-time entanglement,https://arxiv.org/abs/2602.15125,pending_review
+65,B15,8,B15,1004.5573,qa_01m0qv0959b9r4m02wh60g3mfq,10.1088/1367-2630/12/7/073042,Optimal super dense coding over noisy quantum channels,https://arxiv.org/abs/1004.5573,pending_review
+66,B15,9,B15,2408.10842,qa_01m0qvgnggq8wbs80b8dysh15h,,Optimal Superdense Coding Capacity in the Non-Markovian Regime,https://arxiv.org/abs/2408.10842,pending_review
+66,B15,10,B15,quant-ph/0301066,qa_01m0qtv7agex0xeg5mhakka3yz,10.1016/s0375-9601(03)00750-3,Remarks on entanglement assisted classical capacity,https://arxiv.org/abs/quant-ph/0301066,pending_review
+66,B15,11,B15,1606.09314,qa_01m0qv524zsxfwa5mq80wq526q,,Entanglement-assisted classical capacities of compound and arbitrarily varying quantum channels,https://arxiv.org/abs/1606.09314,pending_review
+66,B15,12,B15,2012.01672,qa_01m0qvac4b8stgevqreg2f5p9p,10.1145/3593593,Rigidity of superdense coding,https://arxiv.org/abs/2012.01672,pending_review
+66,B15,13,B15,2007.01249,qa_01m0qv9pav85k6herebasytt4v,10.1103/physreva.103.l020601,Entanglement-Assisted Quantum Communication Beating the Quantum Singleton Bound,https://arxiv.org/abs/2007.01249,pending_review
+66,B15,14,B15,1405.1797,qa_01m0qv3bh1mz6mtsd1q1v3cp8c,10.1007/s11128-016-1272-5,On the Second-Order Asymptotics for Entanglement-Assisted Communication,https://arxiv.org/abs/1405.1797,pending_review
+66,B15,15,B15,2102.02709,qa_01m0qvajvg5wypmagckdt51zhx,10.1103/physreva.103.022426,Semi-device-independent certification of entanglement in superdense coding,https://arxiv.org/abs/2102.02709,pending_review
+66,B15,16,B15,quant-ph/0106052,qa_01m0qtt5sva0gcx68vs24m6gje,,Entanglement-assisted capacity of a quantum channel and the reverse Shannon theorem,https://arxiv.org/abs/quant-ph/0106052,pending_review
+67,B15,17,B15,1107.3591,qa_01m0qv147fs6apc43scxyv6rnp,10.1103/physreva.84.042309,Optimal super dense coding over memory channels,https://arxiv.org/abs/1107.3591,pending_review
+67,B15,18,B15,2603.08563,qa_01m0qvmbbdcr4arb7s4dx4xnck,,Space-sharing and Singleton Bounds for Entanglement-assisted Classical Coding,https://arxiv.org/abs/2603.08563,pending_review
+67,B15,19,B15,2407.02592,qa_01m0qvgj7hgx43h4wdztbp9w81,10.1364/oe.496792,Optimized Receiver Design for Entanglement-Assisted Communication using BPSK,https://arxiv.org/abs/2407.02592,pending_review
+67,B15,20,B15,1905.12907,qa_01m0qv81j6cfct84w5h95vc1x4,10.1038/s41598-019-47667-7,Dual Quantum Zeno Superdense Coding,https://arxiv.org/abs/1905.12907,pending_review
+67,B15,21,B15,2404.08200,qa_01m0qvg3gwtzjaqpwe8f7jg6dv,10.1109/isit57864.2024.10619118,Fully quantum arbitrarily varying channel coding for entanglement-assisted communication,https://arxiv.org/abs/2404.08200,pending_review
+67,B15,22,B15,quant-ph/0701030,qa_01m0qtyddvz3ewbb9bk93fnhd4,10.1088/1751-8113/40/35/010,The states of W-class as shared resources for perfect teleportation and superdense coding,https://arxiv.org/abs/quant-ph/0701030,pending_review
+67,B15,23,B15,1909.11112,qa_01m0qv8fhz1fm1f4ar8ydqb702,10.1103/physrevapplied.13.034029,Practical route to entanglement-assisted communication over noisy bosonic channels,https://arxiv.org/abs/1909.11112,pending_review
+67,B15,24,B15,2602.11293,qa_01m0qvm2nvab9nk4hjnjyx8ed9,10.1016/j.aop.2026.170377,The necessary and sufficient condition for perfect teleportation and superdense coding and all the suitable states for teleportation and superdense coding,https://arxiv.org/abs/2602.11293,pending_review
+68,B15,25,B15,2204.11886,qa_01m0qvcgy6bkf5gn71tthqec3e,10.1109/tit.2023.3269524,"Mutually Unbiased Measurements, Hadamard Matrices, and Superdense Coding",https://arxiv.org/abs/2204.11886,pending_review
+68,B15,26,B15,1202.3449,qa_01m0qv1hx6g2t53fwg71qpzs7h,,A criterion for coincidence of the entanglement-assisted classical capacity and the Holevo capacity of a quantum channel,https://arxiv.org/abs/1202.3449,pending_review
+68,B15,27,B15,2210.15161,qa_01m0qvdaz534mcbav42dcwb1hn,,"Automated error correction in superdense coding, with implementation on superconducting quantum computer",https://arxiv.org/abs/2210.15161,pending_review
+68,B15,28,B15,0705.1465,qa_01m0qtynvd6rk01y5yetv0c7nb,,Entanglement Assisted Classical Capacity of a Class of Quantum Channels with Long-Term Memory,https://arxiv.org/abs/0705.1465,pending_review
+68,B15,29,B15,1310.7028,qa_01m0qv2w4erx2x2we8emh90rk1,10.1007/s00220-014-2212-9,Multiplicativity of completely bounded $p$-norms implies a strong converse for entanglement-assisted capacity,https://arxiv.org/abs/1310.7028,pending_review
+68,B15,30,B15,2110.08078,qa_01m0qvbp8k5yjfcgvsg248v41k,,The Entanglement-Assisted Communication Capacity over Quantum Trajectories,https://arxiv.org/abs/2110.08078,pending_review
+68,B15,31,B15,2101.12173,qa_01m0qvagjc9jnk9dg0cvkqbxgh,10.1038/s41534-021-00412-3,Entanglement-assisted capacity regions and protocol designs for quantum multiple-access channels,https://arxiv.org/abs/2101.12173,pending_review
+68,B15,32,B15,1203.1197,qa_01m0qv1ka04v9hnx4whf4hmt3x,10.1103/physreva.85.052306,Distributed super dense coding over noisy channels,https://arxiv.org/abs/1203.1197,pending_review
+69,B15,33,B15,2101.07482,qa_01m0qvafh5dk4s9jn42cgwtcvb,10.1103/physrevlett.126.250501,Entanglement-Assisted Communication Surpassing the Ultimate Classical Capacity,https://arxiv.org/abs/2101.07482,pending_review
+69,B15,34,B15,quant-ph/0205117,qa_01m0qtts5dfxewndhq5kjn44rr,10.1103/physreva.66.052313,Entanglement required in achieving entanglement-assisted channel capacities,https://arxiv.org/abs/quant-ph/0205117,pending_review
+69,B15,35,B15,1704.08169,qa_01m0qv5wah0bbb75m8rqxt4rhk,,Noisy entanglement-assisted classical capacity as a security framework for two-way quantum key distribution protocols,https://arxiv.org/abs/1704.08169,pending_review
+69,B15,36,B15,2402.15440,qa_01m0qvfq52bp17fjqh7q6nkx9j,,Entanglement-assisted classical capacities of some channels acting as radial multipliers on fermion algebras,https://arxiv.org/abs/2402.15440,pending_review
+69,B15,37,B15,1402.6219,qa_01m0qv34sq2jmmrjnzf6qz91qh,,Quantum Secure Direct Communication using Entanglement and Super Dense Coding,https://arxiv.org/abs/1402.6219,pending_review
+69,B15,38,B15,2307.15911,qa_01m0qveqktt1y7vsdmm38a43se,,The Impact of Quantum Memory Quality on Entanglement Assisted Communication,https://arxiv.org/abs/2307.15911,pending_review
+69,B15,39,B15,0708.3785,qa_01m0qtyt5hkc294g8q70bgzthw,10.1103/physreva.77.032321,"Perfect Teleportation, Quantum state sharing and Superdense Coding through a Genuinely Entangled Five-qubit State",https://arxiv.org/abs/0708.3785,pending_review
+69,B15,40,B15,1210.1312,qa_01m0qv22ssf5gdr38cqhkx4znf,10.1140/epjd/e2013-30746-9,A Study of Teleportation and Super Dense Coding capacity in Remote Entanglement Distribution,https://arxiv.org/abs/1210.1312,pending_review
+70,B15,41,B15,2309.02837,qa_01m0qvf137y435q8mt9x4rvmkb,10.1109/tqe.2025.3528238,Quantum Two-Way Protocol Beyond Superdense Coding: Joint Transfer of Data and Entanglement,https://arxiv.org/abs/2309.02837,pending_review
+70,B15,42,B15,2312.03276,qa_01m0qvff1tdgq9s7wc7r6bstnf,,An inverter-chain link implementation of quantum teleportation and superdense coding,https://arxiv.org/abs/2312.03276,pending_review
+70,B15,43,B15,1601.06321,qa_01m0qv4metpc1m3x4ehzf0dwxh,10.1515/qmetro-2016-0001,Superdense Coding Interleaved with Forward Error Correction,https://arxiv.org/abs/1601.06321,pending_review
+70,B15,44,B15,2404.04605,qa_01m0qvg0v9yhrt566qztgb4sz8,10.1109/jsac.2024.3380098,Superdense Coding using Bragg Diffracted Hyperentangled Atoms,https://arxiv.org/abs/2404.04605,pending_review
+70,B15,45,B15,0802.3484,qa_01m0qtz2pa05znyjp8xdqgrzka,,Perfect teleportation and superdense coding through an asymmetric five qubit state,https://arxiv.org/abs/0802.3484,pending_review
+70,B15,46,B15,1207.1111,qa_01m0qv1wgpwsjae94pqvsbv280,10.1109/tit.2013.2248031,A Generalization of Kochen-Specker Sets Relates Quantum Coloring to Entanglement-Assisted Channel Capacity,https://arxiv.org/abs/1207.1111,pending_review
+70,B15,47,B15,2210.02939,qa_01m0qvdcae24ycmwz3enb9e88c,10.1109/tit.2024.3354319,Fault-tolerant Coding for Entanglement-Assisted Communication,https://arxiv.org/abs/2210.02939,pending_review
+70,B15,48,B15,2410.17181,qa_01m0qvh169r5eg4hb2bka19pdj,,Achievable Entanglement-Assisted Communication Rate using Phase-Modulated Two-Mode Squeezed Vacuum,https://arxiv.org/abs/2410.17181,pending_review
+71,B15,49,B15,1602.08835,qa_01m0qv4pdbmp4yrs32g8ctb67n,10.1103/physreva.96.062331,Entanglement-assisted classical communication can simulate classical communication without causal order,https://arxiv.org/abs/1602.08835,pending_review
+71,B15,50,B15,2209.00555,qa_01m0qvd8d6v2fk8yg1aem82kcg,10.1109/tit.2023.3335219,Strong Converse Exponent for Entanglement-Assisted Communication,https://arxiv.org/abs/2209.00555,pending_review
+71,B15,51,B15,0804.1404,qa_01m0qtz57jsp9h4d3kjyj2nmy1,10.1103/physreva.77.064302,Optimal Entanglement Formulas for Entanglement-Assisted Quantum Coding,https://arxiv.org/abs/0804.1404,pending_review
+71,B15,52,B15,1902.07699,qa_01m0qv7nc8zhzd6hrwr5q8bd7e,10.4230/lipics.ccc.2019.20,"Universality of EPR pairs in Entanglement-Assisted Communication Complexity, and the Communication Cost of State Conversion",https://arxiv.org/abs/1902.07699,pending_review
+71,B15,53,B15,2507.10830,qa_01m0qvjmz1ewjxjb600430f255,,Facets of Non-locality and Advantage in Entanglement-Assisted Classical Communication Tasks,https://arxiv.org/abs/2507.10830,pending_review
+71,B15,54,B15,2202.06796,qa_01m0qvc65sz585r5jjs05m75f3,10.22331/q-2024-04-09-1315,Classical analogue of quantum superdense coding and communication advantage of a single quantum system,https://arxiv.org/abs/2202.06796,pending_review
+71,B15,55,B15,1305.7490,qa_01m0qv2gg71n1j8k0ta74hbeqh,10.2478/qmetro-2013-0004,A review on super dense coding over covariant noisy channels,https://arxiv.org/abs/1305.7490,pending_review
+71,B15,56,B15,2211.13296,qa_01m0qvdfah8swzdjc3r4nq9c1g,,Scaling of Entanglement-Assisted Communication in Amplified Fiber Links,https://arxiv.org/abs/2211.13296,pending_review
+72,B15,57,B15,quant-ph/0610085,qa_01m0qty72nswxwjtfg65djvgjk,,A lower bound on entanglement-assisted quantum communication complexity,https://arxiv.org/abs/quant-ph/0610085,pending_review
+72,B15,58,B15,1803.11242,qa_01m0qv6q9wyp8awkn13ddkxzhw,,"Quantum superdense coding a la Everett, comparison with teleportation",https://arxiv.org/abs/1803.11242,pending_review
+72,B15,59,B15,2105.07187,qa_01m0qvb0p8rvzc2zxqey4e7mvy,,Cyberattacks on Quantum Networked Computation and Communications -- Hacking the Superdense Coding Protocol on IBM's Quantum Computers,https://arxiv.org/abs/2105.07187,pending_review
+72,B15,60,B15,2111.01563,qa_01m0qvbv7sqtytyptkj69ctqst,,Absolutely Secure Distributed Superdense Coding: Entanglement Requirement for Optimality,https://arxiv.org/abs/2111.01563,pending_review
+72,B15,61,B15,1602.05074,qa_01m0qv4pjven6kcavs1d13kmft,,Generating multi-photon W-like states for perfect quantum teleportation and superdense coding,https://arxiv.org/abs/1602.05074,pending_review
+72,B15,62,B15,2205.09602,qa_01m0qvcmpx4m5br3bsk56625rf,10.1038/s41467-022-33922-5,Entanglement-assisted quantum communication with simple measurements,https://arxiv.org/abs/2205.09602,pending_review
+72,B15,63,B15,0711.3520,qa_01m0qtyxzhed0tqd78fdd0m4ct,,Perfect Quantum Teleportation and Superdense coding with $P_{max} = 1/2$ states,https://arxiv.org/abs/0711.3520,pending_review
+72,B15,64,B15,1206.6881,qa_01m0qv1sqybytt6cfd14wq18tz,10.1103/physreva.87.022333,Experimental achievement of the entanglement assisted capacity for the depolarizing channel,https://arxiv.org/abs/1206.6881,pending_review
+73,B15,65,B15,2303.17700,qa_01m0qve2ppdy2txw7jz3n8dert,,Topological Quantum Teleportation and Superdense Coding -- Without Braiding,https://arxiv.org/abs/2303.17700,pending_review
+73,B15,66,B15,2404.06454,qa_01m0qvg1eqf2n2fyx5wcy6d6kh,,Superdense Coding and Stabiliser Codes with Ising-coupled Entanglement,https://arxiv.org/abs/2404.06454,pending_review
+73,B15,67,B15,1611.07775,qa_01m0qv5g1dvj39m6tbdf0d9gzx,10.1007/s10773-016-3212-7,Superdense Coding with Uniformly Accelerated Particle,https://arxiv.org/abs/1611.07775,pending_review
+73,B15,68,B15,2205.05171,qa_01m0qvcm7p8r6zfpt6az8zw1nf,10.1088/1367-2630/ad0526,Interplays between classical and quantum entanglement-assisted communication scenarios,https://arxiv.org/abs/2205.05171,pending_review
+73,B15,69,B15,quant-ph/0304020,qa_01m0qtvc3phwhdz1pgw4rqecfp,10.1103/physrevlett.91.047901,Entanglement assisted capacity of the broadband lossy channel,https://arxiv.org/abs/quant-ph/0304020,pending_review
+73,B15,70,B15,1603.02282,qa_01m0qv4rwqr1svp5ee5f7wgbjp,10.1109/tit.2017.2672981,Entanglement-assisted capacities of compound quantum channels,https://arxiv.org/abs/1603.02282,pending_review
+73,B15,71,B15,1105.4160,qa_01m0qv0zhsj7krdcvz0pdds7f4,10.1007/s11128-011-0270-x,"N-qubit Quantum Teleportation, Information Splitting and Superdense Coding through the composite GHZ-Bell Channel",https://arxiv.org/abs/1105.4160,pending_review
+73,B15,72,B15,quant-ph/0412039,qa_01m0qtwptzpps8q2y4gzf4zkra,10.1103/physreva.72.012329,Probabilistic Super Dense Coding,https://arxiv.org/abs/quant-ph/0412039,pending_review
+74,B15,73,B15,1911.08227,qa_01m0qv8q0kpcch1kp4fv8s3qht,10.1103/physreva.101.062332,Increasing the classical data throughput in quantum networks by combining quantum linear network coding with superdense coding,https://arxiv.org/abs/1911.08227,pending_review
+74,B15,74,B15,1502.00554,qa_01m0qv3xstv59pce9ftba9nra3,10.1103/physreva.92.022303,Channel Capacity Gain in Entanglement-Assisted Communication Protocols Based Exclusevly on Linear Optics and Single Photon Inputs,https://arxiv.org/abs/1502.00554,pending_review
+74,B15,75,B15,quant-ph/0106075,qa_01m0qtt5s2jkfdvs17q0j88578,10.1063/1.1495877,On entanglement-assisted classical capacity,https://arxiv.org/abs/quant-ph/0106075,pending_review
+74,B15,76,B15,1807.10452,qa_01m0qv71rv9v3fp18patr2nj3j,10.1126/sciadv.aat9304,Beating the channel capacity limit for superdense coding with entangled ququarts,https://arxiv.org/abs/1807.10452,pending_review
+74,B15,77,B15,1504.07572,qa_01m0qv42fmcxz1efxjtrffv058,10.1209/0295-5075/114/10005,Efficient superdense coding in the presence of non-Markovian noise,https://arxiv.org/abs/1504.07572,pending_review
+74,B15,78,B15,quant-ph/0211170,qa_01m0qtv4c4w8ksamfmy3w2q66d,10.1117/12.517873,Entanglement-assisted capacity of constrained quantum channel,https://arxiv.org/abs/quant-ph/0211170,pending_review
+74,B15,79,B15,1901.01503,qa_01m0qv7knx3a9sh567jwjc3bx0,10.1103/physreva.99.042330,Entanglement-assisted communication in the absence of shared reference frame,https://arxiv.org/abs/1901.01503,pending_review
+74,B15,80,B15,0705.1917,qa_01m0qtyp8gmf71rrm7gmxfjeef,,Teleportation and Superdense coding with Genuine quadripartite entangled states,https://arxiv.org/abs/0705.1917,pending_review
+75,B15,81,B15,1609.00713,qa_01m0qv59wbsyg7azp0gkjzftew,10.1103/physrevlett.118.050501,Superdense coding over optical fiber links with complete Bell-state measurements,https://arxiv.org/abs/1609.00713,pending_review
+75,B15,82,B15,1709.03770,qa_01m0qv684pqs64cgfadcjd5163,,Complete orbital angular momentum Bell-state measurement and superdense coding,https://arxiv.org/abs/1709.03770,pending_review
+75,B15,83,B15,quant-ph/0110112,qa_01m0qttbgzf1w04s5hedhdnfyc,10.1103/physreva.65.022304,General Scheme for Super Dense Coding between Multi-Parties,https://arxiv.org/abs/quant-ph/0110112,pending_review
+75,B15,84,B15,1104.1802,qa_01m0qv0x9tnnhheg45zaq99tqa,10.1142/s0219749911008222,Entanglement and Superdense Coding with Linear Optics,https://arxiv.org/abs/1104.1802,pending_review
+75,B15,85,B15,0811.4227,qa_01m0qtzg2xxj1hd73xd5g1mzjp,10.1109/tit.2010.2053903,Entanglement-assisted communication of classical and quantum information,https://arxiv.org/abs/0811.4227,pending_review
+75,B15,86,B15,quant-ph/9902012,qa_01m0qvn8g1cb4c8h2dm1dzzetf,,A role of antiquantum bits for superdense coding and quantum computing,https://arxiv.org/abs/quant-ph/9902012,pending_review
+75,B15,87,B15,1509.05307,qa_01m0qv4db9td59047afe1r2911,10.1103/physreva.93.032135,Non-Markovian dynamics in two-qubit dephasing channels with an application to superdense coding,https://arxiv.org/abs/1509.05307,pending_review
+75,B15,88,B15,1308.1511,qa_01m0qv2qdbd59mbv72yjahmgs2,10.1103/physreva.88.062317,Role of complementarity in superdense coding,https://arxiv.org/abs/1308.1511,pending_review
+76,B15,89,B15,quant-ph/0405175,qa_01m0qtw71jafdpjefmbt2q9y67,,Entanglement Witness Derived from NMR Superdense Coding,https://arxiv.org/abs/quant-ph/0405175,pending_review
+76,B15,90,B15,1307.5403,qa_01m0qv2p21zg33q75542v116ks,,Entanglement-assisted capacities of time-correlated amplitude-damping channel,https://arxiv.org/abs/1307.5403,pending_review
+76,B15,91,B15,1009.5128,qa_01m0qv0hvqsgz6r2dgb0chkg1f,10.1038/nphys919,Beating the channel capacity limit for linear photonic superdense coding,https://arxiv.org/abs/1009.5128,pending_review
+76,B15,92,B15,quant-ph/0610001,qa_01m0qty7bs53x4f96ttdn1hhf3,10.1103/physreva.74.062320,Perfect Teleportation and Superdense Coding With W-States,https://arxiv.org/abs/quant-ph/0610001,pending_review
+76,B15,93,B15,quant-ph/0511228,qa_01m0qtxe7qt3fr397gcr6hqvcd,10.1109/tit.2008.924726,Entanglement-Assisted Capacity of Quantum Multiple-Access Channels,https://arxiv.org/abs/quant-ph/0511228,pending_review
+76,B15,94,B15,0807.2080,qa_01m0qtza6910r4jcmx3551f5v0,,Entanglement-assisted Coding Theory,https://arxiv.org/abs/0807.2080,pending_review
+76,B15,95,B15,quant-ph/0402040,qa_01m0qtw1ab77y820jkg43wsjgv,10.1103/physreva.71.012304,Experimental demonstration of entanglement assisted coding using a two-mode squeezed vacuum state,https://arxiv.org/abs/quant-ph/0402040,pending_review
+76,B15,96,B15,0906.0270,qa_01m0qtztw7scmsn6zz0dq163kr,,Superdense coding using the quantum superposition principle,https://arxiv.org/abs/0906.0270,pending_review
+77,B15,97,B15,quant-ph/0407193,qa_01m0qtwc027q35cw3z8nkygch1,,Superdense coding using multipartite states,https://arxiv.org/abs/quant-ph/0407193,pending_review
+77,B15,98,B15,quant-ph/0202159,qa_01m0qtthh7yahhq1td86avmm0w,10.1103/physreva.66.014301,Towards symmetric scheme for superdense coding between multiparties,https://arxiv.org/abs/quant-ph/0202159,pending_review
+77,B15,99,B15,quant-ph/0612206,qa_01m0qtyc6yceds2f3q8qqvps6g,,Revisiting controlled quantum secure direct communication using a non-symmetric quantum channel with quantum superdense coding,https://arxiv.org/abs/quant-ph/0612206,pending_review
+77,B15,100,B15,quant-ph/0407061,qa_01m0qtwcnjnd6sefne5zdwgsqw,10.1109/tit.2006.878174,Optimal superdense coding of entangled states,https://arxiv.org/abs/quant-ph/0407061,pending_review
+77,B15,101,B15,quant-ph/0605214,qa_01m0qtxwe5vxy6y63nm2pg3qxy,10.1088/0031-8949/76/1/005,Quantum secure direct communication network with superdense coding and decoy photons,https://arxiv.org/abs/quant-ph/0605214,pending_review
+77,B15,102,B15,quant-ph/0101117,qa_01m0qtsyr04jp7j6tktf5a2xj0,10.1103/physreva.63.022302,Classical information capacity of superdense coding,https://arxiv.org/abs/quant-ph/0101117,pending_review
+77,B15,103,B15,quant-ph/0307221,qa_01m0qtvj0hk2efyre0am42vkjb,10.1103/physrevlett.92.187901,Superdense coding of quantum states,https://arxiv.org/abs/quant-ph/0307221,pending_review
+77,B15,104,B15,quant-ph/0612149,qa_01m0qtyc69h9ty9y362j8njq7q,,A sufficient and necessary condition for superdense coding of quantum states,https://arxiv.org/abs/quant-ph/0612149,pending_review
+78,B17,1,B17,2502.05382,qa_01m0qvhm7m7f180vpypng173gb,,Improved finite-size effects in QKD protocols with applications to decoy-state QKD,https://arxiv.org/abs/2502.05382,pending_review
+78,B17,2,B17,1507.06528,qa_01m0qv49gskmwf78nnjn58hrrb,10.1103/physreva.91.052305,Practical Attacks on Decoy State Quantum Key Distribution Systems with Detector Efficiency Mismatch,https://arxiv.org/abs/1507.06528,pending_review
+78,B17,3,B17,2603.07384,qa_01m0qvmb5xy6az83evbajc7y2r,,Machine Learning Techniques for Enhancing Quantum Key Distribution,https://arxiv.org/abs/2603.07384,pending_review
+78,B17,4,B17,0911.0743,qa_01m0qv02y8p40hhenqjgrv47nx,,Theoretical and experimental investigation on tandem Theoretical and experimental investigation on tandem modulator configurations for Frequency Coded Quantum Key Distribution systems,https://arxiv.org/abs/0911.0743,pending_review
+78,B17,5,B17,1808.08586,qa_01m0qv76f5082y15fjrr9kvsaq,10.1364/oe.27.005982,Integrated Server for Measurement-Device-Independent Quantum Key Distribution Network,https://arxiv.org/abs/1808.08586,pending_review
+78,B17,6,B17,2010.03358,qa_01m0qva1m2cz863varg5vm1c2c,,Afterpulsing Effect on the Baseline System Error Rate and on the Decoy-State Quantum Key Distribution Protocols,https://arxiv.org/abs/2010.03358,pending_review
+78,B17,7,B17,2303.11549,qa_01m0qve4z8f75v3j4rq4jnsc16,,Simple and Fast Polarization Tracking algorithm for Continuous-Variable Quantum Key Distribution System Using Orthogonal Pilot Tone,https://arxiv.org/abs/2303.11549,pending_review
+78,B17,8,B17,1506.07946,qa_01m0qv47dgd25thk6v4t0f90ry,,High-speed free-space quantum key distribution with automatic tracking for short-distance urban links,https://arxiv.org/abs/1506.07946,pending_review
+79,B17,9,B17,2602.00069,qa_01m0qvm1zgfykc7mybhnzgrgww,,Integrity from Algebraic Manipulation Detection in Trusted-Repeater QKD Networks,https://arxiv.org/abs/2602.00069,pending_review
+79,B17,10,B17,quant-ph/9905056,qa_01m0qvnaqwvdyt5h5fz09w6yc7,10.1080/09500340008244057,Fast and User-friendly Quantum Key Distribution,https://arxiv.org/abs/quant-ph/9905056,pending_review
+79,B17,11,B17,1003.4621,qa_01m0qv088nychwganyv7r8zfet,10.1134/s1054660x11070267,Experimental demonstration of counterfactual quantum key distribution,https://arxiv.org/abs/1003.4621,pending_review
+79,B17,12,B17,2105.01858,qa_01m0qvb1fst1kekhas2xa5cktt,10.1364/oe.426556,Performance Analysis of Free-space Quantum Key Distribution Using Multiple Spatial Modes,https://arxiv.org/abs/2105.01858,pending_review
+79,B17,13,B17,2403.08526,qa_01m0qvfx10y3gkxgd0nwnwhb0g,,"Field demonstration of a fully managed, L1 encrypted 3-node network with hybrid relayed-QKD and centralized symmetric classical key management",https://arxiv.org/abs/2403.08526,pending_review
+79,B17,14,B17,1805.02272,qa_01m0qv6wdeh7weyhm7g688p36k,,Effective Eavesdropping to Twin Field Quantum Key Distribution,https://arxiv.org/abs/1805.02272,pending_review
+79,B17,15,B17,2405.04207,qa_01m0qvg719e8fa5hh82zkzdac8,10.22331/q-2025-10-01-1869,On High-Dimensional Twin-Field Quantum Key Distribution,https://arxiv.org/abs/2405.04207,pending_review
+79,B17,16,B17,0806.0858,qa_01m0qtz8akd6h297b3c7q7sqha,,Upper bounds on the performance of differential-phase-shift quantum key distribution,https://arxiv.org/abs/0806.0858,pending_review
+80,B17,17,B17,1508.04859,qa_01m0qv4bgg3rcwv2gdmn9h1ca6,10.1103/physreva.93.042343,Estimation of Output Channel Noise for Continuous Variable Quantum Key Distribution,https://arxiv.org/abs/1508.04859,pending_review
+80,B17,18,B17,2104.03847,qa_01m0qvavzdzy88nkrdj6wtavb6,10.22331/q-2022-09-08-792,Robust Interior Point Method for Quantum Key Distribution Rate Computation,https://arxiv.org/abs/2104.03847,pending_review
+80,B17,19,B17,2104.13580,qa_01m0qvax7vrhce4m7jfw10ate8,,A novel approach to reducing information leakage for quantum key distribution,https://arxiv.org/abs/2104.13580,pending_review
+80,B17,20,B17,1207.6586,qa_01m0qv1x89792sbxx0hz0sv0vk,10.1103/physreva.87.020301,Cross time-bin photonic entanglement for quantum key distribution,https://arxiv.org/abs/1207.6586,pending_review
+80,B17,21,B17,2406.08562,qa_01m0qvgcgyc4s5yev6jaa5aj5b,,Parallel trusted node approach for satellite quantum key distribution,https://arxiv.org/abs/2406.08562,pending_review
+80,B17,22,B17,0809.2683,qa_01m0qtzcrkhymseqc2qgr5fdtx,10.1142/s2010194514603706,Apply current exponential de Finetti theorem to realistic quantum key distribution,https://arxiv.org/abs/0809.2683,pending_review
+80,B17,23,B17,1303.4821,qa_01m0qv2bxbsjqm8v55w2g08x2y,10.1103/physreva.88.012331,A quantum cloning bound and application to quantum key distribution,https://arxiv.org/abs/1303.4821,pending_review
+80,B17,24,B17,2311.00309,qa_01m0qvfam45dscebgbh2yy5vge,10.1002/qute.202400149,Analysis for satellite-based high-dimensional extended B92 and high-dimensional BB84 quantum key distribution,https://arxiv.org/abs/2311.00309,pending_review
+81,B17,25,B17,2008.12299,qa_01m0qv9tesa9fngqd446rtvxsy,10.1109/lcomm.2020.3021142,Blind information reconciliation with polar codes for quantum key distribution,https://arxiv.org/abs/2008.12299,pending_review
+81,B17,26,B17,1905.04925,qa_01m0qv82y4eg1pzqyfg454kfpq,,Adding artificial noise for code rate matching in continuous-variable quantum key distribution,https://arxiv.org/abs/1905.04925,pending_review
+81,B17,27,B17,2307.06473,qa_01m0qveps0vg5c1sdr8d91aw1w,10.1038/s42005-024-01547-3,Oscillating photonic Bell state from a semiconductor quantum dot for quantum key distribution,https://arxiv.org/abs/2307.06473,pending_review
+81,B17,28,B17,0705.2627,qa_01m0qtyp37xz30yv8pxwg0fbng,10.1103/physreva.76.030303,Experimental Demonstration of Post-Selection based Continuous Variable Quantum Key Distribution in the Presence of Gaussian Noise,https://arxiv.org/abs/0705.2627,pending_review
+81,B17,29,B17,1612.03087,qa_01m0qv5hxcbnpyrpf8mjek059a,,A single-state semi-quantum key distribution protocol and its security proof,https://arxiv.org/abs/1612.03087,pending_review
+81,B17,30,B17,2106.01475,qa_01m0qvb54qpe29b5apb1d6jxmm,,A Reconfigurable Relay for Polarization Encoded QKD Networks,https://arxiv.org/abs/2106.01475,pending_review
+81,B17,31,B17,2308.02376,qa_01m0qves4kmhdadyvwbbzcep05,,Finite-key security of passive quantum key distribution,https://arxiv.org/abs/2308.02376,pending_review
+81,B17,32,B17,1401.5194,qa_01m0qv32yhv3spbva50f1vxjbv,10.1007/s11128-017-1709-5,Fundamental Finite Key Limits for One-Way Information Reconciliation in Quantum Key Distribution,https://arxiv.org/abs/1401.5194,pending_review
+82,B17,33,B17,2309.07673,qa_01m0qvey6ca1v9sq5r64k6qn02,,Fully Passive Measurement-Device-Independent Quantum Key Distribution,https://arxiv.org/abs/2309.07673,pending_review
+82,B17,34,B17,0804.0122,qa_01m0qtz6337qtptsdj5a26ydwe,10.1142/s0219749908003529,Outline of the SECOQC Quantum-Key-Distribution Network in Vienna,https://arxiv.org/abs/0804.0122,pending_review
+82,B17,35,B17,1110.4867,qa_01m0qv1a42k5vrsm3vcdgxn9ha,,Dense Wavelength Division Multiplexed Quantum Key Distribution Using Entangled Photons,https://arxiv.org/abs/1110.4867,pending_review
+82,B17,36,B17,2004.10173,qa_01m0qv9brhdz4meg68ny0zkws1,,Everlasting Secure Key Agreement with performance beyond QKD in a Quantum Computational Hybrid security model,https://arxiv.org/abs/2004.10173,pending_review
+82,B17,37,B17,2002.07396,qa_01m0qv938ecvwc4j9tzgk6bm9g,10.1109/iacs.2016.7476111,Experimental study and pratical realization of a reconciliation method for quantum key distribution system,https://arxiv.org/abs/2002.07396,pending_review
+82,B17,38,B17,1911.07860,qa_01m0qv8qnb35kva58bgq350n77,10.1038/s41534-020-00322-w,Numerical finite-key analysis of quantum key distribution,https://arxiv.org/abs/1911.07860,pending_review
+82,B17,39,B17,2507.03529,qa_01m0qvjnmzxfe3cpzjzn0vxpm8,,Short Blocklength Error Correction Codes for Continuous-Variable Quantum Key Distribution,https://arxiv.org/abs/2507.03529,pending_review
+82,B17,40,B17,0905.3209,qa_01m0qtzsb49ncxyghjkk8qv80p,10.1088/1751-8113/43/14/145302,Narrow basis angle doubles secret key in the BB84 protocol,https://arxiv.org/abs/0905.3209,pending_review
+83,B17,41,B17,1209.6479,qa_01m0qv20z7nfx4nzcpk6ttd0g2,10.1103/physreva.87.032315,Effects of preparation and measurement misalignments on the security of the BB84 quantum key distribution protocol,https://arxiv.org/abs/1209.6479,pending_review
+83,B17,42,B17,2508.15197,qa_01m0qvjt31m7wngt9cyf8n1dde,,The practical issues of side-channel-secure quantum key distribution,https://arxiv.org/abs/2508.15197,pending_review
+83,B17,43,B17,2511.05173,qa_01m0qvke01449f24550h40bksz,,Performance Analysis of One- and Two-way DV-QKD with MIMO FSO Communication Systems,https://arxiv.org/abs/2511.05173,pending_review
+83,B17,44,B17,1410.3265,qa_01m0qv3nqfs3njna6emvpe6bxr,10.1103/physreva.91.032318,Improved statistical fluctuation analysis for measurement-device-independent quantum key distribution with three-intensity decoy-state method,https://arxiv.org/abs/1410.3265,pending_review
+83,B17,45,B17,2401.02303,qa_01m0qvfjqmyafgpr3d0yf6xcag,10.1140/epjqt/s40507-024-00279-1,Estimating the link budget of satellite-based Quantum Key Distribution (QKD) for uplink transmission through the atmosphere,https://arxiv.org/abs/2401.02303,pending_review
+83,B17,46,B17,0802.2419,qa_01m0qtz26h6wezmhgw4kmg30cv,10.1103/physreva.78.042316,Tomography increases key rates of quantum-key-distribution protocols,https://arxiv.org/abs/0802.2419,pending_review
+83,B17,47,B17,1410.4297,qa_01m0qv3n9bkc7p5srbcx1axfh5,,Quantum Bit Commitment Combinbing with BB84 Protocol,https://arxiv.org/abs/1410.4297,pending_review
+83,B17,48,B17,2602.15910,qa_01m0qvm1ygbxdmt38nmnh2knxb,,Experimental Characterization and Model Validation of Interference in Classical-QKD Coexistence Transmission,https://arxiv.org/abs/2602.15910,pending_review
+84,B17,49,B17,2604.01831,qa_01m0qvmg1vsfyp35dazmqc282d,,Topology-Hiding Path Validation for Large-Scale Quantum Key Distribution Networks,https://arxiv.org/abs/2604.01831,pending_review
+84,B17,50,B17,1410.3685,qa_01m0qv3pd5fcdxr2gj6nh2g39q,10.1103/physreva.91.020303,Trustworthiness of detectors in quantum key distribution with untrusted detectors,https://arxiv.org/abs/1410.3685,pending_review
+84,B17,51,B17,2603.25496,qa_01m0qvmbbsv266v2w2zw0hr9gc,,Send the Key in Cleartext: Halving Key Consumption while Preserving Unconditional Security in QKD Authentication,https://arxiv.org/abs/2603.25496,pending_review
+84,B17,52,B17,0804.0587,qa_01m0qtz5hjfeba79bt3st5eqhd,10.1142/s0219749909004554,Optimal eavesdropping on noisy states in quantum key distribution,https://arxiv.org/abs/0804.0587,pending_review
+84,B17,53,B17,1206.6668,qa_01m0qv1tm9a58rqft73ymx5pyb,10.1103/physreva.86.042327,Security proof of the unbalanced phase-encoded BB84 protocol,https://arxiv.org/abs/1206.6668,pending_review
+84,B17,54,B17,2501.16796,qa_01m0qvhjcs1zqkk1ha3qnrqqe8,,Entanglement-based clock syntonization for quantum key distribution networks. Demonstration over a 50 km-long link,https://arxiv.org/abs/2501.16796,pending_review
+84,B17,55,B17,2401.15898,qa_01m0qvfkx3cb38jhbggv04r3hg,10.1103/physrevresearch.6.023301,Mitigation of Channel Tampering Attacks in Continuous-Variable Quantum Key Distribution,https://arxiv.org/abs/2401.15898,pending_review
+84,B17,56,B17,1910.03333,qa_01m0qv8meyw570xpaf55kjbk8e,10.1103/physreva.102.042614,Memory-assisted long-distance phase-matching quantum key distribution,https://arxiv.org/abs/1910.03333,pending_review
+85,B17,57,B17,2011.02693,qa_01m0qva7660bafzypmqn1zh954,10.1007/s11128-021-03134-9,Detector blinding attacks on counterfactual quantum key distribution,https://arxiv.org/abs/2011.02693,pending_review
+85,B17,58,B17,0903.3907,qa_01m0qtznc0v7ef73h8mkm6j4kh,10.1088/1367-2630/11/7/075003,"High rate, long-distance quantum key distribution over 250km of ultra low loss fibres",https://arxiv.org/abs/0903.3907,pending_review
+85,B17,59,B17,1802.02725,qa_01m0qv6mvh799m1540881fayqx,10.1103/physreva.98.012314,Composable security analysis of continuous-variable measurement-device-independent quantum key distribution with squeezed states for coherent attacks,https://arxiv.org/abs/1802.02725,pending_review
+85,B17,60,B17,2101.00276,qa_01m0qvafrhg3w7h2rxtzpxzz2n,10.1103/physrevlett.126.250502,Field Test of Twin-Field Quantum Key Distribution through Sending-or-Not-Sending over 428 km,https://arxiv.org/abs/2101.00276,pending_review
+85,B17,61,B17,2503.07223,qa_01m0qvhvyc7kzmfprj1xjzrfqk,10.1088/2058-9565/addae1,Numerical security analysis for quantum key distribution with partial state characterization,https://arxiv.org/abs/2503.07223,pending_review
+85,B17,62,B17,1407.3862,qa_01m0qv3fts108wznnr5t47jskk,10.1038/srep04759,Hacking on decoy-state quantum key distribution system with partial phase randomization,https://arxiv.org/abs/1407.3862,pending_review
+85,B17,63,B17,2603.12777,qa_01m0qvm9jvv97q3qgw4xyrqj7j,,Quantum CDMA-based Continuous Variable Quantum Key Distribution using Chaotic Phase Shifters,https://arxiv.org/abs/2603.12777,pending_review
+85,B17,64,B17,0708.0933,qa_01m0qtysz4c0kssyeyr1e50508,,How not to discard half of the cases in QKD,https://arxiv.org/abs/0708.0933,pending_review
+86,B17,65,B17,1311.7129,qa_01m0qv2yqav9536j3jq4wpkg2w,10.1103/physreva.89.022307,Concise Security Bounds for Practical Decoy-State Quantum Key Distribution,https://arxiv.org/abs/1311.7129,pending_review
+86,B17,66,B17,2507.01205,qa_01m0qvjma3pdhrtytn8rf0jr02,,Passive polarization and phase stabilization scheme for Twin-Field QKD,https://arxiv.org/abs/2507.01205,pending_review
+86,B17,67,B17,2105.08774,qa_01m0qvb0bk4w3h22x7yjcykaxf,10.1109/icccn52240.2021.9522349,Security of continuous-variable quantum key distribution against canonical attacks,https://arxiv.org/abs/2105.08774,pending_review
+86,B17,68,B17,1506.08458,qa_01m0qv461q3ggsd6q7r9gf27rt,10.22331/q-2017-07-14-14,A largely self-contained and complete security proof for quantum key distribution,https://arxiv.org/abs/1506.08458,pending_review
+86,B17,69,B17,2602.04966,qa_01m0qvm22f8a9ft7g82bhpt33z,10.1103/m9sj-srsc,Tighter Asymptotic Key Rates for Intensity-Correlated Decoy-State QKD via Nonlinear Programming,https://arxiv.org/abs/2602.04966,pending_review
+86,B17,70,B17,0904.1327,qa_01m0qtzqtmct6ffq42q9n0xgwr,10.1088/0953-4075/42/23/235506,Security bound of continuous-variable quantum key distribution with noisy coherent states and channel,https://arxiv.org/abs/0904.1327,pending_review
+86,B17,71,B17,1109.5168,qa_01m0qv16rt347sd8mrrkafqvxz,,Security of Authentication with a Fixed Key in Quantum Key Distribution,https://arxiv.org/abs/1109.5168,pending_review
+86,B17,72,B17,2312.03100,qa_01m0qvfg226m5pdpb77ad4rpcb,,Flexible polar encoding for information reconciliation in QKD,https://arxiv.org/abs/2312.03100,pending_review
+87,B17,73,B17,2007.01989,qa_01m0qv9qxycgknff8z13rynphr,10.1063/5.0021755,Stable Polarization Entanglement based Quantum Key Distribution over Metropolitan Fibre Network,https://arxiv.org/abs/2007.01989,pending_review
+87,B17,74,B17,1406.0188,qa_01m0qv3dea3f1256r19g2n9hzb,10.1103/physreva.89.052333,Protocol choice and parameter optimization in decoy-state measurement-device-independent quantum key distribution,https://arxiv.org/abs/1406.0188,pending_review
+87,B17,75,B17,2305.03419,qa_01m0qvebsy5s6w53ftpwz21f7k,10.1088/1367-2630/acfcd4,Silicon photonics-integrated time-domain balanced homodyne detector in continuous-variable quantum key distribution,https://arxiv.org/abs/2305.03419,pending_review
+87,B17,76,B17,0901.4695,qa_01m0qtzk711w1116fcnv383bsj,10.1103/physreva.80.052326,Multi-mode states in decoy-based quantum key distribution protocols,https://arxiv.org/abs/0901.4695,pending_review
+87,B17,77,B17,1403.2478,qa_01m0qv377yn0856hshj5b1abnr,10.1103/physreva.89.032310,Enhancement of the security of a practical continuous-variable quantum-key-distribution system by manipulating the intensity of the local oscillator,https://arxiv.org/abs/1403.2478,pending_review
+87,B17,78,B17,2501.09984,qa_01m0qvhftgxqese6hzgjb2ks27,,Quantifying the Upper Limit of Backflash Attack in Quantum Key Distribution,https://arxiv.org/abs/2501.09984,pending_review
+87,B17,79,B17,2208.03548,qa_01m0qvd0zay721qqbp81qe1ak6,10.1016/j.physleta.2021.127884,Mutually Unbiased Bases In 3 and 4 Dimensions Semi-quantum Key Distribution Protocol,https://arxiv.org/abs/2208.03548,pending_review
+87,B17,80,B17,1411.2310,qa_01m0qv3qa9xcerzmaap726yewp,,Security Issues Associated With Error Correction And Privacy Amplification In Quantum Key Distribution,https://arxiv.org/abs/1411.2310,pending_review
+88,B17,81,B17,2210.00233,qa_01m0qvdce0bsf5vg33dmw1pwge,10.1109/jlt.2023.3256352,Demonstration of 17{\lambda} x 10 Gb/s C-Band Classical / DV-QKD Co-Existence Over Hollow-Core Fiber Link,https://arxiv.org/abs/2210.00233,pending_review
+88,B17,82,B17,0804.0891,qa_01m0qtz58ctfzthajn47mq0ck8,,Security of entanglement-based quantum key distribution with practical detectors,https://arxiv.org/abs/0804.0891,pending_review
+88,B17,83,B17,1803.05616,qa_01m0qv6qs9wd2cnxawc4bj9594,10.1016/j.optcom.2018.03.029,Strong light illumination on gain-switched semiconductor lasers helps the eavesdropper in practical quantum key distribution systems,https://arxiv.org/abs/1803.05616,pending_review
+88,B17,84,B17,2101.07192,qa_01m0qvaerpxsnfvt215cge5wn4,10.1088/1367-2630/ac1e41,Zero-error attack against coherent-one-way quantum key distribution,https://arxiv.org/abs/2101.07192,pending_review
+88,B17,85,B17,2412.08694,qa_01m0qvhcxkyzyh3pgwsyaxedm8,10.1103/xq2l-r4r7,Surpassing the loss-noise robustness trade-off in quantum key distribution,https://arxiv.org/abs/2412.08694,pending_review
+88,B17,86,B17,1308.2295,qa_01m0qv2qc7kqakv2skpb1zc6nq,10.1364/oe.21.006304,Characteristics of superconducting single photon detector in DPS-QKD system under bright illumination blinding attack,https://arxiv.org/abs/1308.2295,pending_review
+88,B17,87,B17,2411.00709,qa_01m0qvh630bgs2scnbrcpm6m6y,10.1364/opticaq.549690,Intensity correlations in decoy-state BB84 quantum key distribution systems,https://arxiv.org/abs/2411.00709,pending_review
+88,B17,88,B17,0708.3546,qa_01m0qtytq26d1b229fgfbadpnd,,"Field Experimental ""Star Type"" Metropolitan Quantum Key Distribution Network",https://arxiv.org/abs/0708.3546,pending_review
+89,B17,89,B17,1902.00811,qa_01m0qv7pmda31mhpf7fxbqc0n1,,"Scalable high-rate, high-dimensional quantum key distribution",https://arxiv.org/abs/1902.00811,pending_review
+89,B17,90,B17,2002.09321,qa_01m0qv94cm9gt1qqgq5h3acgb8,10.1038/s41534-021-00361-x,Machine learning aided carrier recovery in continuous-variable quantum key distribution,https://arxiv.org/abs/2002.09321,pending_review
+89,B17,91,B17,1110.4960,qa_01m0qv18r60bvv78zddrs4ceby,10.1103/physreva.85.022339,A symmetrization technique for continuous-variable quantum key distribution,https://arxiv.org/abs/1110.4960,pending_review
+89,B17,92,B17,2512.04605,qa_01m0qvkn5824njae2qx932y9jf,10.1117/12.2647583,Phase noise characterisation of a 2-km Hollow-Core Nested Antiresonant Nodeless Fibre for Twin-Field Quantum Key Distribution,https://arxiv.org/abs/2512.04605,pending_review
+89,B17,93,B17,0811.2628,qa_01m0qtzg7m8x5rkw7w1q784mh7,10.1088/1367-2630/11/4/045024,Finite-key analysis for practical implementations of quantum key distribution,https://arxiv.org/abs/0811.2628,pending_review
+89,B17,94,B17,1609.07473,qa_01m0qv5aa2m5kpm8nsq53m9z5d,,A Comment on the One Step Quantum Key Distribution Based on EPR Entanglement,https://arxiv.org/abs/1609.07473,pending_review
+89,B17,95,B17,2401.02304,qa_01m0qvfkmb78ya572p2kf2pgk1,10.1103/physrevapplied.22.024056,Sending-or-not-sending quantum key distribution with phase postselection,https://arxiv.org/abs/2401.02304,pending_review
+89,B17,96,B17,2512.11701,qa_01m0qvkm269a1t4v42ttgm8zay,,Spectral side channels in quantum key distribution under laser damage,https://arxiv.org/abs/2512.11701,pending_review
+90,B17,97,B17,1108.0841,qa_01m0qv1645vdcj2hpnf4ae740y,10.3390/e17064064,A passive transmitter for quantum key distribution with coherent light,https://arxiv.org/abs/1108.0841,pending_review
+90,B17,98,B17,2305.12893,qa_01m0qvebnjan5dsw1cgn76wa5r,,Software-defined quantum network using a QKD-secured SDN controller and encrypted messages,https://arxiv.org/abs/2305.12893,pending_review
+90,B17,99,B17,0907.2897,qa_01m0qtzwsrq0085ctdmj1yrjhg,10.1103/physreva.88.052302,Robust and Efficient Sifting-Less Quantum Key Distribution Protocols,https://arxiv.org/abs/0907.2897,pending_review
+90,B17,100,B17,1501.03344,qa_01m0qv3w58gke2wmqja9cksq1s,,Plug-and-Play Measurement-Device-Independent Quantum Key Distribution,https://arxiv.org/abs/1501.03344,pending_review
+90,B17,101,B17,2002.10668,qa_01m0qv93wtpk2fjzj6cs7eq20s,10.1364/oe.401829,Experimental composable security decoy-state quantum key distribution using time-phase encoding,https://arxiv.org/abs/2002.10668,pending_review
+90,B17,102,B17,2501.05829,qa_01m0qvhgc1dbxdj6cttcayvq0c,10.1002/andp.202500134,Satellite-based communication for phase-matching measurement-device-independent quantum key distribution,https://arxiv.org/abs/2501.05829,pending_review
+90,B17,103,B17,1111.3413,qa_01m0qv1bny0snqex2j9fqdthz7,10.1103/physreva.85.042307,Phase encoding schemes for measurement device independent quantum key distribution and basis-dependent flaw,https://arxiv.org/abs/1111.3413,pending_review
+91,B20,1,B20,2002.09229,qa_01m0qv94bbvxpr2tm2d52cmtba,,Universal Communication Efficient Quantum Threshold Secret Sharing Schemes,https://arxiv.org/abs/2002.09229,pending_review
+91,B20,2,B20,1011.2868,qa_01m0qv0n3640gj0p5nqvyysj1t,,Quantum secret sharing with two qubit bipartite mixed states,https://arxiv.org/abs/1011.2868,pending_review
+91,B20,3,B20,2510.27466,qa_01m0qvk7f7w24v1rd4csbmp7rz,,Quantum Secret Sharing Scheme on Hypercyclic Quantum Structures,https://arxiv.org/abs/2510.27466,pending_review
+91,B20,4,B20,quant-ph/9910067,qa_01m0qvnfws1s5k202w6y1z3qxb,10.1103/physreva.61.042311,On the Theory of Quantum Secret Sharing,https://arxiv.org/abs/quant-ph/9910067,pending_review
+91,B20,5,B20,1101.2009,qa_01m0qv0s5sxkgrc3aq3j59x7h2,10.1016/j.optcom.2010.09.086,Eavesdropping on the improved three-party quantum secret sharing protocol,https://arxiv.org/abs/1101.2009,pending_review
+91,B20,6,B20,2507.17364,qa_01m0qvjjvbep82t3c39cnvyxvg,,Quantum Secret Sharing with Classical and Quantum Shares,https://arxiv.org/abs/2507.17364,pending_review
+91,B20,7,B20,2006.12790,qa_01m0qv9m8ptr3my1s52m1njmc0,,A Hybrid Quantum Secret Sharing Scheme based on Mutually Unbiased Bases,https://arxiv.org/abs/2006.12790,pending_review
+91,B20,8,B20,1708.01339,qa_01m0qv64wfydftwfjr0czk4h2m,10.1103/physrevd.96.065018,"Relativistic (2,3)-threshold quantum secret sharing",https://arxiv.org/abs/1708.01339,pending_review
+92,B20,9,B20,2101.12419,qa_01m0qvafp4s91m2n27f130ycrq,,Theory of Communication Efficient Quantum Secret Sharing,https://arxiv.org/abs/2101.12419,pending_review
+92,B20,10,B20,0909.0549,qa_01m0qtzzkq03gphyjjgjkazfk1,10.1103/physreva.81.052333,Matroids and Quantum Secret Sharing Schemes,https://arxiv.org/abs/0909.0549,pending_review
+92,B20,11,B20,1007.1232,qa_01m0qv0f9z4a3wvaa7vsq09z20,10.1103/physreva.83.042324,Bounds on the Information Rate of Quantum Secret Sharing Schemes,https://arxiv.org/abs/1007.1232,pending_review
+92,B20,12,B20,2211.06910,qa_01m0qvdhe9nwefd20xyqtt6m33,,Concatenating Extended CSS Codes for Communication Efficient Quantum Secret Sharing,https://arxiv.org/abs/2211.06910,pending_review
+92,B20,13,B20,2107.10465,qa_01m0qvb8ncrh0z2j1bjy3mwgtg,10.3390/e23060716,Differential Phase Shift Quantum Secret Sharing Using a Twin Field with Asymmetric Source Intensities,https://arxiv.org/abs/2107.10465,pending_review
+92,B20,14,B20,1712.07819,qa_01m0qv6f9wrmf5p6yaskq8gfdc,10.1007/s11128-018-2035-2,Quantum secret sharing and Mermin operator,https://arxiv.org/abs/1712.07819,pending_review
+92,B20,15,B20,2212.06148,qa_01m0qvdpscmec77z3dh6tn3ash,10.1103/physrevresearch.5.033077,Breaking Rate-Distance Limitation of Measurement-Device-Independent Quantum Secret Sharing,https://arxiv.org/abs/2212.06148,pending_review
+92,B20,16,B20,quant-ph/0405179,qa_01m0qtw7f81922k3y5k3gf1w29,10.1103/physreva.69.052307,Efficient Multi-Party Quantum Secret Sharing Schemes,https://arxiv.org/abs/quant-ph/0405179,pending_review
+93,B20,17,B20,1801.09500,qa_01m0qv6jzzaqbgp9evpzmxx5sj,10.1103/physreva.100.052313,Communication Efficient Quantum Secret Sharing,https://arxiv.org/abs/1801.09500,pending_review
+93,B20,18,B20,2404.15646,qa_01m0qvg2gvx01rqh1mw4f5wwed,,Advance Sharing with Ogawa et al.'s Ramp Quantum Secret Sharing Scheme,https://arxiv.org/abs/2404.15646,pending_review
+93,B20,19,B20,2501.09559,qa_01m0qvhhkn4ackkca41hr4n3th,,Threshold Quantum Secret Sharing,https://arxiv.org/abs/2501.09559,pending_review
+93,B20,20,B20,1603.06032,qa_01m0qv4s2tehkqmgdrn8f5efjn,10.1007/s10773-016-3121-9,A Generalized Information Theoretical Model for Quantum Secret Sharing,https://arxiv.org/abs/1603.06032,pending_review
+93,B20,21,B20,2409.07863,qa_01m0qvgwpmpj8d7g0tg8fs71z7,,Collaboration Encouraging Quantum Secret Sharing Scheme with Seal Property,https://arxiv.org/abs/2409.07863,pending_review
+93,B20,22,B20,quant-ph/0212056,qa_01m0qtv5jxwxnqyskd5smz5fdx,10.1016/s0375-9601(03)00074-4,Quantum secret sharing without entanglement,https://arxiv.org/abs/quant-ph/0212056,pending_review
+93,B20,23,B20,1904.09506,qa_01m0qv7w9a5ybw3cpszswc0781,10.1088/1367-2630/ab4d9c,Continuous-variable ramp quantum secret sharing with Gaussian states and operations,https://arxiv.org/abs/1904.09506,pending_review
+93,B20,24,B20,2302.08663,qa_01m0qvdxatbtfgmq2w235m3fnq,10.1587/transfun.2023tal0001,Performance comparison of the two reconstruction methods for stabilizer-based quantum secret sharing,https://arxiv.org/abs/2302.08663,pending_review
+94,B20,25,B20,2305.10755,qa_01m0qvecnnb9xgn52seg7qmpqa,,Measurement-Device-Independent Quantum Secret Sharing,https://arxiv.org/abs/2305.10755,pending_review
+94,B20,26,B20,1701.01951,qa_01m0qv5m6stbrt4m2fbx31c6tq,,Quantum Access Structure and Secret Sharing,https://arxiv.org/abs/1701.01951,pending_review
+94,B20,27,B20,2410.11640,qa_01m0qvh1eax5c8dkb7tjf3fc6m,10.3390/e27100993,Implementing Quantum Secret Sharing on Current Hardware,https://arxiv.org/abs/2410.11640,pending_review
+94,B20,28,B20,quant-ph/0311136,qa_01m0qtvt0f7mcazkyf133s0zfv,,A Quantum Information Theoretical Model for Quantum Secret Sharing Schemes,https://arxiv.org/abs/quant-ph/0311136,pending_review
+94,B20,29,B20,1801.02445,qa_01m0qv6k47rsgzz52gvygypv0r,10.1007/s11128-019-2224-7,Computing on Quantum Shared Secrets for General Quantum Access Structures,https://arxiv.org/abs/1801.02445,pending_review
+94,B20,30,B20,2407.20661,qa_01m0qvgjskdwqv1pek4h7esv4a,10.1109/tqe.2025.3530939,Advance Sharing Procedures for the Ramp Quantum Secret Sharing Schemes With the Highest Coding Rate,https://arxiv.org/abs/2407.20661,pending_review
+94,B20,31,B20,2512.00970,qa_01m0qvkpebm4xy89y0gxxzn5jc,,Quantum ramp secret sharing from Haar scrambling,https://arxiv.org/abs/2512.00970,pending_review
+94,B20,32,B20,1506.08558,qa_01m0qv4765dsb16n7tmgkxnt46,,Secure and authenticated quantum secret sharing,https://arxiv.org/abs/1506.08558,pending_review
+95,B20,33,B20,2305.00356,qa_01m0qvec0szxr25h6rkymmx3rk,,Computational Quantum Secret Sharing,https://arxiv.org/abs/2305.00356,pending_review
+95,B20,34,B20,0801.2418,qa_01m0qtz142qhh18qve7sae5mgm,10.1103/physreva.76.062324,Cryptanalysis of the Hillery-Buzek-Berthiaume quantum secret-sharing protocol,https://arxiv.org/abs/0801.2418,pending_review
+95,B20,35,B20,1603.03224,qa_01m0qv4rx40bwkdq0ass8mp3g5,10.1103/physreva.95.012315,Unconditional security of entanglement-based continuous-variable quantum secret sharing,https://arxiv.org/abs/1603.03224,pending_review
+95,B20,36,B20,2502.06247,qa_01m0qvhpqzcte7h77zdzvqhewc,,Advance sharing for stabilizer-based quantum secret sharing schemes,https://arxiv.org/abs/2502.06247,pending_review
+95,B20,37,B20,2505.18840,qa_01m0qvj87r2adsac67e1mxvj19,10.1007/s11128-025-04943-y,Measurement-free reconstruction circuit of quantum secrets in quantum secret sharing,https://arxiv.org/abs/2505.18840,pending_review
+95,B20,38,B20,1702.00895,qa_01m0qv5paj82xnd2f6bfdcc5xc,,Deterministic transfer of multiqubit GHZ entangled states and quantum secret sharing between different cavities,https://arxiv.org/abs/1702.00895,pending_review
+95,B20,39,B20,2305.06062,qa_01m0qvedjrp8y5kghw04q4hxtm,10.1103/physreva.109.032406,Controlled State Reconstruction and Quantum Secret Sharing,https://arxiv.org/abs/2305.06062,pending_review
+95,B20,40,B20,quant-ph/0612018,qa_01m0qtycbyya7avkeyj1j7vdy6,10.1088/0305-4470/39/45/018,Circular quantum secret sharing,https://arxiv.org/abs/quant-ph/0612018,pending_review
+96,B20,41,B20,1903.11836,qa_01m0qv7r666ncksr17dxw72msg,10.1103/physreva.100.012319,Device Independent Quantum Secret Sharing in Arbitrary Even Dimension,https://arxiv.org/abs/1903.11836,pending_review
+96,B20,42,B20,2508.03295,qa_01m0qvjt9a3pnky97zb02h06y2,,Frequency subspace encoding for multiplexed quantum secret sharing,https://arxiv.org/abs/2508.03295,pending_review
+96,B20,43,B20,2402.02413,qa_01m0qvfsa2t9e9n6b8c46e0yqs,,Quantum Secret Sharing Enhanced: Utilizing W States for Anonymous and Secure Communication,https://arxiv.org/abs/2402.02413,pending_review
+96,B20,44,B20,1202.3433,qa_01m0qv1hnrqttyvs9zh3g82q2d,10.1103/physreva.86.042303,Non-Threshold Quantum Secret Sharing Schemes in the Graph State Formalism,https://arxiv.org/abs/1202.3433,pending_review
+96,B20,45,B20,2302.02509,qa_01m0qvdy37aee1c323ebakt6sd,10.1103/physreva.108.012425,Approximate reconstructability of quantum states and noisy quantum secret sharing schemes,https://arxiv.org/abs/2302.02509,pending_review
+96,B20,46,B20,0801.0177,qa_01m0qtz17dnd6hmmzjxkpq4g84,10.1088/1751-8113/41/25/255309,Three-party d-level quantum secret sharing protocol,https://arxiv.org/abs/0801.0177,pending_review
+96,B20,47,B20,1701.02054,qa_01m0qv5mpw3yrqqpck435j2hdc,10.1007/s11128-017-1656-1,Unitary Reconstruction of Secret for Stabilizer Based Quantum Secret Sharing,https://arxiv.org/abs/1701.02054,pending_review
+96,B20,48,B20,2601.06919,qa_01m0qvktvkftxxn390mze8r502,,High-capacity dual degrees of freedom quantum secret sharing protocol beyond the linear rate-distance bound,https://arxiv.org/abs/2601.06919,pending_review
+97,B20,49,B20,2409.05154,qa_01m0qvgxbr86yfdkt375j07d7j,,A Novel Efficient Multiparty Semi-Quantum Secret Sharing Protocol Using Entangled States for Sharing Specific Bits,https://arxiv.org/abs/2409.05154,pending_review
+97,B20,50,B20,1109.1487,qa_01m0qv17s4smaah1dp5jw3vz1z,10.1007/978-3-642-35656-8_1,New Protocols and Lower Bound for Quantum Secret Sharing with Graph States,https://arxiv.org/abs/1109.1487,pending_review
+97,B20,51,B20,2512.09699,qa_01m0qvknwd1tm8q73rmg5cbcyn,,Device Independent Quantum Secret Sharing Using Multiparty Pseudo-telepathy Game,https://arxiv.org/abs/2512.09699,pending_review
+97,B20,52,B20,quant-ph/0510212,qa_01m0qtxb589ptxj3prsya05ceg,,Efficient multiparty quantum secret sharing of secure direct communication,https://arxiv.org/abs/quant-ph/0510212,pending_review
+97,B20,53,B20,1109.2103,qa_01m0qv17gw2yd4ykryny6a11me,10.1103/physreva.84.032303,Entanglement-secured single-qubit quantum secret-sharing,https://arxiv.org/abs/1109.2103,pending_review
+97,B20,54,B20,2508.09445,qa_01m0qvjw8hjzepn2rwd74js4sw,,Surpassing the PLOB bound in continuous-variable quantum secret sharing using a state-discrimination detector,https://arxiv.org/abs/2508.09445,pending_review
+97,B20,55,B20,2104.10321,qa_01m0qvaw8wxnf05m9qmcv6vnq9,10.1364/oe.440365,Secure Quantum Secret Sharing without Signal Disturbance Monitoring,https://arxiv.org/abs/2104.10321,pending_review
+97,B20,56,B20,1807.03219,qa_01m0qv722ta1k6yxhs0va7an1m,10.1007/s11128-019-2531-z,Implementation of quantum secret sharing and quantum binary voting protocol in the IBM quantum computer,https://arxiv.org/abs/1807.03219,pending_review
+98,B20,57,B20,2511.04399,qa_01m0qvke7hkppyt3p9mg122fsm,,Tight Analysis of a One-Shot Quantum Secret Sharing Scheme,https://arxiv.org/abs/2511.04399,pending_review
+98,B20,58,B20,quant-ph/0603145,qa_01m0qtxpaqdxn89hnghzmezvxc,10.3938/jkps.51.4,Multipartite Quantum Secret Sharing using Not-So-Weak Qubits,https://arxiv.org/abs/quant-ph/0603145,pending_review
+98,B20,59,B20,1204.1072,qa_01m0qv1n6hf6zhdxmc5g5hwdvx,10.1103/physreva.85.052309,Generalized Semi-Quantum Secret Sharing Schemes,https://arxiv.org/abs/1204.1072,pending_review
+98,B20,60,B20,2407.16462,qa_01m0qvghx5q40s5pa4tw7z65sm,10.1364/ol.527857,Source-independent quantum secret sharing with entangled photon pair networks,https://arxiv.org/abs/2407.16462,pending_review
+98,B20,61,B20,2410.05836,qa_01m0qvh0v2qp9httw0ypdmn81s,10.1103/physrevapplied.22.044018,Experimental coherent-state quantum secret sharing with finite pulses,https://arxiv.org/abs/2410.05836,pending_review
+98,B20,62,B20,1410.5126,qa_01m0qv3n1tabv3455dybqyk9xm,10.3934/amc.2019001,Strongly Secure Quantum Ramp Secret Sharing Constructed from Algebraic Curves over Finite Fields,https://arxiv.org/abs/1410.5126,pending_review
+98,B20,63,B20,2009.14598,qa_01m0qv9yazh6pr63x5ezfbetnk,,"$(t, n)$ Threshold $d$-level quantum secret sharing based on quantum Fourier transformation",https://arxiv.org/abs/2009.14598,pending_review
+98,B20,64,B20,0711.4468,qa_01m0qtyyjz9fc3h6tfmbmfgjjn,10.1088/1751-8113/41/41/415304,Quantum secret sharing based on Smolin states alone,https://arxiv.org/abs/0711.4468,pending_review
+99,B20,65,B20,1409.2037,qa_01m0qv3kqgbgt4bsrvgaznnfyp,10.1007/s10773-015-2552-z,A Simplified Hierarchical Dynamic Quantum Secret Sharing Protocol with Added Features,https://arxiv.org/abs/1409.2037,pending_review
+99,B20,66,B20,2508.05487,qa_01m0qvjttav8ffz1d5ky3jykvw,,Efficient Mediated Multiparty Semi-Quantum Secret Sharing Protocol Based on Single-Qubit Reordering,https://arxiv.org/abs/2508.05487,pending_review
+99,B20,67,B20,2510.07753,qa_01m0qvk8gya1r3q2tqn9ex3scm,,Beyond AME: A Novel Connection between Quantum Secret Sharing Schemes and $k$-Uniform States,https://arxiv.org/abs/2510.07753,pending_review
+99,B20,68,B20,0808.1532,qa_01m0qtzbftq7kg0zgda4q8pma5,10.1103/physreva.78.042309,Graph States for Quantum Secret Sharing,https://arxiv.org/abs/0808.1532,pending_review
+99,B20,69,B20,2503.11263,qa_01m0qvhwk2z6r3zh8hpdfpwnb4,,Free-space Continuous-variable Quantum Secret Sharing,https://arxiv.org/abs/2503.11263,pending_review
+99,B20,70,B20,0801.4052,qa_01m0qtz11yj2rwb3gdbfjtb603,10.1088/0256-307x/25/4/007,Quantum secret sharing protocol between multiparty and multiparty with single photons and unitary transformations,https://arxiv.org/abs/0801.4052,pending_review
+99,B20,71,B20,1204.2289,qa_01m0qv1mv1jfvwprj0mykv6bcx,10.1103/physreva.86.052335,Absolute Maximal Entanglement and Quantum Secret Sharing,https://arxiv.org/abs/1204.2289,pending_review
+99,B20,72,B20,2510.12288,qa_01m0qvk9y0gpzb8066r3bc5x09,,High-efficiency and long-distance quantum memory-assisted device-independent quantum secret sharing with single photon sources,https://arxiv.org/abs/2510.12288,pending_review
+100,B20,73,B20,2506.10878,qa_01m0qvjccjwpzc6hxeqrjp354q,,Quantum secret sharing in a triangular superconducting quantum network,https://arxiv.org/abs/2506.10878,pending_review
+100,B20,74,B20,1403.1097,qa_01m0qv365m753r79pmzk0df483,10.1103/physreva.91.022330,Quantum secret sharing based on local distinguishability,https://arxiv.org/abs/1403.1097,pending_review
+100,B20,75,B20,2303.14622,qa_01m0qve5q65rmrw2fsj6vtxhst,10.1007/s11433-023-2105-7,Experimental quantum secret sharing based on phase encoding of coherent states,https://arxiv.org/abs/2303.14622,pending_review
+100,B20,76,B20,quant-ph/0502045,qa_01m0qtwt1rdzpsrbteh8ha9pf4,10.1103/physreva.72.012304,Quantum secret sharing between multi-party and multi-party without entanglement,https://arxiv.org/abs/quant-ph/0502045,pending_review
+100,B20,77,B20,1905.10282,qa_01m0qv81jzmb22gg1cx828t5tr,10.1103/physreva.99.062311,Quantum secret sharing with polarization-entangled photon pairs,https://arxiv.org/abs/1905.10282,pending_review
+100,B20,78,B20,2505.10797,qa_01m0qvj72q5bvyk9yjhw1saqc5,,High-efficient long-distance device-independent quantum secret sharing based on single-photon sources,https://arxiv.org/abs/2505.10797,pending_review
+100,B20,79,B20,2405.10113,qa_01m0qvg6aan04qjazet101fj4n,,Master thesis: High-rate multipartite quantum secret sharing with continuous variables,https://arxiv.org/abs/2405.10113,pending_review
+100,B20,80,B20,1806.01456,qa_01m0qv6z095me175ftzm837grw,10.1007/s11128-019-2509-x,A verifiable framework of entanglement-free quantum secret sharing with information-theoretical security,https://arxiv.org/abs/1806.01456,pending_review
+101,B20,81,B20,2104.03467,qa_01m0qvav2d05a98rhyxw7nxf8j,10.1364/oe.417856,Differential phase shift quantum secret sharing using twin field,https://arxiv.org/abs/2104.03467,pending_review
+101,B20,82,B20,quant-ph/0001087,qa_01m0qtsegznkatazmm6jqd15ha,,Quantum secret sharing for general access structures,https://arxiv.org/abs/quant-ph/0001087,pending_review
+101,B20,83,B20,1004.4682,qa_01m0qv0913v70j4hma7xem64gj,,Quantum Secret Sharing by applying Analytic Geometry,https://arxiv.org/abs/1004.4682,pending_review
+101,B20,84,B20,2412.11667,qa_01m0qvhbzd6qcxkqtkmsh4sbmh,10.1109/tqe.2025.3535823,Security and Fairness in Multi-Party Quantum Secret Sharing Protocol,https://arxiv.org/abs/2412.11667,pending_review
+101,B20,85,B20,2604.13643,qa_01m0qvmf5k36mkhee26gvsnwd5,,Quantum secret sharing in tripartite superconducting network,https://arxiv.org/abs/2604.13643,pending_review
+101,B20,86,B20,1501.07756,qa_01m0qv3x7fzcct59b43yt8eaq5,10.1007/s10773-014-2233-3,A Resilient Quantum Secret Sharing Scheme,https://arxiv.org/abs/1501.07756,pending_review
+101,B20,87,B20,2403.10137,qa_01m0qvfvdz5ceeknwzeats5zwz,10.1103/physreva.110.042403,Device-independent quantum secret sharing with noise preprocessing and postselection,https://arxiv.org/abs/2403.10137,pending_review
+101,B20,88,B20,quant-ph/0210188,qa_01m0qtv14hgjgsa56qyqq2pgek,10.1088/1367-2630/5/1/304,"Continuous Variables (2,3) Threshold Quantum Secret Sharing Schemes",https://arxiv.org/abs/quant-ph/0210188,pending_review
+102,B20,89,B20,1304.4477,qa_01m0qv2dqj7kmr3e4774m0a7vx,,Quantum Secret Sharing with Continuous Variable Graph State,https://arxiv.org/abs/1304.4477,pending_review
+102,B20,90,B20,2008.06228,qa_01m0qv9tn1xv95wwk632yrqkxf,,A novel three party Quantum secret sharing scheme based on Bell state sequential measurements with application in quantum image sharing,https://arxiv.org/abs/2008.06228,pending_review
+102,B20,91,B20,2512.22049,qa_01m0qvkn43jdyv48hk6aqrd8wt,,Quantum Secret Sharing Rates,https://arxiv.org/abs/2512.22049,pending_review
+102,B20,92,B20,1709.09327,qa_01m0qv68jye4xfdxp43em0p1vy,,Sequential quantum secret sharing in noisy environments,https://arxiv.org/abs/1709.09327,pending_review
+102,B20,93,B20,2407.13983,qa_01m0qvgjt6de3yc8qf707vtyf7,,Practical continuous-variable quantum secret sharing using local local oscillator,https://arxiv.org/abs/2407.13983,pending_review
+102,B20,94,B20,quant-ph/0505001,qa_01m0qtwzps3pg0v3w8dhfdgk55,10.1103/physreva.72.032318,Quantum Secret Sharing Schemes and Reversibility of Quantum Operations,https://arxiv.org/abs/quant-ph/0505001,pending_review
+102,B20,95,B20,1009.0492,qa_01m0qv0jhx07k659pgd0bcaeqx,10.1103/physreva.83.042303,Entropic Inequalities for a Class of Quantum Secret Sharing States,https://arxiv.org/abs/1009.0492,pending_review
+102,B20,96,B20,2503.20216,qa_01m0qvhv0zxqqxk55ahq9erd7r,,Efficient hyperentanglement-based quantum secret sharing protocol,https://arxiv.org/abs/2503.20216,pending_review
+103,B20,97,B20,2410.04003,qa_01m0qvgzqr3snm0v69bery8mfp,,Device-independent quantum secret sharing with advanced random key generation basis,https://arxiv.org/abs/2410.04003,pending_review
+103,B20,98,B20,1009.4796,qa_01m0qv0hdq6qk6aye0kkck0v6c,10.1103/physreva.82.062311,Experimentally Feasible Security Check for n-qubit Quantum Secret Sharing,https://arxiv.org/abs/1009.4796,pending_review
+103,B20,99,B20,2405.16970,qa_01m0qvg6qhestxyxkdbhpw8xk8,,Memory-assisted measurement-device-independent quantum secret sharing,https://arxiv.org/abs/2405.16970,pending_review
+103,B20,100,B20,quant-ph/0601111,qa_01m0qtxj2vdr2dmvyg91fpyh0j,10.1007/s11433-009-0157-3,Quantum secret sharing between m-party and n-party with six states,https://arxiv.org/abs/quant-ph/0601111,pending_review
+103,B20,101,B20,1411.5827,qa_01m0qv3rgtf1nzw3t6h2tj67pc,10.1038/ncomms6480,Experimental demonstration of graph-state quantum secret sharing,https://arxiv.org/abs/1411.5827,pending_review
+103,B20,102,B20,2504.16709,qa_01m0qvj07e034bwfagen864w2q,,Resource Reduction in Multiparty Quantum Secret Sharing of both Classical and Quantum Information under Noisy Scenario,https://arxiv.org/abs/2504.16709,pending_review
+103,B20,103,B20,2205.05558,qa_01m0qvcpg44wrt3rbf1hqp1gyc,10.1088/0253-6102/70/6/661,Circular semi-quantum secret sharing using single particles,https://arxiv.org/abs/2205.05558,pending_review
+103,B20,104,B20,1004.4619,qa_01m0qv09tg3tp865qtp67453gm,10.1103/physreva.82.062315,Quantum secret sharing with qudit graph states,https://arxiv.org/abs/1004.4619,pending_review

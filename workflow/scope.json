@@ -1,0 +1,70 @@
+{
+  "namespace": "QatlibQuantumCommunication",
+  "candidate_count": 818,
+  "final_audit_batch": 104,
+  "groups": [
+    {
+      "id": "B11",
+      "name": "量子传态与远程态制备",
+      "count": 103,
+      "first_batch": 1,
+      "last_batch": 13
+    },
+    {
+      "id": "B16",
+      "name": "单次量子信息与源编码",
+      "count": 94,
+      "first_batch": 14,
+      "last_batch": 25
+    },
+    {
+      "id": "B12",
+      "name": "量子中继、纠缠交换与网络路由",
+      "count": 103,
+      "first_batch": 26,
+      "last_batch": 38
+    },
+    {
+      "id": "B18",
+      "name": "设备无关密钥分发与可认证随机性",
+      "count": 104,
+      "first_batch": 39,
+      "last_batch": 51
+    },
+    {
+      "id": "B14",
+      "name": "无辅助量子信道编码与容量",
+      "count": 103,
+      "first_batch": 52,
+      "last_batch": 64
+    },
+    {
+      "id": "B15",
+      "name": "纠缠辅助通信与超密集编码",
+      "count": 104,
+      "first_batch": 65,
+      "last_batch": 77
+    },
+    {
+      "id": "B17",
+      "name": "可信设备或测量设备无关的量子密钥分发",
+      "count": 103,
+      "first_batch": 78,
+      "last_batch": 90
+    },
+    {
+      "id": "B20",
+      "name": "量子秘密共享与访问结构",
+      "count": 104,
+      "first_batch": 91,
+      "last_batch": 103
+    }
+  ],
+  "sha256": "5125aa980deb99762c6dd498242a3b2739a52338fd968657d0d2da3770068edb",
+  "origin": {
+    "retrieved": "2026-12-01",
+    "source": "tracking-10000.csv",
+    "sha256": "ddbfc233346fe82935da6775695aec07377a7887bad9dc24d2e5b99a69eb8baf"
+  },
+  "assignment_date": "2026-12-16"
+}
